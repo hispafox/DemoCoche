@@ -24,7 +24,7 @@ Pone al día a una persona, empezando por lo que le toca a su departamento.
 
 En este orden, y sin los apartados que se queden vacíos:
 
-- **Ya vale:** documento, versión, qué cambió y cuándo.
+- **Ya vale:** documento, versión, qué cambió y cuándo. Si un documento sigue en su versión de partida, no lo nombres.
 - **Propuesto, sin decidir:** qué proponen, quién, y en una o dos frases qué le supone a quien pregunta.
 - **Tus tareas:** las de su departamento que no están hechas.
 - **Pregunta pendiente:** el dato que falta y quién lo tiene, si hay alguno.

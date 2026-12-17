@@ -1,0 +1,28 @@
+---
+tipo: proyecto
+proyecto: P-209
+familia: Triturar y mezclar
+fase: Producción
+responsable: Calidad
+inicio: 2026-02-24
+entrega: 2027-11-08
+coste_objetivo: 13
+original: material/CLING-cartera-40-productos.xlsx
+---
+
+# P-209 Exprimidor eléctrico
+
+Familia: [[Triturar y mezclar]]
+
+## Documentos
+
+- [[P-209 Diseño base]]
+- [[P-209 Requisitos]]
+- [[P-209 Ensayos]]
+- [[P-209 Piezas]]
+- [[P-209 Hallazgos]]
+- [[P-209 No conformidades]]
+- [[P-209 Cambios de piezas]]
+- [[P-209 Plan]]
+- [[P-209 Tareas]]
+- [[P-209 Riesgos]]

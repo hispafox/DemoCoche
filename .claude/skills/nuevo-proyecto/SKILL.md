@@ -8,12 +8,13 @@ description: Crea en el vault un proyecto nuevo, con su ficha, sus documentos y 
 ## Pasos
 
 1. Pregunta de una vez lo que falte: qué es, para quién, qué departamentos entran, cuándo se entrega y cuánto puede costar.
-2. Propón el código: el siguiente libre. Los P-1xx son pequeños electrodomésticos y los P-2xx, vehículos.
+2. Propón el código: el siguiente libre. Los P-1xx y los P-2xx son electrodomésticos, y los P-3xx, vehículos.
 3. Crea `proyectos/<código> <nombre>/`, con su ficha desde `plantillas/Proyecto.md`.
 4. Si traen documentos, pásalos con la skill `importar-documento`. Si no, crea uno por departamento desde `plantillas/Documento.md`, con las secciones que le pegan y lo que se sabe hasta ahora.
 5. Crea `<código> Requisitos.md`. Cada requisito lleva su número, se puede comprobar y dice de dónde sale.
-6. Crea `<código> Tareas.md`, con lo que ha quedado por definir.
-7. Añade a la ficha el diagrama de quién depende de quién.
+6. Crea `<código> Plan.md`, `<código> Tareas.md` y `<código> Riesgos.md` desde sus plantillas. En las tareas va lo que ha quedado por definir.
+7. Enlaza el proyecto en su familia, en `familias/`, y añade a la ficha el diagrama de quién depende de quién.
+8. Comprueba el resultado con la skill `completar-proyecto`.
 
 ## Reglas
 

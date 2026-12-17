@@ -1,0 +1,355 @@
+---
+tipo: diseño
+proyecto: P-217
+departamento: Todos
+version: 1
+original: material/CLING-cartera-40-productos.xlsx
+---
+
+# P-217 Diseño base
+
+Proyecto: [[P-217 Arrocera]]
+
+## 1. Objeto
+
+Una arrocera que sabe cuándo el arroz ha absorbido el agua, porque el fondo empieza a subir de temperatura.
+
+Documento inventado para formación. El proyecto está en fase de validación.
+
+## 2. Datos principales
+
+| Dato | Valor | Requisito |
+|---|---|---|
+| Consumo máximo | 700 W | P-217-R13 |
+| Masa máxima | 2,7 kg | P-217-R01 |
+| Ruido máximo a un metro | 38 dB | P-217-R26 |
+| Vida del mecanismo | 8000 ciclos | P-217-R07 |
+| Coste de materiales, como mucho | 21 € | P-217-R31 |
+
+## 3. Cómo funciona
+
+```mermaid
+flowchart LR
+    C[Placa de control] -.-> B2
+    B1[Resistencia de la base] --> B2[Cubeta] --> B3[Sensor del fondo] --> B4[Aviso de listo]
+```
+
+Lo que hace quien lo usa:
+
+- Poner arroz y agua hasta la marca.
+- Pulsar cocer.
+- Mantener caliente.
+
+## 4. Mecánica
+
+Responde [[Mecánica]].
+
+### 4.1 Caída y duración del mecanismo
+
+Las esquinas llevan nervios por dentro y el soporte no toca la placa. Aguanta una caída de 800 mm.
+
+- **Requisito:** P-217-R02, lo pide el cliente.
+- **Ensayo:** hecho.
+
+El muelle y el eje están elegidos para 8000 ciclos de uso.
+
+- **Requisito:** P-217-R07, lo pide el cliente.
+- **Ensayo:** hecho.
+
+### 4.2 Mando
+
+Se acciona con 20 N como mucho.
+
+- **Requisito:** P-217-R08, lo pide el cliente.
+- **Ensayo:** hecho.
+
+### 4.3 Masa, soporte interior y piezas que se mueven
+
+La carcasa es de plástico inyectado y el soporte, de chapa. El conjunto pesa 2,7 kg como mucho.
+
+- **Requisito:** P-217-R01, lo pide el cliente.
+- **Ensayo:** hecho.
+
+El soporte tiene los bordes doblados. Con la carga de uso se mueve 1,5 mm como mucho.
+
+- **Requisito:** P-217-R04, es una decisión de diseño.
+- **Ensayo:** hecho.
+
+El eje gira sobre casquillos de bronce. Entre las piezas que se mueven queda una holgura de 0,4 mm como mucho.
+
+- **Requisito:** P-217-R05, lo pide fabricación.
+- **Ensayo:** hecho.
+
+### 4.4 Uniones de la carcasa
+
+Las dos mitades encajan con pestañas y se cierran con los tornillos de la base.
+
+### 4.5 Fuerza sobre la tapa y tornillos de cierre
+
+La tapa descansa en el soporte de chapa, que reparte la carga. Aguanta 250 N en el centro.
+
+- **Requisito:** P-217-R03, es una decisión de diseño.
+- **Ensayo:** hecho.
+
+Se aprietan a 1,2 N·m como mínimo y llevan arandela dentada para que no se aflojen.
+
+- **Requisito:** P-217-R06, lo pide fabricación.
+- **Ensayo:** hecho.
+
+## 5. Térmica
+
+Responde [[Mecánica]].
+
+### 5.1 Puesta en marcha
+
+El equipo está a punto antes de 120 s.
+
+- **Requisito:** P-217-R12, lo pide el cliente.
+- **Ensayo:** hecho.
+
+### 5.2 Corte por temperatura
+
+El fusible térmico corta la corriente si lo demás falla. No se rearma.
+
+### 5.3 Rejillas
+
+El aire entra por abajo y sale por detrás.
+
+### 5.4 Lo que se toca
+
+Entre las piezas que se calientan y la carcasa queda una cámara de aire. Lo que se toca no pasa de 60 °C.
+
+- **Requisito:** P-217-R09, está por seguridad.
+- **Ensayo:** hecho.
+
+### 5.5 Sitio de los sensores
+
+Uno va junto a la zona de trabajo y otro en la caja de control.
+
+### 5.6 Calor en la habitación y caja de control
+
+Las rejillas van en la base y detrás. El equipo funciona con 40 °C de temperatura ambiente.
+
+- **Requisito:** P-217-R10, lo pide el cliente.
+- **Ensayo:** sin hacer.
+
+La placa va apartada de la zona caliente. Dentro de su caja no se pasa de 75 °C.
+
+- **Requisito:** P-217-R11, es una decisión de diseño.
+- **Ensayo:** hecho.
+
+## 6. Electrónica
+
+Responde [[Electrónica]].
+
+### 6.1 Consumo en reposo, aislamiento, alimentación del control y filtrado
+
+Enchufado y sin usar, solo queda en marcha la fuente del control: 0,5 W como mucho.
+
+- **Requisito:** P-217-R14, lo pide el cliente.
+- **Ensayo:** hecho.
+
+Las partes con tensión de red van separadas de las que se tocan. El aislamiento llega a 7 MΩ.
+
+- **Requisito:** P-217-R15, está por seguridad.
+- **Ensayo:** hecho.
+
+Dos reguladores dan 12 V y 5 V a la placa. La de 5 V se queda por encima de 4,75 V cuando entra el relé.
+
+- **Requisito:** P-217-R17, es una decisión de diseño.
+- **Ensayo:** hecho.
+
+Los condensadores dejan un rizado de 50 mV como mucho en la alimentación.
+
+- **Requisito:** P-217-R18, es una decisión de diseño.
+- **Ensayo:** hecho.
+
+### 6.2 Red baja
+
+El equipo arranca con la red al 90 % de su valor.
+
+- **Requisito:** P-217-R20, es una decisión de diseño.
+- **Ensayo:** hecho.
+
+### 6.3 Toma de tierra
+
+Las piezas de metal van unidas al cable de tierra, con 0,1 Ω como mucho.
+
+- **Requisito:** P-217-R16, está por seguridad.
+- **Ensayo:** a medias. Falta repetirlo con tres muestras más.
+
+### 6.4 Entrada de corriente
+
+El cable entra por un pasacables con sujeción. Detrás van el varistor y el fusible térmico.
+
+### 6.5 Consumo
+
+A plena carga no pasa de 700 W. De este dato salen el cable, el relé y el fusible.
+
+- **Requisito:** P-217-R13, lo pide el cliente.
+- **Ensayo:** sin hacer.
+
+### 6.6 Pistas de potencia
+
+Son anchas y cortas. Se calientan 20 °C sobre el ambiente como mucho.
+
+- **Requisito:** P-217-R19, es una decisión de diseño.
+- **Ensayo:** hecho.
+
+## 7. Software
+
+Responde [[Software]].
+
+### 7.1 Respuesta y bloqueo
+
+El programa atiende primero a los pulsadores. Contesta antes de 150 ms.
+
+- **Requisito:** P-217-R21, lo pide el cliente.
+- **Ensayo:** hecho.
+
+Si el programa se queda parado, se corta la potencia y el control se reinicia antes de 500 ms.
+
+- **Requisito:** P-217-R22, está por seguridad.
+- **Ensayo:** hecho.
+
+### 7.2 Registro
+
+La placa guarda los últimos 1000 eventos: arranques, paradas y avisos.
+
+- **Requisito:** P-217-R23, lo pide el cliente.
+- **Ensayo:** hecho.
+
+### 7.3 Pruebas del programa
+
+Se pasan en cada versión y cubren al menos el 80 % del código de control.
+
+- **Requisito:** P-217-R25, lo pide Calidad.
+- **Ensayo:** hecho.
+
+### 7.4 Estados
+
+Apagado, preparado, en marcha y aviso. Un pulsador lleva a apagado desde cualquiera.
+
+### 7.5 Arranque
+
+Antes de dar potencia, el programa comprueba los sensores.
+
+### 7.6 Medida de temperatura
+
+El programa compara los sensores entre sí. El error no pasa de 1,5 °C.
+
+- **Requisito:** P-217-R24, lo pide el cliente.
+- **Ensayo:** hecho.
+
+## 8. Ambiente
+
+Responde [[Calidad]].
+
+### 8.1 Limpieza
+
+Se limpia con un paño húmedo, desenchufado.
+
+### 8.2 Ruido
+
+Los pies de goma y la fijación del soporte cortan la vibración. A un metro se oyen 38 dB como mucho.
+
+- **Requisito:** P-217-R26, lo pide el cliente.
+- **Ensayo:** hecho.
+
+### 8.3 Corrosión y vibración
+
+Las piezas de metal van tratadas y aguantan 24 h en la cámara de niebla salina.
+
+- **Requisito:** P-217-R27, lo pide el cliente.
+- **Ensayo:** sin hacer.
+
+Los conectores llevan seguro para que no se suelten. Aguantan 30 min por eje.
+
+- **Requisito:** P-217-R29, lo pide el cliente.
+- **Ensayo:** sin hacer.
+
+### 8.4 Almacén
+
+Se guarda en su caja, en un sitio seco.
+
+### 8.5 Transporte
+
+La caja se puede apilar.
+
+### 8.6 Goteo
+
+Una junta cierra la unión de las dos mitades de la carcasa. Aguanta 10 min de goteo.
+
+- **Requisito:** P-217-R28, lo pide el cliente.
+- **Ensayo:** hecho.
+
+## 9. Fabricación
+
+Responde [[Compras]].
+
+### 9.1 Orden de montaje
+
+Primero el soporte, después la placa y los cables, y al final la tapa.
+
+### 9.2 Montaje
+
+El equipo se monta desde arriba, sin darle la vuelta, en 12 min como mucho.
+
+- **Requisito:** P-217-R30, lo pide fabricación.
+- **Ensayo:** a medias. Falta hacerlo a la temperatura más alta.
+
+### 9.3 Tornillería
+
+Se usan 4 referencias de tornillo como mucho, para no cambiar de herramienta.
+
+- **Requisito:** P-217-R32, lo pide fabricación.
+- **Ensayo:** hecho.
+
+### 9.4 Coste de materiales
+
+Tiene un tope de 21 €. Las piezas, en [[P-217 Piezas]].
+
+- **Requisito:** P-217-R31, lo pide el cliente.
+- **Ensayo:** hecho.
+
+## 10. Calidad
+
+Responde [[Calidad]].
+
+### 10.1 Muestras
+
+Los ensayos se hacen con varias muestras de cada serie.
+
+### 10.2 Marcado y número de serie
+
+La etiqueta se lee después de 50 pasadas con un paño húmedo.
+
+- **Requisito:** P-217-R34, lo pide Calidad.
+- **Ensayo:** hecho.
+
+Cada unidad lleva el suyo y se guarda 10 años.
+
+- **Requisito:** P-217-R35, lo pide Calidad.
+- **Ensayo:** hecho.
+
+### 10.3 Resultados
+
+Están en [[P-217 Ensayos]].
+
+### 10.4 Repetibilidad
+
+La medida principal se repite con una diferencia del 5 % como mucho.
+
+- **Requisito:** P-217-R33, lo pide Calidad.
+- **Ensayo:** sin hacer.
+
+## 11. Puntos abiertos
+
+- **H-01**, corregir: No se sabe cómo envejece lo que pide R-01 (P-217-R01). ¿Hace falta medirlo después del ensayo de vida?
+- **H-17**, corregir: Falta la tolerancia de «Tornillo M3 × 8» (P-217-R33). ¿Qué tolerancia admite el montaje?
+
+## Historial
+
+| Versión | Fecha | Qué cambia | Propuesta |
+|---|---|---|---|
+| 1 | 11-12-2026 | Documento de partida | |

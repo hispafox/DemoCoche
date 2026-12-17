@@ -36,7 +36,7 @@ Busca en la carpeta «DemoCoche» de Google Drive y en ningún otro sitio.
 ¿Qué fusible general lleva el coche de reparto? Dime el documento y la sección.
 ```
 
-Tiene que decir 50 A, en «P-201 Electrónica de control», sección 2.
+Tiene que decir 50 A, en «P-301 Electrónica de control», sección 2.
 
 5. Para usar una skill en el chat, comprime su carpeta en un ZIP y súbela a las skills de tu cuenta.
 

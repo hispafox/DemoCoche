@@ -7,7 +7,9 @@ description: Pasa un cambio ya decidido a los documentos del proyecto, con versi
 
 ## Antes de empezar
 
-Hace falta una decisión con nombre. Si quien habla aprueba o rechaza en este momento, vale. Si no está claro quién decide, pregúntalo y para.
+Hace falta una decisión con nombre. Si quien habla aprueba o rechaza en este momento, vale. Bastan un nombre y un departamento. Si no está claro quién decide, pregúntalo y para.
+
+Mira también si la propuesta tiene el apartado `## Revisión`. Si no lo tiene, avisa de que nadie la ha revisado y ofrece la skill `revisar-propuestas`. Si la persona quiere seguir, sigue, y deja escrito en la decisión que se aprobó sin revisar.
 
 ## Si se rechaza
 
@@ -17,8 +19,8 @@ Pon en la propuesta `estado: rechazada`, `decide` y `fecha_decision`, y escribe 
 
 1. Pon `estado: aprobada`, `decide` y `fecha_decision`, y escribe la decisión en `## Decisión`.
 2. Haz la lista de todo lo que cambia: documento, sección, valor de antes y valor de después. Incluye los datos que dependen de otros, como un consumo total. Enséñala y espera el visto bueno.
-3. Cambia solo lo de la lista. Suma uno a `version` y añade una fila a «Historial», con el enlace a la propuesta.
-4. Apunta las tareas que salgan con la skill `tareas`, cada una con su departamento.
+3. Cambia solo lo de la lista. Suma uno a `version` y añade una fila a «Historial», con el enlace a la propuesta. En `Requisitos`, cambia la fila y pasa su versión a la letra siguiente. La ficha del proyecto no lleva versión: se cambia el texto.
+4. Apunta las tareas que salgan con la skill `tareas`, cada una con su departamento. Si una que ya estaba cubre parte, amplía esa.
 5. Vuelve a leer los documentos que has tocado y busca el valor antiguo. Si sigue en algún sitio, dilo.
 6. Pon `estado: aplicada` en la propuesta.
 
@@ -26,4 +28,5 @@ Pon en la propuesta `estado: rechazada`, `decide` y `fecha_decision`, y escribe 
 
 - Si falta un dato para cambiar una sección, escribe «a definir por» y el departamento, y apúntalo como tarea.
 - Los originales de `material/` no se tocan.
+- Un requisito que pidió el cliente solo cambia si quien decide dice que el cliente lo acepta. Queda escrito en la decisión.
 - Al terminar, di qué documentos han cambiado, de qué versión a cuál, y qué tareas hay nuevas.

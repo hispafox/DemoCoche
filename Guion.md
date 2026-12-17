@@ -62,7 +62,7 @@ La segunda y la tercera son las que dan juego: los documentos no siempre coincid
 
 ### El coche cambia
 
-Mecánica quiere poner una [[P-201 Quinta rueda|quinta rueda]]. Se reparten los departamentos y cada uno pregunta desde el suyo:
+Mecánica quiere poner una [[P-301 Quinta rueda|quinta rueda]]. Se reparten los departamentos y cada uno pregunta desde el suyo:
 
 ```
 Soy de Electrónica. Mecánica propone una quinta rueda en el coche. ¿Qué me supone?

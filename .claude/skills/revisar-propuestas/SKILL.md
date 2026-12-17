@@ -15,8 +15,9 @@ Junta lo que opina cada departamento y deja la decisión preparada.
    - Si puedes lanzar agentes, lanza a la vez los de `.claude/agents/`. A cada uno dale la ruta de la propuesta y la carpeta del proyecto, y nada de lo que opinan los demás.
    - Si no puedes, ponte en el sitio de cada departamento, uno detrás de otro, con su documento de `departamentos/`.
 4. Comprueba tú los choques que encuentren: abre el documento y la sección que citan.
-5. Mira si dos propuestas se tocan entre sí. Si es así, se deciden juntas.
-6. Escribe en cada propuesta el apartado `## Revisión`, con la fecha, lo que dice cada departamento y tu recomendación. Cambia el estado a `revisada`.
+5. Mira si dos propuestas se tocan entre sí, o si gastan el mismo margen. Si es así, se deciden juntas.
+6. Mira en `Tareas` si ya hay algo en marcha que conteste a lo que falta.
+7. Escribe en cada propuesta el apartado `## Revisión`, con la fecha, lo que dice cada departamento y tu recomendación. Cambia el estado a `revisada`.
 
 ## Cómo se entrega
 
@@ -25,7 +26,11 @@ Una tabla con una fila por propuesta:
 | Propuesta | Choca con | Afecta a | Recomendación |
 |---|---|---|---|
 
-La recomendación es una de estas tres: **adelante**, **falta un dato** (cuál y quién lo tiene) o **descartar** (por qué).
+La recomendación es una de estas tres:
+
+- **Adelante:** no choca con nada, o el choque tiene arreglo y se dice cuál.
+- **Falta un dato:** con ese dato se podría decidir. Di cuál y quién lo tiene.
+- **Descartar:** choca con algo que no se puede mover, o no resuelve ningún problema del producto.
 
 Al final, pregunta quién decide.
 

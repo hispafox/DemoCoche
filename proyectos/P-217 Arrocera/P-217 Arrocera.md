@@ -1,0 +1,28 @@
+---
+tipo: proyecto
+proyecto: P-217
+familia: Cocinar
+fase: Validación
+responsable: Software
+inicio: 2026-09-21
+entrega: 2027-10-31
+coste_objetivo: 21
+original: material/CLING-cartera-40-productos.xlsx
+---
+
+# P-217 Arrocera
+
+Familia: [[Cocinar]]
+
+## Documentos
+
+- [[P-217 Diseño base]]
+- [[P-217 Requisitos]]
+- [[P-217 Ensayos]]
+- [[P-217 Piezas]]
+- [[P-217 Hallazgos]]
+- [[P-217 No conformidades]]
+- [[P-217 Cambios de piezas]]
+- [[P-217 Plan]]
+- [[P-217 Tareas]]
+- [[P-217 Riesgos]]

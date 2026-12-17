@@ -1,0 +1,28 @@
+---
+tipo: proyecto
+proyecto: P-221
+familia: Cocinar
+fase: Diseño
+responsable: Software
+inicio: 2026-05-11
+entrega: 2027-12-18
+coste_objetivo: 52
+original: material/CLING-cartera-40-productos.xlsx
+---
+
+# P-221 Panificadora
+
+Familia: [[Cocinar]]
+
+## Documentos
+
+- [[P-221 Diseño base]]
+- [[P-221 Requisitos]]
+- [[P-221 Ensayos]]
+- [[P-221 Piezas]]
+- [[P-221 Hallazgos]]
+- [[P-221 No conformidades]]
+- [[P-221 Cambios de piezas]]
+- [[P-221 Plan]]
+- [[P-221 Tareas]]
+- [[P-221 Riesgos]]

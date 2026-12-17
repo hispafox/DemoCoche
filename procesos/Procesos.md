@@ -1,0 +1,29 @@
+---
+tipo: procesos
+---
+
+# Procesos
+
+Siete maneras de trabajar, y cómo se pasa de una a otra.
+
+```mermaid
+flowchart TD
+    E[Empezar un proyecto] --> C[Consultar un dato]
+    M[Meter un documento] --> C
+    C -- quiero cambiarlo --> X[Cambiar un producto]
+    R[Recoger una reunión] --> X
+    R --> S[Hacer el seguimiento]
+    X --> S
+    X --> W[Entregar un documento]
+    S --> R
+```
+
+| Proceso | Para qué |
+|---|---|
+| [[Consultar un dato]] | Que cualquiera pueda preguntar y reciba la misma respuesta, sin molestar a nadie y sin abrir una petición. |
+| [[Cambiar un producto]] | Que ningún cambio llegue a los documentos sin que lo sepan los que se ven afectados y sin que alguien lo firme. |
+| [[Recoger una reunión]] | Que lo que se habló no dependa de la memoria de nadie. |
+| [[Hacer el seguimiento]] | Que los retrasos y las decisiones pendientes se vean cada semana. |
+| [[Meter un documento]] | Que todo lo que llega acabe en el mismo sitio y con la misma forma. |
+| [[Entregar un documento]] | Que lo que sale fuera sea la última versión y tenga la forma de la casa. |
+| [[Empezar un proyecto]] | Que todos los proyectos nazcan con los mismos documentos. |

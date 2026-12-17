@@ -1,0 +1,28 @@
+---
+tipo: proyecto
+proyecto: P-230
+familia: Ropa
+fase: Diseño
+responsable: Electrónica
+inicio: 2025-06-21
+entrega: 2027-04-09
+coste_objetivo: 18
+original: material/CLING-cartera-40-productos.xlsx
+---
+
+# P-230 Cepillo de vapor para ropa
+
+Familia: [[Ropa]]
+
+## Documentos
+
+- [[P-230 Diseño base]]
+- [[P-230 Requisitos]]
+- [[P-230 Ensayos]]
+- [[P-230 Piezas]]
+- [[P-230 Hallazgos]]
+- [[P-230 No conformidades]]
+- [[P-230 Cambios de piezas]]
+- [[P-230 Plan]]
+- [[P-230 Tareas]]
+- [[P-230 Riesgos]]

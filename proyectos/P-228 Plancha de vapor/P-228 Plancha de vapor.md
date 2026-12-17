@@ -1,0 +1,28 @@
+---
+tipo: proyecto
+proyecto: P-228
+familia: Ropa
+fase: Producción
+responsable: Mecánica
+inicio: 2026-08-23
+entrega: 2027-02-14
+coste_objetivo: 20
+original: material/CLING-cartera-40-productos.xlsx
+---
+
+# P-228 Plancha de vapor
+
+Familia: [[Ropa]]
+
+## Documentos
+
+- [[P-228 Diseño base]]
+- [[P-228 Requisitos]]
+- [[P-228 Ensayos]]
+- [[P-228 Piezas]]
+- [[P-228 Hallazgos]]
+- [[P-228 No conformidades]]
+- [[P-228 Cambios de piezas]]
+- [[P-228 Plan]]
+- [[P-228 Tareas]]
+- [[P-228 Riesgos]]
