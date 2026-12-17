@@ -1,0 +1,106 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Resumen del coche y de los retrasos, 17-12-2026</title>
+<style>
+:root{--fondo:#f6f7f8;--papel:#fff;--texto:#1d252c;--suave:#5a6670;--linea:#d9dee2;--acento:#0b5c7a;--mal:#a52a1e;--bien:#24693d}
+@media (prefers-color-scheme:dark){:root{--fondo:#14191d;--papel:#1c2328;--texto:#e6eaed;--suave:#a3afb8;--linea:#35404a;--acento:#74c0de;--mal:#f0958a;--bien:#86cf9f}}
+*{box-sizing:border-box}
+body{margin:0;background:var(--fondo);color:var(--texto);font:16px/1.55 "Segoe UI",system-ui,sans-serif}
+main{max-width:920px;margin:0 auto;padding:40px 20px 64px}
+h1{font-size:1.9rem;line-height:1.2;margin:0 0 6px}
+h2{font-size:1.3rem;margin:44px 0 12px;padding-top:20px;border-top:2px solid var(--acento)}
+h3{font-size:1.02rem;margin:26px 0 6px}
+p{margin:0 0 12px;max-width:72ch}
+ul{padding-left:20px;margin:0 0 12px;max-width:72ch}
+li{margin-bottom:6px}
+.fecha,.fuente{color:var(--suave);font-size:.88rem}
+.clave{background:var(--papel);border:1px solid var(--linea);border-radius:8px;padding:18px 22px;margin:24px 0}
+.clave ul{margin:0}
+.tabla{overflow-x:auto;background:var(--papel);border:1px solid var(--linea);border-radius:8px;margin:0 0 10px}
+table{border-collapse:collapse;width:100%;font-size:.94rem}
+th,td{text-align:left;vertical-align:top;padding:9px 14px;border-bottom:1px solid var(--linea)}
+tr:last-child td{border-bottom:0}
+th{color:var(--suave);font-weight:600}
+.num{text-align:right;white-space:nowrap;font-variant-numeric:tabular-nums}
+.fija{white-space:nowrap}
+.mal{color:var(--mal);font-weight:600}.bien{color:var(--bien);font-weight:600}
+@media print{body{background:#fff}h2{break-after:avoid}tr{break-inside:avoid}}
+</style>
+</head>
+<body><main>
+<h1>El coche de reparto y los proyectos con más retraso</h1>
+<p class="fecha">Datos de los documentos del vault a 17-12-2026</p>
+
+<div class="clave"><ul>
+<li><strong>El coche (P-301) no va tarde</strong>, pero el segundo prototipo no puede empezar: faltan los motores, otras piezas y el modelo 3D.</li>
+<li><strong>La quinta rueda no cabe en la electrónica actual.</strong> Pediría 54,1 A, el límite es 50 A y la placa no tiene salidas libres.</li>
+<li><strong>El proyecto más atrasado es el P-205 Molinillo de café</strong>, con una entrega 111 días tarde.</li>
+</ul></div>
+
+<h2>El coche de reparto (P-301)</h2>
+<p>Está en Prototipo, con 3 de 9 entregas hechas. El Estado avisa de que la fase de la ficha va por delante de lo que dicen los documentos.</p>
+
+<h3>Entregas que faltan</h3>
+<div class="tabla"><table>
+<tr><th>Entrega</th><th>Fecha</th><th>Responsable</th></tr>
+<tr><td>Ofertas de motores y ruedas</td><td class="fija">22-12-2026</td><td>Compras</td></tr>
+<tr><td>Modelo 3D cerrado</td><td class="fija">15-01-2027</td><td>Mecánica</td></tr>
+<tr><td>Recorrido de reparto completo</td><td class="fija">29-01-2027</td><td>Calidad</td></tr>
+<tr><td>Segundo prototipo</td><td class="fija">31-03-2027</td><td>Mecánica</td></tr>
+<tr><td>Expediente técnico</td><td class="fija">30-06-2027</td><td>Calidad</td></tr>
+<tr><td>Primera serie</td><td class="fija">30-09-2027</td><td>Compras</td></tr>
+</table></div>
+<p class="fuente">P-301 Plan</p>
+
+<h3>Qué frena el segundo prototipo</h3>
+<ul>
+<li>Los motores no tienen proveedor ni precio. Es el hallazgo que bloquea (H-05).</li>
+<li>Faltan 6 referencias de piezas: ruedas, motores, anclajes, caja de carga, cabina y conectores de potencia.</li>
+<li>El modelo 3D del chasis está sin cerrar.</li>
+<li>La quinta rueda y la batería de 120 Ah están sin decidir, y las dos cambian el montaje.</li>
+</ul>
+<p class="fuente">P-301 Fabricación, 2 y 3 · P-301 Hallazgos</p>
+
+<h3>El fusible</h3>
+<p>Lleva un <strong>fusible general de 50 A</strong>. Hasta el 10-12-2026 era de 40 A, y se subió porque a plena potencia el coche pide 43,9 A. El ensayo repetido <span class="bien">cumple</span>.</p>
+<p class="fuente">P-301 Electrónica de control, 2 · P-301 Ensayos, E-05 y E-06</p>
+
+<h3>Propuestas sin decidir</h3>
+<p>Ninguna vale todavía.</p>
+<div class="tabla"><table>
+<tr><th>Propuesta</th><th>De</th><th>Lo que hay que saber</th></tr>
+<tr><td>Quinta rueda</td><td>Mecánica</td><td><span class="mal">No cabe tal como está.</span> Cinco motores de 500 W más 96 W de control y luces son 2.596 W, que a 48 V dan 54,1 A. Las cuatro salidas de la placa están ocupadas. Con sus 14 kg, el coche pasa de 320 a 334 kg, y el límite es 330.</td></tr>
+<tr><td>Batería de 120 Ah</td><td>Electrónica</td><td>Daría unas 6,4 horas en vez de 5,3, con un consumo estimado de 900 W. Suma 8 kg y deja el coche en 328 kg. Faltan el precio y el plazo.</td></tr>
+<tr><td>Velocidad máxima de 30 km/h</td><td>Software</td><td>Falta mirar la frenada (Calidad) y cuánto baja la autonomía (Electrónica).</td></tr>
+<tr><td>Color del coche</td><td>Electrónica</td><td>Creada hoy, por la visibilidad en carretera. Falta decir qué color. El coche está pensado para un recinto, no para la carretera.</td></tr>
+</table></div>
+<p class="fuente">P-301, carpeta cambios · Electrónica de control, 3 y 4 · Diseño mecánico, 1 y 2 · Requisitos, R01 y R04 · Diseño base, 1. Las sumas de corriente y de masa son cuentas hechas para este resumen.</p>
+
+<h3>Lo que le toca a Electrónica</h3>
+<ul>
+<li><strong>T-03:</strong> medir el consumo medio en un recorrido de verdad, para el 29-01-2027.</li>
+<li><strong>T-04:</strong> elegir el conector de la batería. No tiene fecha en Tareas.</li>
+</ul>
+<p class="fuente">P-301 Tareas · P-301 Reunión 2026-12-11</p>
+
+<h2>Los proyectos con más retraso</h2>
+<p>Ordenados por su entrega más atrasada. En los cinco es «Requisitos aprobados».</p>
+<div class="tabla"><table>
+<tr><th>Proyecto</th><th>Tenía que estar</th><th class="num">Retraso</th><th>Responsable</th></tr>
+<tr><td><strong>P-205 Molinillo de café</strong></td><td class="fija">28-08-2026</td><td class="num mal">111 días</td><td>Mecánica</td></tr>
+<tr><td>P-217 Arrocera</td><td class="fija">06-09-2026</td><td class="num">102 días</td><td>Mecánica</td></tr>
+<tr><td>P-104 Cafetera de cápsulas</td><td class="fija">09-09-2026</td><td class="num">99 días</td><td>Calidad</td></tr>
+<tr><td>P-218 Yogurtera</td><td class="fija">22-09-2026</td><td class="num">86 días</td><td>Calidad</td></tr>
+<tr><td>P-209 Exprimidor eléctrico</td><td class="fija">25-09-2026</td><td class="num">83 días</td><td>Software</td></tr>
+</table></div>
+<p class="fuente">El Plan de cada proyecto. Días contados hasta el 17-12-2026.</p>
+<ul>
+<li>El P-205 tiene además la revisión de diseño 42 días tarde, también de Mecánica.</li>
+<li>El P-104 puede ser más urgente: su ficha ya dice Producción, con seis entregas sin hacer y 12 muestras que no cumplen.</li>
+<li>En total hay 32 entregas con la fecha pasada en 47 proyectos. Puede que algunas estén hechas y nadie las haya marcado.</li>
+</ul>
+<p class="fuente">Gestión, «Fases que no cuadran con el plan»</p>
+</main></body></html>
