@@ -4,7 +4,7 @@ tipo: demos
 
 # Demos
 
-43 demos cortas, agrupadas por lo que hace falta para hacerlas. Van de menos a más, y casi todas se pueden hacer sueltas.
+50 demos cortas, agrupadas por lo que hace falta para hacerlas. Van de menos a más, y casi todas se pueden hacer sueltas.
 
 ## Antes de empezar
 
@@ -83,6 +83,22 @@ Los agentes se apoyan en varias skills para hacer un trabajo entero.
 | [[Demo 28 De la reunión a las tareas]] | gestor, con acta-reunion y tareas | 8 |
 | [[Demo 29 Repaso a la documentación]] | documentalista, con consultar y completar-proyecto | 8 |
 
+## Imágenes y diagramas
+
+Planos, capturas, fotos y gráficos, con su texto al lado para poder preguntar por ellos.
+
+**Dónde:** Claude Code.
+
+| Demo | Se apoya en | Min |
+|---|---|---|
+| [[Demo 30 Qué se ve en una foto]] | imagenes | 4 |
+| [[Demo 31 De cuatro a cinco ruedas]] | imagenes | 5 |
+| [[Demo 32 Guardar una captura de 3D]] | imagenes | 7 |
+| [[Demo 33 Un diagrama desde un documento]] | diagramas | 5 |
+| [[Demo 34 Un gráfico con los datos]] | diagramas | 4 |
+| [[Demo 35 Planos que se quedan viejos]] | delineante, con consultar y diagramas | 6 |
+| [[Demo 36 Una infografía para Dirección]] | delineante, con consultar y diagramas | 8 |
+
 ## Muchos proyectos
 
 Cuarenta y siete productos a la vez: lo que a mano no se hace nunca.
@@ -91,10 +107,10 @@ Cuarenta y siete productos a la vez: lo que a mano no se hace nunca.
 
 | Demo | Se apoya en | Min |
 |---|---|---|
-| [[Demo 30 De qué nos quejamos]] | consultar | 6 |
-| [[Demo 31 Un proveedor que falla]] | consultar, con las fichas de proveedores | 6 |
-| [[Demo 32 Lo que va con retraso]] | informe-semanal | 5 |
-| [[Demo 33 Piezas que nos pueden parar]] | consultar | 4 |
+| [[Demo 37 De qué nos quejamos]] | consultar | 6 |
+| [[Demo 38 Un proveedor que falla]] | consultar, con las fichas de proveedores | 6 |
+| [[Demo 39 Lo que va con retraso]] | informe-semanal | 5 |
+| [[Demo 40 Piezas que nos pueden parar]] | consultar | 4 |
 
 ## En Obsidian
 
@@ -104,9 +120,9 @@ Sin Claude. Lo mismo, visto con los ojos.
 
 | Demo | Min |
 |---|---|
-| [[Demo 34 El mapa de los proyectos]] | 4 |
-| [[Demo 35 Seguir un cambio con el ratón]] | 4 |
-| [[Demo 36 Las propuestas por decidir]] | 3 |
+| [[Demo 41 El mapa de los proyectos]] | 4 |
+| [[Demo 42 Seguir un cambio con el ratón]] | 4 |
+| [[Demo 43 Las propuestas por decidir]] | 3 |
 
 ## Hacerlo vuestro
 
@@ -116,9 +132,9 @@ Crear y corregir las skills y los agentes.
 
 | Demo | Se apoya en | Min |
 |---|---|---|
-| [[Demo 37 Una skill desde cero]] |  | 12 |
-| [[Demo 38 Corregir una skill]] | novedades | 4 |
-| [[Demo 39 Un agente nuevo]] |  | 6 |
+| [[Demo 44 Una skill desde cero]] |  | 12 |
+| [[Demo 45 Corregir una skill]] | novedades | 4 |
+| [[Demo 46 Un agente nuevo]] |  | 6 |
 
 ## Flujos completos
 
@@ -128,10 +144,10 @@ De principio a fin. Para abrir la sesión o para cerrarla.
 
 | Demo | Se apoya en | Min |
 |---|---|---|
-| [[Demo 40 Un cambio de principio a fin]] | proponer-cambio, revisar-propuestas, aplicar-cambio, entregar-word y novedades | 15 |
-| [[Demo 41 De la reunión a los documentos]] | acta-reunion, tareas, proponer-cambio, revisar-propuestas y aplicar-cambio | 15 |
-| [[Demo 42 Del proveedor a la solución]] | consultar, riesgos, tareas y proponer-cambio | 12 |
-| [[Demo 43 Un proyecto que nace]] | nuevo-proyecto, completar-proyecto, riesgos y entregar-word | 15 |
+| [[Demo 47 Un cambio de principio a fin]] | proponer-cambio, revisar-propuestas, aplicar-cambio, entregar-word y novedades | 15 |
+| [[Demo 48 De la reunión a los documentos]] | acta-reunion, tareas, proponer-cambio, revisar-propuestas y aplicar-cambio | 15 |
+| [[Demo 49 Del proveedor a la solución]] | consultar, riesgos, tareas y proponer-cambio | 12 |
+| [[Demo 50 Un proyecto que nace]] | nuevo-proyecto, completar-proyecto, riesgos y entregar-word | 15 |
 
 ## Qué demos cuentan cada parte del flujo
 
@@ -142,12 +158,13 @@ De principio a fin. Para abrir la sesión o para cerrarla.
 | Proponer | 6 y 12 |
 | Revisar | 21, 24 y 26 |
 | Decidir y aplicar | 13 y 14 |
-| Comprobar | 5 y 35 |
+| Comprobar | 5 y 42 |
 | Entregar | 16 |
-| Todo seguido | 40 |
+| Enseñar | 31, 33 y 36 |
+| Todo seguido | 47 |
 
 ## Si hay poco tiempo
 
-- **Diez minutos:** la 1, la 5 y la 34.
+- **Diez minutos:** la 1, la 5 y la 41.
 - **Media hora:** la 4, la 10, la 24 y la 14.
-- **Para quien no ha visto nada:** la 40, despacio.
+- **Para quien no ha visto nada:** la 47, despacio.

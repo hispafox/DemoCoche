@@ -28,4 +28,4 @@ El gráfico sale de los requisitos. Si cambia uno, se pide otra vez. En [[Cuadro
 > [!example] Pruébalo tú
 > Haz el de consumo de la familia Café y bebidas.
 
-← [[Demo 33 Un diagrama desde un documento]] · [[Demos]] · [[Demo 35 ¿Están al día los planos?]] →
+← [[Demo 33 Un diagrama desde un documento]] · [[Demos]] · [[Demo 35 Planos que se quedan viejos]] →

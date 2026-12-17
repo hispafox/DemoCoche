@@ -44,7 +44,8 @@ Se enseña en Obsidian, sin Claude todavía:
 
 1. [[Inicio]], con los proyectos y las propuestas por decidir.
 2. [[P-101 Diseño base]], y al lado su Word de `material/`. Es el mismo documento. En el Markdown se ven las tablas y los dos esquemas.
-3. La vista de grafo.
+3. [[P-301 Diagramas]], con los planos, el esquema y las fotos del coche.
+4. La vista de grafo y el [[Cuadro de mando]].
 
 ### Preguntar un dato
 
@@ -63,6 +64,8 @@ Son las demos [[Demo 01 Un dato y su sitio]], [[Demo 02 Dos documentos que no co
 La segunda y la tercera pregunta son las que dan juego: los documentos no siempre coinciden y no todo está decidido. Claude lo dice porque las reglas se lo piden.
 
 ### El coche cambia
+
+Se empieza por las imágenes, sin explicar nada: [[Demo 31 De cuatro a cinco ruedas]]. Cuando alguien lo ve, se abre la propuesta.
 
 Mecánica quiere poner una [[P-301 Quinta rueda|quinta rueda]]. Se reparten los departamentos y cada uno pregunta desde el suyo:
 
@@ -124,7 +127,7 @@ Viernes 18 de diciembre, de 11:00 a 14:00.
 Quiero proponer un cambio en el coche. Soy de Calidad.
 ```
 
-Cada uno propone algo, también lo que parezca una ocurrencia. Antes de proponer, se enseña un cambio terminado: [[Demo 35 Seguir un cambio con el ratón]]. La propuesta queda aparte y el documento sigue igual.
+Cada uno propone algo, también lo que parezca una ocurrencia. Antes de proponer, se enseña un cambio terminado: [[Demo 42 Seguir un cambio con el ratón]]. La propuesta queda aparte y el documento sigue igual.
 
 ### Revisar las propuestas
 
@@ -161,7 +164,11 @@ Claude enseña la lista de lo que va a cambiar y espera. Después se mira en Obs
 
 Para cerrar el círculo, Electrónica vuelve a preguntar qué hay de nuevo.
 
-Si el grupo lleva muchos proyectos a la vez, aquí encajan [[Demo 27 El lunes del gestor]] y [[Demo 31 Un proveedor que falla]].
+Si el grupo lleva muchos proyectos a la vez, aquí encajan [[Demo 27 El lunes del gestor]] y [[Demo 38 Un proveedor que falla]].
+
+### Los planos, al día
+
+El cambio aprobado deja viejos los planos de planta. Es la demo [[Demo 35 Planos que se quedan viejos]].
 
 ### El Word para entregar
 
