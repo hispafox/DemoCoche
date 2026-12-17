@@ -47,8 +47,7 @@ Está en **Prototipo** y lleva 2 de 7 entregas. Ninguna va tarde. La fase de la 
 
 Las tareas, una a una, en [[P-233 Tareas]]. Para pasar a Validación le falta:
 
-- Sin entregar: planos para prototipo.
-- Sin entregar: prototipo montado.
+- Sin entregar: planos para prototipo y prototipo montado.
 
 ## Lo que puede salir mal
 

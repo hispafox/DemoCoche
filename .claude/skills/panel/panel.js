@@ -2,7 +2,9 @@ const D = JSON.parse(document.getElementById('datos').textContent);
 const HOY = D.hoy, SEMANA = new Date(Date.parse(HOY) + 7 * 864e5).toISOString().slice(0, 10);
 const $ = id => document.getElementById(id);
 const es = (n, d = 0) => n.toLocaleString('es-ES', {minimumFractionDigits: d, maximumFractionDigits: d, useGrouping: 'always'});
-const dia = s => s ? s.split('-').reverse().join('-') : '';
+// La fecha lleva guiones que no se parten al final de la línea.
+const dia = s => s ? s.split('-').reverse().join('\u2011') : '';
+const entera = t => t.replace(/(\d\d)-(\d\d)-(\d{4})/g, '$1\u2011$2\u2011$3');
 const MESES = ['ene', 'feb', 'mar', 'abr', 'may', 'jun', 'jul', 'ago', 'sep', 'oct', 'nov', 'dic'];
 const suma = (l, f = x => x) => l.reduce((a, x) => a + f(x), 0);
 const cuenta = (l, f = x => x) => { const m = new Map(); l.forEach(x => m.set(f(x), (m.get(f(x)) || 0) + 1)); return [...m].sort((a, b) => b[1] - a[1]); };
@@ -39,7 +41,7 @@ function conGlobo(e, valor, texto) {
   return e;
 }
 
-const FECHA = /^\d\d-\d\d-\d{4}$/;
+const FECHA = /^\d\d\u2011\d\d\u2011\d{4}$/;
 function tabla(cab, filas, num = []) {
   const celda = (c, i) => h('td', {class: num.includes(i) ? 'n' : typeof c === 'string' && FECHA.test(c) && 'f'}, c);
   return h('div', {class: 'rueda'}, h('table', {},
@@ -92,7 +94,7 @@ const VISTAS = {
       ['Entregas con la fecha pasada', pend.filter(e => e.fecha < HOY).length, 'Plan'],
       ['Entregas que vencen en siete días', pend.filter(e => e.fecha >= HOY && e.fecha <= SEMANA).length, 'Plan'],
       ['Tareas sin hacer', tareas.length, 'Tareas'],
-      ['Propuestas por decidir', ps.flatMap(p => p.propuestas).filter(porDecidir).length, 'Cambios'],
+      ['Propuestas por decidir', ps.flatMap(p => p.propuestas).filter(x => porDecidir(x) && suyo(x.propone)).length, 'Cambios'],
       ['Órdenes sin terminar', ps.flatMap(p => p.ordenes).filter(o => o.estado !== 'Terminada').length, 'Fabricación'],
       ['Fases por delante del plan', ps.filter(p => p.no_cuadra.length).length, 'Fases']];
     const uno = n => [[n, 'var(--s1)']];
@@ -109,7 +111,7 @@ const VISTAS = {
     const ens = ['si', 'no', 'pendientes'].map(k => suma(ps, p => p.ensayos[k])), total = suma(ens) || 1;
     const RES = [['Cumplen', 'var(--bien)', '✓'], ['No cumplen', 'var(--mal)', '!'], ['Pendientes', 'var(--nada)', '·']];
     const ensayos = h('div', {}, leyenda(RES.map(r => [`${r[2]} ${r[0]}`, r[1]])), h('div', {class: 'seg'}, ens.map((v, i) => v > 0
-      && conGlobo(h('div', {style: `flex:${v};background:${RES[i][1]}`}, v / total > .08 && `${Math.round(v / total * 100)} %`), es(v), RES[i][0]))));
+      && conGlobo(h('div', {style: `flex:${v};background:${RES[i][1]}${i === 2 ? ';color:#0b0b0b' : ''}`}, v / total > .08 && `${Math.round(v / total * 100)} %`), es(v), RES[i][0]))));
 
     const nc = ps.flatMap(p => p.nc);
     const causas = cuenta(nc, x => x.causa).map(([c]) => [c, [suma(nc.filter(x => x.causa === c), x => x.coste)]]).sort((a, b) => b[1][0] - a[1][0]);
@@ -124,7 +126,7 @@ const VISTAS = {
 
     return [
       h('div', {class: 'cifras'}, cifras.map(([n, v, ir]) => h('button', {class: 'cifra', onclick: () => ve(ir)}, h('b', {}, es(v)), h('span', {}, n)))),
-      h('div', {class: 'rejilla'},
+      h('div', {class: 'rejilla libre'},
         caja('Proyectos por fase', 'Lo que dice la ficha de cada uno', barras(fases, uno('Proyectos')), numeros(['Fase', 'Proyectos'], fases)),
         caja('Tareas por departamento', 'Las que están sin hacer', barras(porDep, SERIES), numeros(['Departamento', ...SERIES.map(s => s[0])], porDep)),
         vienen(pend),
@@ -148,7 +150,7 @@ const VISTAS = {
     return caja('Cómo está cada proyecto', 'Lo hecho, lo que falta y lo primero que hay que hacer. El nombre abre el detalle', tabla(['Proyecto', 'Fase', 'Entregas hechas', 'Ensayos que cumplen', 'Tareas sin hacer', 'Lo siguiente'], ps.map(p => {
       const e = p.plan.filter(x => x.estado === 'Entregado').length, t = p.ensayos.si + p.ensayos.no + p.ensayos.pendientes;
       return [boton(p), p.fase, h('div', {class: 'con'}, medidor(e, p.plan.length, 'Entregas hechas'), `${e} de ${p.plan.length}`), h('div', {class: 'con'}, medidor(p.ensayos.si, t, 'Ensayos que cumplen'), `${es(p.ensayos.si)} de ${es(t)}`),
-        es(p.tareas.filter(x => x.estado !== 'Hecha').length), p.sigue[0] || ''];
+        es(p.tareas.filter(x => x.estado !== 'Hecha').length), entera(p.sigue[0] || '')];
     }), [4]), null, true);
   },
 
@@ -249,13 +251,13 @@ function abrir(p) {
       h('div', {}, h('h2', {}, `${p.cod} ${p.nombre}`), h('p', {class: 'sub'}, `${p.familia}. Fase: ${p.fase}. Entrega: ${dia(p.entrega)}. Coste objetivo: ${es(p.coste)} €`), p.no_cuadra.length > 0 && marca('ojo', 'La fase va por delante del plan')),
       h('button', {class: 'cerrar', onclick: () => d.close()}, 'Cerrar')),
     h('h3', {}, 'Abrir en Obsidian'), h('p', {class: 'docs'}, doc(p.carpeta, 'Ficha'), doc(`${p.cod} Estado`, 'Estado'), docs.map(n => doc(`${p.cod} ${n}`, n))),
-    h('h3', {}, 'Lo siguiente'), h('ol', {}, p.sigue.map(x => h('li', {}, x))),
+    h('h3', {}, 'Lo siguiente'), h('ol', {}, p.sigue.map(x => h('li', {}, entera(x)))),
     h('h3', {}, 'Hecho y por hacer'), tabla(['', 'Hecho', 'Falta'], [
       ['Entregas', es(p.plan.filter(e => e.estado === 'Entregado').length), es(p.plan.filter(e => e.estado !== 'Entregado').length)],
       ['Ensayos', `${es(p.ensayos.si)} que cumplen`, `${es(p.ensayos.pendientes)} por hacer y ${es(p.ensayos.no)} que no cumplen`],
       ['Tareas', es(p.tareas.length - vivas.length), es(vivas.length)],
       ['Piezas críticas', `${es(p.criticas - p.sin_existencias.length)} en el almacén`, `${es(p.sin_existencias.length)} a cero`],
-      ['Cambios', `${es(p.propuestas.filter(x => x.estado === 'aplicada').length)} aplicados`, `${es(p.propuestas.filter(porDecidir).length)} por decidir`]]),
+      ['Cambios', `Aplicados: ${es(p.propuestas.filter(x => x.estado === 'aplicada').length)}`, `Por decidir: ${es(p.propuestas.filter(porDecidir).length)}`]]),
     h('h3', {}, 'Plan'), tabla(['Entrega', 'Fecha', 'Responsable', 'Cómo va'], p.plan.map(e => [e.que, dia(e.fecha), e.quien, marca(...comoVa(e))])),
     p.siguiente && [h('h3', {}, `Para pasar a ${p.siguiente}`), p.para_pasar.length ? h('ul', {}, p.para_pasar.map(x => h('li', {}, x))) : marca('bien', 'No le falta nada')],
     p.propuestas.length > 0 && [h('h3', {}, 'Cambios'), tabla(['Propuesta', 'Propone', 'Cómo está'], p.propuestas.map(x => [enlaceCambio(p, x), x.propone, marca(...dePropuesta(x.estado))]))],
@@ -275,7 +277,7 @@ function pinta() {
   globo.style.display = 'none';
   [...$('pestanas').children].forEach(b => b.setAttribute('aria-selected', b.dataset.v === actual));
   $('filtros').hidden = actual === 'Skills y agentes';
-  $('cuantos').textContent = `${ps.length} de ${D.proyectos.length} proyectos`;
+  $('cuantos').textContent = `${ps.length} de ${D.proyectos.length} proyectos` + (F.dep ? '. El departamento filtra entregas, tareas, cambios y riesgos' : '');
   $('quitar').hidden = !Object.values(F).some(Boolean);
   $('vista').replaceChildren(...[VISTAS[actual](ps)].flat(9));
 }

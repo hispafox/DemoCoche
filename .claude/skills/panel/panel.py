@@ -67,14 +67,16 @@ def departamento(s):
 
 def lo_que_falta(fase, p):
     """Lo que no se cumple para estar en esa fase. Es la tabla de la skill pasar-de-fase."""
-    falta = []
+    falta, sin_entregar = [], []
     piden = {"Diseño": ["Requisitos aprobados"], "Prototipo": ["Revisión de diseño", "Planos para prototipo"],
              "Validación": ["Prototipo montado"], "Producción": ["Informe de ensayos", "Expediente técnico"]}
     for i in range(1, FASES.index(fase) + 1 if fase in FASES else 0):
         for nombre in piden[FASES[i]]:
             e = next((x for x in p["plan"] if x["que"] == nombre), None)
             if e and e["estado"] != "Entregado":
-                falta.append(f"Sin entregar: {nombre[0].lower() + nombre[1:]}")
+                sin_entregar.append(nombre[0].lower() + nombre[1:])
+    if sin_entregar:
+        falta.append("Sin entregar: " + " y ".join([", ".join(sin_entregar[:-1])] * (len(sin_entregar) > 1) + sin_entregar[-1:]))
     if fase in ("Validación", "Producción") and p["criticas_sin_proveedor"]:
         falta.append(f"Piezas críticas sin proveedor: {p['criticas_sin_proveedor']}")
     if fase == "Producción":

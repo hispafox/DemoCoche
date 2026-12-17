@@ -48,9 +48,7 @@ Está en **Validación** y lleva 3 de 7 entregas. Ninguna va tarde. La fase de l
 
 Las tareas, una a una, en [[P-103 Tareas]]. Para pasar a Producción le falta:
 
-- Sin entregar: prototipo montado.
-- Sin entregar: informe de ensayos.
-- Sin entregar: expediente técnico.
+- Sin entregar: prototipo montado, informe de ensayos y expediente técnico.
 - Ensayos pendientes: 13.
 - Muestras que no cumplen: 6.
 

@@ -41,7 +41,7 @@ flowchart LR
 
 ## Con qué probarla
 
-Uno que puede pasar: la nevera para vinos (P-223). Uno al que le falta poco: el coche. Uno en el que la ficha miente: la cafetera de cápsulas (P-104).
+Uno que puede pasar: la nevera para vinos (P-223). Uno al que le falta poco: el coche. Uno en el que la ficha y el plan no coinciden: la cafetera de cápsulas (P-104).
 
 Demos: [[Demo 22 Listo para la fase siguiente]], [[Demo 40 El gestor prepara la mañana]], [[Demo 53 La ficha dice una cosa]] y [[Demo 64 Del encargo a la fábrica]].
 

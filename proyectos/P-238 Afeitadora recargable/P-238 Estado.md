@@ -48,10 +48,7 @@ Está en **Validación** y lleva 2 de 7 entregas. Ninguna va tarde. La fase de l
 
 Las tareas, una a una, en [[P-238 Tareas]]. Para pasar a Producción le falta:
 
-- Sin entregar: planos para prototipo.
-- Sin entregar: prototipo montado.
-- Sin entregar: informe de ensayos.
-- Sin entregar: expediente técnico.
+- Sin entregar: planos para prototipo, prototipo montado, informe de ensayos y expediente técnico.
 - Ensayos pendientes: 9.
 - Muestras que no cumplen: 7.
 

@@ -48,10 +48,7 @@ Está en **Validación** y lleva 2 de 7 entregas. 2 van tarde. La fase de la fic
 
 Las tareas, una a una, en [[P-235 Tareas]]. Para pasar a Producción le falta:
 
-- Sin entregar: planos para prototipo.
-- Sin entregar: prototipo montado.
-- Sin entregar: informe de ensayos.
-- Sin entregar: expediente técnico.
+- Sin entregar: planos para prototipo, prototipo montado, informe de ensayos y expediente técnico.
 - Ensayos pendientes: 20.
 - Muestras que no cumplen: 4.
 

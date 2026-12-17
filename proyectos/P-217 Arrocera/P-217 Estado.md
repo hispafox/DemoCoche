@@ -48,11 +48,7 @@ Está en **Validación** y lleva 1 de 7 entregas. Una va tarde. La fase de la fi
 
 Las tareas, una a una, en [[P-217 Tareas]]. Para pasar a Producción le falta:
 
-- Sin entregar: requisitos aprobados.
-- Sin entregar: planos para prototipo.
-- Sin entregar: prototipo montado.
-- Sin entregar: informe de ensayos.
-- Sin entregar: expediente técnico.
+- Sin entregar: requisitos aprobados, planos para prototipo, prototipo montado, informe de ensayos y expediente técnico.
 - Ensayos pendientes: 13.
 - Muestras que no cumplen: 8.
 

@@ -48,8 +48,7 @@ Está en **Prototipo** y lleva 2 de 7 entregas. Una va tarde. La fase de la fich
 
 Las tareas, una a una, en [[P-222 Tareas]]. Para pasar a Validación le falta:
 
-- Sin entregar: planos para prototipo.
-- Sin entregar: prototipo montado.
+- Sin entregar: planos para prototipo y prototipo montado.
 - Hallazgos que bloquean: 1.
 
 ## Lo que puede salir mal

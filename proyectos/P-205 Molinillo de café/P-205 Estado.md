@@ -48,10 +48,7 @@ Todavía nada entregado.
 
 Las tareas, una a una, en [[P-205 Tareas]]. Para pasar a Validación le falta:
 
-- Sin entregar: requisitos aprobados.
-- Sin entregar: revisión de diseño.
-- Sin entregar: planos para prototipo.
-- Sin entregar: prototipo montado.
+- Sin entregar: requisitos aprobados, revisión de diseño, planos para prototipo y prototipo montado.
 
 ## Lo que puede salir mal
 

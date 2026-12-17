@@ -24,11 +24,13 @@ main{max-width:1320px;margin:auto;padding:18px 24px 60px}
 .filtros input{flex:1 1 220px;max-width:320px}
 .cuantos{color:var(--tinta2);font-size:13px}
 .cifras{display:grid;grid-template-columns:repeat(auto-fit,minmax(160px,1fr));background:var(--sup);border:1px solid var(--raya);border-radius:8px;margin-bottom:18px;overflow:hidden}
-.cifra{padding:14px 18px;border:0;box-shadow:1px 1px 0 var(--raya);background:none;text-align:left;cursor:pointer;display:block;align-self:stretch}
+.cifra{padding:14px 18px;border:0;box-shadow:1px 1px 0 var(--raya);background:none;text-align:left;cursor:pointer;display:flex;flex-direction:column;justify-content:flex-start}
 .cifra:hover{background:var(--lava)}
 .cifra b{display:block;font-size:30px;font-weight:650;line-height:1.15;letter-spacing:-.02em}
 .cifra span{color:var(--tinta2);font-size:13px;line-height:1.3;display:block}
 .rejilla{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,400px),1fr));gap:18px}
+.rejilla.libre{display:block;columns:3 370px;column-gap:18px}
+.rejilla.libre .caja{break-inside:avoid;margin-bottom:18px}
 .caja{background:var(--sup);border:1px solid var(--raya);border-radius:8px;padding:16px 18px;min-width:0}
 .ancha{grid-column:1/-1}
 h2{font-size:16px;margin:0;font-weight:650}

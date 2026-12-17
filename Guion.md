@@ -168,7 +168,7 @@ Claude enseña la lista de lo que va a cambiar y espera. Después se mira en Obs
 
 Para cerrar el círculo, Electrónica vuelve a preguntar qué hay de nuevo.
 
-Si el grupo lleva muchos proyectos a la vez, aquí encajan [[Demo 37 El lunes del gestor]] y [[Demo 50 Un proveedor que falla]].
+Si el grupo lleva muchos proyectos a la vez, aquí encajan [[Demo 37 El lunes del gestor]], [[Demo 50 Un proveedor que falla]] y el panel: [[Demo 57 El panel y la ficha]] y [[Demo 24 Poner al día el panel]].
 
 ### Los planos, al día
 
@@ -193,7 +193,7 @@ Se prueba en una conversación nueva, sin decir su nombre.
 ### Llevarlo al equipo
 
 - **Para empezar mañana:** una carpeta en Drive, un proyecto por persona y las mismas instrucciones. Está en [[Cómo se usa]].
-- **Para montarlo con lo vuestro:** los quince pasos de [[Montarlo desde cero]]. Con los cinco primeros ya se trabaja.
+- **Para montarlo con lo vuestro:** los dieciocho pasos de [[Montarlo desde cero]]. Con los cinco primeros ya se trabaja.
 - **Cuando haya muchas tareas:** la lista pasa a la herramienta que ya use el equipo, o a GitHub, donde queda quién pidió cada cosa y qué se hizo.
 - **Cuando haya muchos documentos:** Graphify saca un mapa de lo que hay y de cómo se relaciona.
 - **Más adelante:** los servidores de documentación y de encargos que se vieron el miércoles. Las reglas, las skills y los documentos de este vault valen también allí.

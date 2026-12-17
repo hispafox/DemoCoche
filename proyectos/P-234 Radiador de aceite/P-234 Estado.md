@@ -47,9 +47,7 @@ Está en **Prototipo** y lleva 1 de 7 entregas. 2 van tarde. La fase de la ficha
 
 Las tareas, una a una, en [[P-234 Tareas]]. Para pasar a Validación le falta:
 
-- Sin entregar: revisión de diseño.
-- Sin entregar: planos para prototipo.
-- Sin entregar: prototipo montado.
+- Sin entregar: revisión de diseño, planos para prototipo y prototipo montado.
 
 ## Lo que puede salir mal
 

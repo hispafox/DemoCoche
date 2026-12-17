@@ -54,38 +54,38 @@ En 40 de 47 proyectos, la ficha dice una fase y a los documentos les falta algo 
 
 | Proyecto | Su ficha dice | Lo que falta |
 |---|---|---|
-| [[P-104 Cafetera de cápsulas]] | Producción | Sin entregar: requisitos aprobados. Sin entregar: revisión de diseño. Sin entregar: planos para prototipo. Sin entregar: prototipo montado. Sin entregar: informe de ensayos. Sin entregar: expediente técnico. Muestras que no cumplen: 12 |
-| [[P-202 Hervidor de agua de 1,7 litros]] | Producción | Sin entregar: requisitos aprobados. Sin entregar: planos para prototipo. Sin entregar: prototipo montado. Sin entregar: informe de ensayos. Sin entregar: expediente técnico. Muestras que no cumplen: 4 |
-| [[P-203 Cafetera de goteo]] | Producción | Sin entregar: planos para prototipo. Sin entregar: prototipo montado. Sin entregar: informe de ensayos. Sin entregar: expediente técnico. Muestras que no cumplen: 5 |
-| [[P-204 Cafetera exprés manual]] | Producción | Sin entregar: planos para prototipo. Sin entregar: prototipo montado. Sin entregar: informe de ensayos. Sin entregar: expediente técnico. Muestras que no cumplen: 5 |
-| [[P-207 Robot de cocina]] | Producción | Sin entregar: planos para prototipo. Sin entregar: prototipo montado. Sin entregar: informe de ensayos. Sin entregar: expediente técnico. Muestras que no cumplen: 5 |
-| [[P-209 Exprimidor eléctrico]] | Producción | Sin entregar: requisitos aprobados. Sin entregar: planos para prototipo. Sin entregar: prototipo montado. Sin entregar: informe de ensayos. Sin entregar: expediente técnico. Muestras que no cumplen: 3 |
-| [[P-215 Microondas de 23 litros]] | Producción | Sin entregar: prototipo montado. Sin entregar: informe de ensayos. Sin entregar: expediente técnico. Muestras que no cumplen: 3. Hallazgos que bloquean: 1 |
-| [[P-216 Olla de cocción lenta]] | Producción | Sin entregar: planos para prototipo. Sin entregar: prototipo montado. Sin entregar: informe de ensayos. Sin entregar: expediente técnico. Muestras que no cumplen: 3 |
-| [[P-220 Deshidratador de alimentos]] | Producción | Sin entregar: prototipo montado. Sin entregar: informe de ensayos. Sin entregar: expediente técnico. Muestras que no cumplen: 3 |
-| [[P-224 Aspiradora sin cable]] | Producción | Sin entregar: revisión de diseño. Sin entregar: planos para prototipo. Sin entregar: prototipo montado. Sin entregar: informe de ensayos. Sin entregar: expediente técnico. Muestras que no cumplen: 4 |
-| [[P-225 Aspiradora de trineo]] | Producción | Sin entregar: planos para prototipo. Sin entregar: prototipo montado. Sin entregar: informe de ensayos. Sin entregar: expediente técnico. Muestras que no cumplen: 7 |
-| [[P-228 Plancha de vapor]] | Producción | Sin entregar: revisión de diseño. Sin entregar: planos para prototipo. Sin entregar: prototipo montado. Sin entregar: informe de ensayos. Sin entregar: expediente técnico. Muestras que no cumplen: 7 |
-| [[P-231 Ventilador de torre]] | Producción | Sin entregar: planos para prototipo. Sin entregar: prototipo montado. Sin entregar: informe de ensayos. Sin entregar: expediente técnico. Muestras que no cumplen: 4 |
-| [[P-236 Deshumidificador de 12 litros]] | Producción | Sin entregar: prototipo montado. Sin entregar: informe de ensayos. Sin entregar: expediente técnico. Muestras que no cumplen: 1 |
-| [[P-237 Secador de pelo]] | Producción | Sin entregar: planos para prototipo. Sin entregar: prototipo montado. Sin entregar: informe de ensayos. Sin entregar: expediente técnico. Muestras que no cumplen: 2 |
+| [[P-104 Cafetera de cápsulas]] | Producción | Sin entregar: requisitos aprobados, revisión de diseño, planos para prototipo, prototipo montado, informe de ensayos y expediente técnico. Muestras que no cumplen: 12 |
+| [[P-202 Hervidor de agua de 1,7 litros]] | Producción | Sin entregar: requisitos aprobados, planos para prototipo, prototipo montado, informe de ensayos y expediente técnico. Muestras que no cumplen: 4 |
+| [[P-203 Cafetera de goteo]] | Producción | Sin entregar: planos para prototipo, prototipo montado, informe de ensayos y expediente técnico. Muestras que no cumplen: 5 |
+| [[P-204 Cafetera exprés manual]] | Producción | Sin entregar: planos para prototipo, prototipo montado, informe de ensayos y expediente técnico. Muestras que no cumplen: 5 |
+| [[P-207 Robot de cocina]] | Producción | Sin entregar: planos para prototipo, prototipo montado, informe de ensayos y expediente técnico. Muestras que no cumplen: 5 |
+| [[P-209 Exprimidor eléctrico]] | Producción | Sin entregar: requisitos aprobados, planos para prototipo, prototipo montado, informe de ensayos y expediente técnico. Muestras que no cumplen: 3 |
+| [[P-215 Microondas de 23 litros]] | Producción | Sin entregar: prototipo montado, informe de ensayos y expediente técnico. Muestras que no cumplen: 3. Hallazgos que bloquean: 1 |
+| [[P-216 Olla de cocción lenta]] | Producción | Sin entregar: planos para prototipo, prototipo montado, informe de ensayos y expediente técnico. Muestras que no cumplen: 3 |
+| [[P-220 Deshidratador de alimentos]] | Producción | Sin entregar: prototipo montado, informe de ensayos y expediente técnico. Muestras que no cumplen: 3 |
+| [[P-224 Aspiradora sin cable]] | Producción | Sin entregar: revisión de diseño, planos para prototipo, prototipo montado, informe de ensayos y expediente técnico. Muestras que no cumplen: 4 |
+| [[P-225 Aspiradora de trineo]] | Producción | Sin entregar: planos para prototipo, prototipo montado, informe de ensayos y expediente técnico. Muestras que no cumplen: 7 |
+| [[P-228 Plancha de vapor]] | Producción | Sin entregar: revisión de diseño, planos para prototipo, prototipo montado, informe de ensayos y expediente técnico. Muestras que no cumplen: 7 |
+| [[P-231 Ventilador de torre]] | Producción | Sin entregar: planos para prototipo, prototipo montado, informe de ensayos y expediente técnico. Muestras que no cumplen: 4 |
+| [[P-236 Deshumidificador de 12 litros]] | Producción | Sin entregar: prototipo montado, informe de ensayos y expediente técnico. Muestras que no cumplen: 1 |
+| [[P-237 Secador de pelo]] | Producción | Sin entregar: planos para prototipo, prototipo montado, informe de ensayos y expediente técnico. Muestras que no cumplen: 2 |
 | [[P-103 Batidora de vaso]] | Validación | Sin entregar: prototipo montado |
-| [[P-217 Arrocera]] | Validación | Sin entregar: requisitos aprobados. Sin entregar: planos para prototipo. Sin entregar: prototipo montado |
-| [[P-218 Yogurtera]] | Validación | Sin entregar: requisitos aprobados. Sin entregar: prototipo montado |
-| [[P-229 Centro de planchado]] | Validación | Sin entregar: planos para prototipo. Sin entregar: prototipo montado |
-| [[P-235 Humidificador ultrasónico]] | Validación | Sin entregar: planos para prototipo. Sin entregar: prototipo montado |
-| [[P-238 Afeitadora recargable]] | Validación | Sin entregar: planos para prototipo. Sin entregar: prototipo montado |
-| [[P-102 Freidora de aire de 4 litros]] | Prototipo | Sin entregar: revisión de diseño. Sin entregar: planos para prototipo |
+| [[P-217 Arrocera]] | Validación | Sin entregar: requisitos aprobados, planos para prototipo y prototipo montado |
+| [[P-218 Yogurtera]] | Validación | Sin entregar: requisitos aprobados y prototipo montado |
+| [[P-229 Centro de planchado]] | Validación | Sin entregar: planos para prototipo y prototipo montado |
+| [[P-235 Humidificador ultrasónico]] | Validación | Sin entregar: planos para prototipo y prototipo montado |
+| [[P-238 Afeitadora recargable]] | Validación | Sin entregar: planos para prototipo y prototipo montado |
+| [[P-102 Freidora de aire de 4 litros]] | Prototipo | Sin entregar: revisión de diseño y planos para prototipo |
 | [[P-106 Purificador de aire]] | Prototipo | Sin entregar: planos para prototipo. Hallazgos que bloquean: 1 |
-| [[P-205 Molinillo de café]] | Prototipo | Sin entregar: requisitos aprobados. Sin entregar: revisión de diseño. Sin entregar: planos para prototipo |
-| [[P-206 Batidora de mano]] | Prototipo | Sin entregar: revisión de diseño. Sin entregar: planos para prototipo |
-| [[P-208 Amasadora planetaria]] | Prototipo | Sin entregar: revisión de diseño. Sin entregar: planos para prototipo |
-| [[P-212 Gofrera]] | Prototipo | Sin entregar: revisión de diseño. Sin entregar: planos para prototipo. Hallazgos que bloquean: 1 |
+| [[P-205 Molinillo de café]] | Prototipo | Sin entregar: requisitos aprobados, revisión de diseño y planos para prototipo |
+| [[P-206 Batidora de mano]] | Prototipo | Sin entregar: revisión de diseño y planos para prototipo |
+| [[P-208 Amasadora planetaria]] | Prototipo | Sin entregar: revisión de diseño y planos para prototipo |
+| [[P-212 Gofrera]] | Prototipo | Sin entregar: revisión de diseño y planos para prototipo. Hallazgos que bloquean: 1 |
 | [[P-222 Campana extractora de 60 cm]] | Prototipo | Sin entregar: planos para prototipo. Hallazgos que bloquean: 1 |
 | [[P-227 Fregona a vapor]] | Prototipo | Sin entregar: revisión de diseño |
 | [[P-232 Ventilador de techo]] | Prototipo | Hallazgos que bloquean: 1 |
 | [[P-233 Calefactor cerámico]] | Prototipo | Sin entregar: planos para prototipo |
-| [[P-234 Radiador de aceite]] | Prototipo | Sin entregar: revisión de diseño. Sin entregar: planos para prototipo |
+| [[P-234 Radiador de aceite]] | Prototipo | Sin entregar: revisión de diseño y planos para prototipo |
 | [[P-239 Cepillo de dientes eléctrico]] | Prototipo | Sin entregar: planos para prototipo |
 | [[P-240 Báscula de cocina]] | Prototipo | Sin entregar: revisión de diseño |
 | [[P-301 Coche de reparto]] | Prototipo | Hallazgos que bloquean: 1 |
