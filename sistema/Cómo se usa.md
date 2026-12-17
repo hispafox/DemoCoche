@@ -18,11 +18,11 @@ Hay tres maneras de entrar, y las tres leen los mismos documentos.
 2. En Obsidian, «Abrir carpeta como bóveda» y elige `DemoCoche`.
 3. Empieza por [[Inicio]].
 
-La vista de grafo pinta la tostadora de naranja, el coche de azul, los departamentos de verde y esta documentación de morado.
+La vista de grafo pinta el coche de azul, la tostadora de naranja, los departamentos de verde, los proveedores de amarillo, las familias de rojo, y las demos, los procesos y esta documentación de morado.
 
 ## En el chat, con Google Drive
 
-1. Sube a una carpeta de Drive llamada «DemoCoche» las carpetas `proyectos`, `departamentos` y `plantillas`.
+1. Sube a una carpeta de Drive llamada «DemoCoche» las carpetas `proyectos`, `proveedores`, `familias`, `departamentos` y `plantillas`. Para empezar basta con las del coche y la tostadora.
 2. En Claude, crea un proyecto tuyo y conecta Google Drive.
 3. Copia el texto de `CLAUDE.md` en las instrucciones del proyecto y añade esta línea al final:
 

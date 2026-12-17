@@ -1,0 +1,18 @@
+filters:
+  and:
+    - 'tipo == "proveedor"'
+properties:
+  note.proyectos:
+    displayName: Proyectos
+  note.piezas:
+    displayName: Piezas
+  note.criticas_sin_existencias:
+    displayName: Críticas sin existencias
+views:
+  - type: table
+    name: Proveedores
+    order:
+      - file.name
+      - note.proyectos
+      - note.piezas
+      - note.criticas_sin_existencias

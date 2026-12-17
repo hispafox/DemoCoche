@@ -4,12 +4,12 @@ tipo: guion
 
 # Guion
 
-Dos sesiones. En la primera se pregunta y en la segunda se decide. Los tiempos son orientativos: si el grupo trae un caso suyo, manda el caso.
+Dos sesiones, con las [[Demos]] como cantera: cada apartado dice cuáles le van. En la primera se pregunta y en la segunda se decide. Los tiempos son orientativos: si el grupo trae un caso suyo, manda el caso.
 
 ## Antes de empezar
 
 - [ ] La carpeta `DemoCoche`, abierta en Obsidian y en Claude Code.
-- [ ] Las carpetas `proyectos`, `departamentos` y `plantillas`, subidas a Drive, y el proyecto de Claude creado. Los pasos están en [[Cómo se usa]].
+- [ ] En Drive, las carpetas del coche y de la tostadora, con `departamentos` y `plantillas`, y el proyecto de Claude creado. Los pasos están en [[Cómo se usa]].
 - [ ] La pregunta del fusible, probada en el chat. Si Drive no lee el Markdown, la primera parte se hace con los Word de `material/`.
 
 ---
@@ -58,7 +58,9 @@ En el chat, con la carpeta de Drive. Cada uno, desde su cuenta.
 | ¿Cuántas ruedas lleva el coche? | Cuatro. Hay una propuesta de poner una quinta, sin decidir |
 | ¿De qué color es el coche? | No está en los documentos |
 
-La segunda y la tercera son las que dan juego: los documentos no siempre coinciden y no todo está decidido. Claude lo dice porque las reglas se lo piden.
+Son las demos [[Demo 01 Un dato y su sitio]], [[Demo 02 Dos documentos que no coinciden]] y [[Demo 03 Lo que no está decidido]]. Si sobra tiempo, [[Demo 05 Por qué es así]].
+
+La segunda y la tercera pregunta son las que dan juego: los documentos no siempre coinciden y no todo está decidido. Claude lo dice porque las reglas se lo piden.
 
 ### El coche cambia
 
@@ -72,14 +74,16 @@ Soy de Electrónica. Mecánica propone una quinta rueda en el coche. ¿Qué me s
 |---|---|
 | Electrónica | Cinco motores son 2.500 W y 52,1 A. Con el control, 54,1 A, y el fusible general es de 50 A. Además, las cuatro salidas de la placa están ocupadas |
 | Software | El número de motores está fijo en cuatro. El reparto pasa del 25 % al 20 %, falta una dirección en el bus y la media del patinaje se hace con cinco |
-| Calidad | El coche pasa de 320 a 334 kg en vacío, y el cliente puso el límite en 330 kg. Hay que volver a mirar la frenada y la autonomía |
-| Compras | Un motor y una rueda más, y el coste de materiales tiene un tope de 6.500 € |
+| Calidad | El coche pasa de 320 a 334 kg en vacío, y el cliente puso el límite en 330 kg. Hay que repetir la frenada, que ya iba justa, y la autonomía |
+| Compras | Un motor y una rueda más. Las piezas con precio suman 4.992,30 € sin los motores, que están sin oferta, y el tope es de 6.500 € |
+
+Es la demo [[Demo 04 Preguntar desde tu departamento]].
 
 Mecánica solo quería que el suelo no cediera. El choque con el cliente aparece al preguntar.
 
 ### Lo mismo, con una skill
 
-Tres personas piden lo mismo, cada una con sus palabras, y se comparan las respuestas. Después se enseña [[Skills#novedades|novedades]] en Claude Code:
+Tres personas piden lo mismo, cada una con sus palabras, y se comparan las respuestas. Es la demo [[Demo 09 La misma pregunta de tres maneras]]. Después se enseña [[Skills#novedades|novedades]] en Claude Code:
 
 ```
 Soy de Software. ¿Qué hay nuevo en el coche?
@@ -120,7 +124,7 @@ Viernes 18 de diciembre, de 11:00 a 14:00.
 Quiero proponer un cambio en el coche. Soy de Calidad.
 ```
 
-Cada uno propone algo, también lo que parezca una ocurrencia. La propuesta queda aparte y el documento sigue igual.
+Cada uno propone algo, también lo que parezca una ocurrencia. Antes de proponer, se enseña un cambio terminado: [[Demo 35 Seguir un cambio con el ratón]]. La propuesta queda aparte y el documento sigue igual.
 
 ### Revisar las propuestas
 
@@ -133,11 +137,11 @@ Revisa las propuestas de la tostadora.
 | Propuesta | Lo que tiene que salir |
 |---|---|
 | [[P-101 Tercera ranura]] | Choca con el cliente. La potencia sube a 1.350 W y el límite son 900 W (P-101-R13). Y en monocara, la ranura del medio se tuesta por los dos lados |
-| [[P-101 Cable de red de 1,5 mm2]] | Puede ir adelante si Electrónica lo da por bueno. Resuelve la diferencia entre los dos documentos |
+| [[P-101 Cable de red de 1,5 mm2]] | Va adelante si Electrónica lo da por bueno y cabe en el pasacables. Resuelve la diferencia entre los dos documentos |
 | [[P-101 Ciclo de 300 segundos para el pan grande]] | Choca con el tope de 240 s, que está puesto por seguridad (Diseño base, 7.2) |
-| [[P-101 Música y luces al terminar]] | Descartar. No resuelve nada que haya pedido el cliente |
+| [[P-101 Música y luces al terminar]] | Descartar, o preguntar qué problema resuelve |
 
-Mientras trabajan los agentes, se explica qué es cada uno con el dibujo de [[Agentes]].
+Mientras trabajan los agentes, se explica qué es cada uno con el dibujo de [[Agentes]]. Para verlo con un solo agente, antes, [[Demo 21 Preguntar a Calidad]].
 
 ### Decidir y aplicar
 
@@ -150,12 +154,14 @@ El grupo decide sobre la quinta rueda. Tres salidas posibles:
 Alguien lo firma con su nombre, o con uno inventado:
 
 ```
-Soy Marta, de Dirección. Apruebo la quinta rueda. El cliente acepta 340 kg en vacío. Aplícala.
+Soy Marta Ruiz, de Dirección. Apruebo la quinta rueda. El cliente acepta 340 kg en vacío. Aplícala.
 ```
 
 Claude enseña la lista de lo que va a cambiar y espera. Después se mira en Obsidian: la versión nueva, la fila del historial, la propuesta aplicada y las tareas de cada departamento.
 
 Para cerrar el círculo, Electrónica vuelve a preguntar qué hay de nuevo.
+
+Si el grupo lleva muchos proyectos a la vez, aquí encajan [[Demo 27 El lunes del gestor]] y [[Demo 31 Un proveedor que falla]].
 
 ### El Word para entregar
 

@@ -1,0 +1,18 @@
+filters:
+  and:
+    - 'tipo == "demo"'
+properties:
+  note.grupo:
+    displayName: Grupo
+  note.minutos:
+    displayName: Minutos
+  note.se_apoya_en:
+    displayName: Se apoya en
+views:
+  - type: table
+    name: Demos
+    order:
+      - file.name
+      - note.grupo
+      - note.minutos
+      - note.se_apoya_en

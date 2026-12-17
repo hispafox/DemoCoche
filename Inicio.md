@@ -7,17 +7,20 @@ tipo: portada
 Aquí está lo que el equipo sabe de sus proyectos: los documentos que valen, los cambios que alguien ha propuesto y lo que queda por hacer. Todo es inventado.
 
 > [!question] ¿Solo quieres un dato?
-> Pregúntalo. «¿Cuántos vatios consume la tostadora?» se contesta con el dato y con el sitio del que sale. No abre ninguna petición.
+> Pregúntalo. «¿Qué fusible lleva el coche?» se contesta con el dato y con el sitio del que sale. No abre ninguna petición.
 
-> [!example] ¿Qué ha cambiado?
+> [!example] ¿Qué me he perdido?
 > «Soy de Electrónica. ¿Qué hay nuevo en el coche y qué me toca?»
 
 > [!todo] ¿Quieres cambiar algo?
-> «Quiero proponer un cambio en la tostadora.» Se escribe aparte, se revisa y lo decide una persona.
+> «Quiero proponer un cambio en el coche.» Se escribe aparte, se revisa y lo decide una persona.
 
-## Proyectos
+## Por dónde empezar
 
-![[Proyectos.base]]
+- [[P-301 Coche de reparto]]: el proyecto con más movimiento, y el que más se usa en las demos.
+- [[P-101 Tostadora de dos ranuras]]: un diseño completo, con sus esquemas y su Word original.
+- [[Demos]]: 43 demos cortas, agrupadas por lo que hace falta para hacerlas.
+- [[Guion]]: las dos sesiones.
 
 ## Propuestas por decidir
 
@@ -36,14 +39,20 @@ flowchart LR
     E --> H[Word para entregar]
 ```
 
-## Departamentos
+## Lo que une a los proyectos
 
-[[Mecánica]] · [[Electrónica]] · [[Software]] · [[Calidad]] · [[Compras]]
+- **Departamentos:** [[Mecánica]] · [[Electrónica]] · [[Software]] · [[Calidad]] · [[Compras]]
+- **Familias:** [[Tostar y asar]] · [[Cocinar]] · [[Café y bebidas]] · [[Triturar y mezclar]] · [[Conservar]] · [[Limpieza]] · [[Ropa]] · [[Aire y clima]] · [[Cuidado personal]] · [[Medir]] · [[Vehículos]]
+- **Proveedores:** [[Proveedores P-1xx]] y [[Proveedores P-2xx]]
 
 ## Cómo está hecho
 
 - [[Cómo funciona]]: las carpetas y el camino de un cambio.
+- [[Procesos]]: siete maneras de trabajar, paso a paso.
 - [[Skills]]: qué hace cada una y cómo se le pide.
-- [[Agentes]]: los cinco departamentos.
+- [[Agentes]]: los siete, y en qué skills se apoyan.
 - [[Cómo se usa]]: en Obsidian, en Claude Code y en el chat con Google Drive.
-- [[Guion]]: el guion base de las dos sesiones.
+
+## Todos los proyectos
+
+![[Proyectos.base]]

@@ -10,14 +10,33 @@ El sistema es una carpeta de documentos de texto. Obsidian los enseña, y Claude
 
 | Carpeta | Qué hay |
 |---|---|
-| `material/` | Los Word y el Excel originales, tal como llegaron. No se tocan |
+| `material/` | Los Word y los Excel originales, tal como llegaron. No se tocan |
 | `proyectos/` | Una carpeta por proyecto, con todo en Markdown. Es lo que vale |
-| `proyectos/…/cambios/` | Las propuestas, una por documento |
+| `proveedores/` | Una ficha por proveedor, con los proyectos a los que sirve |
+| `familias/` | Los proyectos que se parecen y qué comparten |
 | `departamentos/` | De qué responde cada uno y qué mira cuando llega un cambio |
-| `plantillas/` | La forma de una propuesta, un proyecto, un documento y una lista de tareas |
-| `entregables/` | Los Word que salen para entregar. Se crea con el primero |
+| `procesos/` | Cómo se hace cada cosa, paso a paso |
+| `plantillas/` | La forma de cada documento nuevo |
+| `informes/` y `entregables/` | Los informes semanales y los Word que salen. Se crean con el primero |
 | `.claude/` | Las skills y los agentes |
-| `sistema/` | Esta documentación |
+| `sistema/` y `demos/` | Esta documentación y las demos |
+
+## Lo que tiene cada proyecto
+
+| Documento | Para qué |
+|---|---|
+| La ficha | La entrada: de qué familia es, en qué fase está y sus enlaces |
+| Diseño base | Qué es y cómo está hecho |
+| Requisitos | Qué tiene que cumplir, y quién lo pidió |
+| Ensayos | Si lo cumple |
+| Piezas | De qué está hecho, a quién se compra y cuánto tarda |
+| Hallazgos | Lo que alguien ha visto al revisar |
+| No conformidades | Lo que ha salido mal |
+| Cambios de piezas | Los cambios pequeños, pieza a pieza |
+| Plan | Las entregas y sus fechas |
+| Tareas | Lo que hay que hacer, con su departamento |
+| Riesgos | Lo que puede salir mal y quién lo vigila |
+| `cambios/` y `reuniones/` | Las propuestas y las actas |
 
 ## Por qué en Markdown
 
@@ -48,13 +67,17 @@ stateDiagram-v2
 
 El estado está en la cabecera de cada propuesta, y en [[Inicio]] se ven las que están por decidir.
 
-## Los tres sitios donde se apoya
+## En qué se apoya Claude
 
 ```mermaid
 flowchart TD
-    R[CLAUDE.md<br/>las reglas de siempre] --> C[Claude]
-    S[Skills<br/>cómo se hace cada tarea] --> C
-    A[Agentes<br/>los cinco departamentos] --> C
-    C <--> P[(proyectos)]
-    O[Obsidian] --> P
+    P[Lo que pides] --> C[Claude]
+    R[CLAUDE.md<br/>las reglas de siempre] --> C
+    C --> S[Skills<br/>cómo se hace cada tarea]
+    C --> A[Agentes<br/>quién lo mira]
+    A --> S
+    S <--> V[(Proyectos,<br/>proveedores<br/>y familias)]
+    O[Obsidian] --> V
 ```
+
+Las reglas valen siempre. Una skill se usa cuando la pregunta encaja con su descripción. Un agente es alguien a quien se le encarga un trabajo, y lleva ya cargadas las skills que necesita.

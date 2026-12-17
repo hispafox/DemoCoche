@@ -3,6 +3,10 @@ filters:
     - tipo == "proyecto"
     - '!file.inFolder("plantillas")'
 properties:
+  note.familia:
+    displayName: Familia
+  note.responsable:
+    displayName: Responsable
   note.fase:
     displayName: Fase
   note.entrega:

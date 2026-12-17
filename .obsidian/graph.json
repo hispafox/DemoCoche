@@ -1,6 +1,6 @@
 {
   "collapse-filter": true,
-  "search": "-path:plantillas -file:README -file:CLAUDE",
+  "search": "-path:plantillas -file:README -file:CLAUDE -path:demos",
   "showTags": false,
   "showAttachments": false,
   "hideUnresolved": true,
@@ -8,17 +8,17 @@
   "collapse-color-groups": false,
   "colorGroups": [
     {
-      "query": "path:\"P-101\"",
-      "color": {
-        "a": 1,
-        "rgb": 14711359
-      }
-    },
-    {
-      "query": "path:\"P-301\"",
+      "query": "path:\"proyectos/P-301\"",
       "color": {
         "a": 1,
         "rgb": 3113197
+      }
+    },
+    {
+      "query": "path:\"proyectos/P-101\"",
+      "color": {
+        "a": 1,
+        "rgb": 14711359
       }
     },
     {
@@ -29,7 +29,21 @@
       }
     },
     {
-      "query": "path:sistema",
+      "query": "path:proveedores",
+      "color": {
+        "a": 1,
+        "rgb": 15911244
+      }
+    },
+    {
+      "query": "path:familias",
+      "color": {
+        "a": 1,
+        "rgb": 15423319
+      }
+    },
+    {
+      "query": "path:sistema OR path:procesos OR path:demos",
       "color": {
         "a": 1,
         "rgb": 10179040
