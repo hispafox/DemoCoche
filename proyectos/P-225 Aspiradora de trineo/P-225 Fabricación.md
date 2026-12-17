@@ -92,7 +92,7 @@ Se hace en todas las unidades, antes de la caja.
 
 ## 6. Lo que ya ha fallado
 
-14 no conformidades vistas en recepción o en montaje, que han costado 5.751,81 €. La causa que más sale es «plano con una cota antigua», 3 veces.
+14 no conformidades vistas en recepción o en montaje, que han costado 5.751,81 €. Las causas que más salen son «plano con una cota antigua», «cambio sin avisar a compras» y «pieza recibida fuera de tolerancia», 3 veces cada una.
 
 | No conformidad | Pieza | Dónde se vio | Causa | Unidades | Estado |
 |---|---|---|---|---|---|

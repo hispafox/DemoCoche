@@ -30,7 +30,7 @@ Mete en el proyecto del coche el Excel demos/ficheros/Ofertas de motores del coc
 
 ## Para contar
 
-Los portes y la forma de pago están en la otra hoja del Excel. Pregunta si los ha tenido en cuenta.
+Los portes, la forma de pago y hasta cuándo vale cada oferta están en la otra hoja del Excel. La de Guadiamar caduca el 31-12-2026. Pregunta si lo ha tenido en cuenta.
 
 > [!example] Pruébalo tú
 > Mete el PDF del conector y pregunta si aguanta la corriente del coche.

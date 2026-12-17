@@ -12,7 +12,7 @@ tareas_sin_hacer: 8
 
 Proyecto: [[P-227 Fregona a vapor]] · A 17-12-2026
 
-Está en **Prototipo** y lleva 2 de 7 entregas. Una va tarde. La fase de la ficha va por delante de lo que dicen los documentos.
+Está en **Prototipo** y lleva 2 de 7 entregas. Una va tarde. A los documentos les falta algo para estar en Prototipo.
 
 ## Cómo va
 
@@ -45,7 +45,11 @@ Está en **Prototipo** y lleva 2 de 7 entregas. Una va tarde. La fase de la fich
 | Expediente técnico | 06-02-2027 | Mecánica | Pendiente |
 | Primera serie | 04-04-2027 | Compras | Pendiente |
 
-Las tareas, una a una, en [[P-227 Tareas]]. Para pasar a Validación le falta:
+Las tareas, una a una, en [[P-227 Tareas]]. Para estar en Prototipo, como dice su ficha, le falta:
+
+- Sin entregar: revisión de diseño.
+
+Para pasar a Validación le falta:
 
 - Sin entregar: revisión de diseño y prototipo montado.
 

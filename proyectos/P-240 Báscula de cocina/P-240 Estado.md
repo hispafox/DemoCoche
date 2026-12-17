@@ -12,7 +12,7 @@ tareas_sin_hacer: 10
 
 Proyecto: [[P-240 Báscula de cocina]] · A 17-12-2026
 
-Está en **Prototipo** y lleva 2 de 7 entregas. Una va tarde. La fase de la ficha va por delante de lo que dicen los documentos.
+Está en **Prototipo** y lleva 2 de 7 entregas. Una va tarde. A los documentos les falta algo para estar en Prototipo.
 
 ## Cómo va
 
@@ -45,7 +45,11 @@ Está en **Prototipo** y lleva 2 de 7 entregas. Una va tarde. La fase de la fich
 | Expediente técnico | 03-03-2027 | Mecánica | Pendiente |
 | Primera serie | 14-04-2027 | Mecánica | Pendiente |
 
-Las tareas, una a una, en [[P-240 Tareas]]. Para pasar a Validación le falta:
+Las tareas, una a una, en [[P-240 Tareas]]. Para estar en Prototipo, como dice su ficha, le falta:
+
+- Sin entregar: revisión de diseño.
+
+Para pasar a Validación le falta:
 
 - Sin entregar: revisión de diseño y prototipo montado.
 

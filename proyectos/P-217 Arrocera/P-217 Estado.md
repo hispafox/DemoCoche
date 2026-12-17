@@ -12,7 +12,7 @@ tareas_sin_hacer: 8
 
 Proyecto: [[P-217 Arrocera]] · A 17-12-2026
 
-Está en **Validación** y lleva 1 de 7 entregas. Una va tarde. La fase de la ficha va por delante de lo que dicen los documentos.
+Está en **Validación** y lleva 1 de 7 entregas. Una va tarde. A los documentos les falta algo para estar en Validación.
 
 ## Cómo va
 
@@ -46,7 +46,11 @@ Está en **Validación** y lleva 1 de 7 entregas. Una va tarde. La fase de la fi
 | Expediente técnico | 10-02-2027 | Compras | Pendiente |
 | Primera serie | 16-04-2027 | Electrónica | Pendiente |
 
-Las tareas, una a una, en [[P-217 Tareas]]. Para pasar a Producción le falta:
+Las tareas, una a una, en [[P-217 Tareas]]. Para estar en Validación, como dice su ficha, le falta:
+
+- Sin entregar: requisitos aprobados, planos para prototipo y prototipo montado.
+
+Para pasar a Producción le falta:
 
 - Sin entregar: requisitos aprobados, planos para prototipo, prototipo montado, informe de ensayos y expediente técnico.
 - Ensayos pendientes: 13.

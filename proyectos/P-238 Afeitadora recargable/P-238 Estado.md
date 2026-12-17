@@ -12,7 +12,7 @@ tareas_sin_hacer: 8
 
 Proyecto: [[P-238 Afeitadora recargable]] · A 17-12-2026
 
-Está en **Validación** y lleva 2 de 7 entregas. Ninguna va tarde. La fase de la ficha va por delante de lo que dicen los documentos.
+Está en **Validación** y lleva 2 de 7 entregas. Ninguna va tarde. A los documentos les falta algo para estar en Validación.
 
 ## Cómo va
 
@@ -46,7 +46,11 @@ Está en **Validación** y lleva 2 de 7 entregas. Ninguna va tarde. La fase de l
 | Expediente técnico | 16-03-2027 | Calidad | Pendiente |
 | Primera serie | 21-04-2027 | Software | Pendiente |
 
-Las tareas, una a una, en [[P-238 Tareas]]. Para pasar a Producción le falta:
+Las tareas, una a una, en [[P-238 Tareas]]. Para estar en Validación, como dice su ficha, le falta:
+
+- Sin entregar: planos para prototipo y prototipo montado.
+
+Para pasar a Producción le falta:
 
 - Sin entregar: planos para prototipo, prototipo montado, informe de ensayos y expediente técnico.
 - Ensayos pendientes: 9.

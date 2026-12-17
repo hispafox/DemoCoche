@@ -7,7 +7,7 @@ description: Convierte las notas o la transcripción de una reunión en un acta 
 
 ## Pasos
 
-1. Averigua de qué proyecto es, la fecha y quién estuvo. Pregunta lo que falte, de una vez.
+1. Averigua de qué proyecto es, la fecha y quién estuvo. Pregunta lo que falte, de una vez. Si se habló de varios proyectos, haz un acta para cada uno.
 2. Separa lo que se dijo en cuatro montones:
    - **Decisiones:** alguien con nombre dijo que sí o que no.
    - **Tareas:** alguien se comprometió a hacer algo.
@@ -20,10 +20,11 @@ description: Convierte las notas o la transcripción de una reunión en un acta 
    - los cambios que se piden pasan a propuesta, con la skill `proponer-cambio`;
    - las decisiones sobre una propuesta se aplican con la skill `aplicar-cambio`.
 
-El agente `gestor` llega hasta el acta y las tareas. Los cambios y las decisiones los devuelve en una lista, para seguir con ellos en la conversación principal.
+El agente `gestor` no puede esperar a que le contestes: deja el acta escrita, apunta las tareas y te lo enseña todo en su respuesta. Los cambios y las decisiones los devuelve en una lista, para seguir con ellos en la conversación principal.
 
 ## Reglas
 
+- «Proponlo por escrito» son dos cosas: una tarea para quien lo tiene que escribir y un cambio que se pide.
 - Una opinión no es una decisión. Si no está claro, va a dudas.
 - Cada tarea tiene un responsable. Si en la reunión no se dijo, se pregunta.
 - No se escribe nada que no se dijera.

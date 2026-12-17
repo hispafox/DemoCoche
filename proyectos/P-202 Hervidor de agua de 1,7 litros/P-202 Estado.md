@@ -12,7 +12,7 @@ tareas_sin_hacer: 9
 
 Proyecto: [[P-202 Hervidor de agua de 1,7 litros]] · A 17-12-2026
 
-Está en **Producción** y lleva 1 de 7 entregas. 2 van tarde. La fase de la ficha va por delante de lo que dicen los documentos.
+Está en **Producción** y lleva 1 de 7 entregas. 2 van tarde. A los documentos les falta algo para estar en Producción.
 
 ## Cómo va
 
@@ -48,7 +48,10 @@ Está en **Producción** y lleva 1 de 7 entregas. 2 van tarde. La fase de la fic
 
 - Orden OF-202-01, primera serie: sin poder empezar.
 
-Las tareas, una a una, en [[P-202 Tareas]].
+Las tareas, una a una, en [[P-202 Tareas]]. Para estar en Producción, como dice su ficha, le falta:
+
+- Sin entregar: requisitos aprobados, planos para prototipo, prototipo montado, informe de ensayos y expediente técnico.
+- Muestras que no cumplen: 4.
 
 ## Lo que puede salir mal
 

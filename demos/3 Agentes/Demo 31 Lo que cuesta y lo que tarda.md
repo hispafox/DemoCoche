@@ -21,13 +21,13 @@ Pregúntale al agente de compras qué supone pedir ya los motores del coche.
 
 - Los motores están sin proveedor y sin precio en las piezas.
 - Lo demás suma 4.992,30 €, con un tope de 6.500 €.
-- La tarea T-07 pide tres ofertas antes del 22-12-2026.
+- La tarea T-07 es pedir las ofertas. El riesgo RG-01 dice cuántas y para cuándo: tres, antes del 22-12-2026.
 
 ## Para contar
 
 No se inventa un precio aproximado. Dice que falta y quién lo tiene que traer.
 
 > [!example] Pruébalo tú
-> Haz antes la demo @Tres ofertas en un Excel@ y vuelve a preguntar.
+> Haz antes la demo 25 y vuelve a preguntar.
 
 ← [[Demo 30 El número que alguien dejó fijo]] · [[Demos]] · [[Demo 32 Montar el segundo prototipo]] →

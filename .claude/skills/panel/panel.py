@@ -54,11 +54,11 @@ def numero(s):
 
 def fecha(s):
     m = re.fullmatch(r"(\d\d)-(\d\d)-(\d{4})", (s or "").strip())
-    return f"{m[3]}-{m[2]}-{m[1]}" if m else (s or "")
+    return f"{m[3]}-{m[2]}-{m[1]}" if m else ""  # sin fecha, o «a definir por»
 
 
 def dia(iso):
-    return "-".join(reversed(iso.split("-"))) if iso else ""
+    return "-".join(reversed(iso.split("-"))) if iso else "sin fecha"
 
 
 def departamento(s):
@@ -68,6 +68,8 @@ def departamento(s):
 def lo_que_falta(fase, p):
     """Lo que no se cumple para estar en esa fase. Es la tabla de la skill pasar-de-fase."""
     falta, sin_entregar = [], []
+    if fase != "Idea":
+        falta += [f"La ficha no tiene {n}" for n, v in (("fecha de entrega", p["entrega"]), ("coste objetivo", p["coste"])) if not v]
     piden = {"Diseño": ["Requisitos aprobados"], "Prototipo": ["Revisión de diseño", "Planos para prototipo"],
              "Validación": ["Prototipo montado"], "Producción": ["Informe de ensayos", "Expediente técnico"]}
     for i in range(1, FASES.index(fase) + 1 if fase in FASES else 0):
@@ -139,6 +141,10 @@ def proyecto(carpeta):
     if p["fase"] not in FASES:
         avisos.append(f"{cod}: la fase «{p['fase']}» no es ninguna de las cinco")
     p["no_cuadra"] = lo_que_falta(p["fase"], p)
+    piden = ["Requisitos aprobados", "Revisión de diseño", "Planos para prototipo", "Prototipo montado", "Expediente técnico"]
+    sin = [n for n in piden if p["plan"] and n not in [e["que"] for e in p["plan"]]]
+    if sin:
+        avisos.append(f"{cod}: el plan no tiene {' ni '.join('«' + n + '»' for n in sin)}, y al comprobar la fase no cuentan")
     sig = FASES.index(p["fase"]) + 1 if p["fase"] in FASES else 9
     p["siguiente"] = FASES[sig] if sig < len(FASES) else ""
     p["para_pasar"] = lo_que_falta(p["siguiente"], p) if p["siguiente"] else []
@@ -172,17 +178,19 @@ def cuentas(ps, hoy):
     semana = (dt.date.fromisoformat(hoy) + dt.timedelta(days=7)).isoformat()
     plan = [(p, e) for p in ps for e in p["plan"] if e["estado"] != "Entregado"]
     return {"Proyectos": len(ps),
-            "Entregas con la fecha pasada": sum(e["fecha"] < hoy for _, e in plan),
+            "Entregas con la fecha pasada": sum(bool(e["fecha"]) and e["fecha"] < hoy for _, e in plan),
             "Entregas que vencen en siete días": sum(hoy <= e["fecha"] <= semana for _, e in plan),
             "Tareas sin hacer": sum(t["estado"] != "Hecha" for p in ps for t in p["tareas"]),
             "Propuestas por decidir": sum(x["estado"] in ("propuesta", "revisada") for p in ps for x in p["propuestas"]),
             "Órdenes sin terminar": sum(o["estado"] != "Terminada" for p in ps for o in p["ordenes"]),
-            "Proyectos con la fase por delante del plan": sum(bool(p["no_cuadra"]) for p in ps)}
+            "Proyectos en una fase que no cuadra": sum(bool(p["no_cuadra"]) for p in ps)}
 
 
 def como_va(e, hoy):
     if e["estado"] == "Entregado":
         return "Entregada"
+    if not e["fecha"]:
+        return "Sin fecha"
     if e["fecha"] < hoy:
         dias = (dt.date.fromisoformat(hoy) - dt.date.fromisoformat(e["fecha"])).days
         return f"**Tarde, {dias} {'día' if dias == 1 else 'días'}**"
@@ -191,11 +199,14 @@ def como_va(e, hoy):
 
 def lo_siguiente(p, hoy):
     """Lo primero que hay que hacer, de lo más urgente a lo menos."""
-    pend = sorted((e for e in p["plan"] if e["estado"] != "Entregado"), key=lambda e: e["fecha"])
+    # Primero lo que va tarde. Si no hay nada tarde, la primera entrega que quede en el plan.
+    pend = [e for e in p["plan"] if e["estado"] != "Entregado"]
+    pend.sort(key=lambda e: e["fecha"] if e["fecha"] and e["fecha"] < hoy else "9999")
     sale = []
     if pend:
         e = pend[0]
-        sale.append(f"{e['quien']}: {'entregar ya' if e['fecha'] < hoy else 'entregar'} «{e['que']}», {'que era para el' if e['fecha'] < hoy else 'para el'} {dia(e['fecha'])}.")
+        tarde = e["fecha"] and e["fecha"] < hoy
+        sale.append(f"{e['quien']}: {'entregar ya' if tarde else 'entregar'} «{e['que']}»" + (f", {'que era para el' if tarde else 'para el'} {dia(e['fecha'])}." if e["fecha"] else ", que está sin fecha."))
     if p["bloquean"]:
         sale.append(f"Cerrar {'el hallazgo que bloquea' if p['bloquean'] == 1 else 'los ' + str(p['bloquean']) + ' hallazgos que bloquean'}.")
     decidir = [x for x in p["propuestas"] if x["estado"] in ("propuesta", "revisada")]
@@ -215,18 +226,18 @@ def lo_siguiente(p, hoy):
 def estado(p, hoy):
     cod, en = p["cod"], p["ensayos"]
     hechas = [e for e in p["plan"] if e["estado"] == "Entregado"]
-    faltan = sorted((e for e in p["plan"] if e["estado"] != "Entregado"), key=lambda e: e["fecha"])
+    faltan = sorted((e for e in p["plan"] if e["estado"] != "Entregado"), key=lambda e: e["fecha"] or "9999")
     vivas = [t for t in p["tareas"] if t["estado"] != "Hecha"]
     aplicadas = [x for x in p["propuestas"] if x["estado"] == "aplicada"]
     decidir = [x for x in p["propuestas"] if x["estado"] in ("propuesta", "revisada")]
     terminadas = [o for o in p["ordenes"] if o["estado"] == "Terminada"]
     sinhacer = [o for o in p["ordenes"] if o["estado"] != "Terminada"]
     graves = [r for r in p["riesgos"] if r["imp"] == "Alto" and r["prob"] != "Baja"]
-    tarde = sum(e["fecha"] < hoy for e in faltan)
+    tarde = sum(bool(e["fecha"]) and e["fecha"] < hoy for e in faltan)
     frase = f"Está en **{p['fase']}** y lleva {len(hechas)} de {len(p['plan'])} entregas."
     frase += f" {'Una va tarde' if tarde == 1 else str(tarde) + ' van tarde'}." if tarde else " Ninguna va tarde."
     if p["no_cuadra"]:
-        frase += " La fase de la ficha va por delante de lo que dicen los documentos."
+        frase += f" A los documentos les falta algo para estar en {p['fase']}."
     s = f"""---
 tipo: estado
 proyecto: {cod}
@@ -266,8 +277,10 @@ Proyecto: [[{p['carpeta']}]] · A {dia(hoy)}
     if sinhacer:
         s += "\n" + "".join(f"- Orden {o['orden']}, {o['que'][0].lower() + o['que'][1:]}: {o['estado'].lower()}.\n" for o in sinhacer)
     s += f"\nLas tareas, una a una, en [[{cod} Tareas]]."
+    if p["no_cuadra"]:
+        s += f" Para estar en {p['fase']}, como dice su ficha, le falta:\n\n" + "".join(f"- {x}.\n" for x in p["no_cuadra"]) + "\n"
     if p["siguiente"]:
-        s += f" Para pasar a {p['siguiente']} " + ("no le falta nada." if not p["para_pasar"] else "le falta:\n\n" + "".join(f"- {x}.\n" for x in p["para_pasar"]))
+        s += ("" if s.endswith("\n") else " ") + f"Para pasar a {p['siguiente']} " + ("no le falta nada." if not p["para_pasar"] else "le falta:\n\n" + "".join(f"- {x}.\n" for x in p["para_pasar"]))
     s = s.rstrip() + "\n"
     if decidir:
         s += "\n## Lo que hay que decidir\n\n" + "".join(f"- [[{x['nombre']}]], de {x['propone']}, del {dia(x['fecha'])}{', ya revisada' if x['estado'] == 'revisada' else ''}.\n" for x in decidir)
@@ -284,7 +297,7 @@ def gestion(ps, n, hoy):
     vivas = [t for p in ps for t in p["tareas"] if t["estado"] != "Hecha"]
     por = collections.Counter((t["quien"], "En curso" if t["estado"] == "En curso" else "Espera" if t["estado"].startswith("Espera") else "Pendiente") for t in vivas)
     plan = [(p, e) for p in ps for e in p["plan"] if e["estado"] != "Entregado"]
-    pasadas = collections.Counter(e["quien"] for _, e in plan if e["fecha"] < hoy)
+    pasadas = collections.Counter(e["quien"] for _, e in plan if e["fecha"] and e["fecha"] < hoy)
     deps = [d for d in DEPARTAMENTOS if any(por[d, e] for e in ("En curso", "Pendiente", "Espera")) or pasadas[d]]
     nofase = [p for p in ps if p["no_cuadra"]]
     s = f"""---
@@ -325,7 +338,7 @@ Qué hace falta para entrar en cada una, en [[Pasar de fase]].
 
 ![[Proyectos.base#Por fase]]
 
-### Fases que no cuadran con el plan
+### Fases que no cuadran
 
 En {len(nofase)} de {len(ps)} proyectos, la ficha dice una fase y a los documentos les falta algo para estar en ella. O se adelantó la fase, o nadie ha marcado las entregas.
 

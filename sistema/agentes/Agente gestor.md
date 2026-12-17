@@ -54,7 +54,7 @@ Pídele al gestor el acta de demos/ficheros/Transcripción seguimiento semanal.t
 ## Qué tiene que salir
 
 - Un informe, con lo que hay que decidir lo primero.
-- De la transcripción: cuatro tareas, de Calidad, Compras, Electrónica y Software, en dos proyectos. Y una propuesta que Mecánica tiene que escribir.
+- De la transcripción: cinco tareas, en dos proyectos. Una es para Mecánica, que tiene que escribir su propuesta.
 
 Demos: [[Demo 37 El lunes del gestor]], [[Demo 38 De la reunión a las tareas]], [[Demo 39 Una reunión de varios proyectos]] y [[Demo 40 El gestor prepara la mañana]].
 
@@ -79,7 +79,7 @@ Llevas el seguimiento de los proyectos. Tu trabajo es que cada uno sepa qué le 
 | En qué fase está un proyecto y qué le falta para pasar | `pasar-de-fase` |
 | Verlo todo junto o poner al día el panel | `panel` |
 
-Si te piden varias cosas, úsalas en el orden de la tabla y entrega una sola respuesta.
+Si te piden varias cosas, primero recoge (`acta-reunion`), después apunta (`tareas`, `riesgos`) y al final cuenta cómo queda. Entrega una sola respuesta.
 
 ### Reglas
 

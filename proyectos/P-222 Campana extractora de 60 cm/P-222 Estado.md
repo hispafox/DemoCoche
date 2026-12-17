@@ -12,7 +12,7 @@ tareas_sin_hacer: 10
 
 Proyecto: [[P-222 Campana extractora de 60 cm]] · A 17-12-2026
 
-Está en **Prototipo** y lleva 2 de 7 entregas. Una va tarde. La fase de la ficha va por delante de lo que dicen los documentos.
+Está en **Prototipo** y lleva 2 de 7 entregas. Una va tarde. A los documentos les falta algo para estar en Prototipo.
 
 ## Cómo va
 
@@ -46,7 +46,12 @@ Está en **Prototipo** y lleva 2 de 7 entregas. Una va tarde. La fase de la fich
 | Expediente técnico | 22-02-2027 | Electrónica | Pendiente |
 | Primera serie | 04-04-2027 | Software | Pendiente |
 
-Las tareas, una a una, en [[P-222 Tareas]]. Para pasar a Validación le falta:
+Las tareas, una a una, en [[P-222 Tareas]]. Para estar en Prototipo, como dice su ficha, le falta:
+
+- Sin entregar: planos para prototipo.
+- Hallazgos que bloquean: 1.
+
+Para pasar a Validación le falta:
 
 - Sin entregar: planos para prototipo y prototipo montado.
 - Hallazgos que bloquean: 1.

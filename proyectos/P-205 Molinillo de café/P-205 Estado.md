@@ -12,7 +12,7 @@ tareas_sin_hacer: 9
 
 Proyecto: [[P-205 Molinillo de café]] · A 17-12-2026
 
-Está en **Prototipo** y lleva 0 de 7 entregas. 2 van tarde. La fase de la ficha va por delante de lo que dicen los documentos.
+Está en **Prototipo** y lleva 0 de 7 entregas. 2 van tarde. A los documentos les falta algo para estar en Prototipo.
 
 ## Cómo va
 
@@ -46,7 +46,11 @@ Todavía nada entregado.
 | Expediente técnico | 11-03-2027 | Electrónica | Pendiente |
 | Primera serie | 27-03-2027 | Mecánica | Pendiente |
 
-Las tareas, una a una, en [[P-205 Tareas]]. Para pasar a Validación le falta:
+Las tareas, una a una, en [[P-205 Tareas]]. Para estar en Prototipo, como dice su ficha, le falta:
+
+- Sin entregar: requisitos aprobados, revisión de diseño y planos para prototipo.
+
+Para pasar a Validación le falta:
 
 - Sin entregar: requisitos aprobados, revisión de diseño, planos para prototipo y prototipo montado.
 

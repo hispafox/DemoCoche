@@ -71,7 +71,9 @@ const numeros = (cab, filas, dec = 0) => tabla(cab, filas.map(([n, v]) => [n, ..
 // Estados: siempre con su signo y su nombre, nunca solo con el color.
 const SIGNO = {bien: '✓', mal: '!', ojo: '…', va: '›', nada: '·'};
 const marca = (tipo, texto) => h('span', {class: 'marca ' + tipo, 'data-i': SIGNO[tipo]}, texto);
-const comoVa = e => e.estado === 'Entregado' ? ['bien', 'Entregada'] : e.fecha < HOY ? ['mal', 'Fecha pasada'] : e.fecha <= SEMANA ? ['ojo', 'Vence en siete días'] : ['nada', 'Más adelante'];
+const tarde = e => e.estado !== 'Entregado' && e.fecha !== '' && e.fecha < HOY;
+const porFecha = (a, b) => (a.fecha || '9999').localeCompare(b.fecha || '9999');
+const comoVa = e => e.estado === 'Entregado' ? ['bien', 'Entregada'] : !e.fecha ? ['nada', 'Sin fecha'] : tarde(e) ? ['mal', 'Fecha pasada'] : e.fecha <= SEMANA ? ['ojo', 'Vence en siete días'] : ['nada', 'Más adelante'];
 const deTarea = t => t.estado === 'En curso' ? 'va' : t.estado === 'Hecha' ? 'bien' : t.estado.startsWith('Espera') ? 'ojo' : 'nada';
 const dePropuesta = s => ({propuesta: ['ojo', 'Sin revisar'], revisada: ['ojo', 'Revisada, sin decidir'], aprobada: ['va', 'Aprobada, sin aplicar'], aplicada: ['bien', 'Aplicada'], rechazada: ['nada', 'Rechazada']}[s] || ['nada', s]);
 const deOrden = s => ({Terminada: 'bien', 'En marcha': 'va', Parada: 'mal', 'Sin poder empezar': 'mal'}[s] || 'nada');
@@ -91,12 +93,12 @@ const VISTAS = {
     const tareas = ps.flatMap(p => p.tareas).filter(t => suyo(t.quien) && t.estado !== 'Hecha');
     const cifras = [
       ['Proyectos', ps.length, 'Proyectos'],
-      ['Entregas con la fecha pasada', pend.filter(e => e.fecha < HOY).length, 'Plan'],
+      ['Entregas con la fecha pasada', pend.filter(tarde).length, 'Plan'],
       ['Entregas que vencen en siete días', pend.filter(e => e.fecha >= HOY && e.fecha <= SEMANA).length, 'Plan'],
       ['Tareas sin hacer', tareas.length, 'Tareas'],
       ['Propuestas por decidir', ps.flatMap(p => p.propuestas).filter(x => porDecidir(x) && suyo(x.propone)).length, 'Cambios'],
       ['Órdenes sin terminar', ps.flatMap(p => p.ordenes).filter(o => o.estado !== 'Terminada').length, 'Fabricación'],
-      ['Fases por delante del plan', ps.filter(p => p.no_cuadra.length).length, 'Fases']];
+      ['Fases que no cuadran', ps.filter(p => p.no_cuadra.length).length, 'Fases']];
     const uno = n => [[n, 'var(--s1)']];
     const deps = D.departamentos.filter(suyo);
 
@@ -106,7 +108,7 @@ const VISTAS = {
       const t = tareas.filter(x => x.quien === d), c = t.filter(x => x.estado === 'En curso').length, e = t.filter(x => x.estado.startsWith('Espera')).length;
       return [d, [t.length - c - e, c, e]];
     }).filter(f => suma(f[1]));
-    const tarde = cuenta(pend.filter(e => e.fecha < HOY), e => e.quien).map(([n, v]) => [n, [v]]);
+    const pasadas = cuenta(pend.filter(tarde), e => e.quien).map(([n, v]) => [n, [v]]);
 
     const ens = ['si', 'no', 'pendientes'].map(k => suma(ps, p => p.ensayos[k])), total = suma(ens) || 1;
     const RES = [['Cumplen', 'var(--bien)', '✓'], ['No cumplen', 'var(--mal)', '!'], ['Pendientes', 'var(--nada)', '·']];
@@ -130,7 +132,7 @@ const VISTAS = {
         caja('Proyectos por fase', 'Lo que dice la ficha de cada uno', barras(fases, uno('Proyectos')), numeros(['Fase', 'Proyectos'], fases)),
         caja('Tareas por departamento', 'Las que están sin hacer', barras(porDep, SERIES), numeros(['Departamento', ...SERIES.map(s => s[0])], porDep)),
         vienen(pend),
-        caja('Entregas con la fecha pasada', 'Por el departamento que responde de ellas', barras(tarde, uno('Entregas')), numeros(['Departamento', 'Entregas'], tarde)),
+        caja('Entregas con la fecha pasada', 'Por el departamento que responde de ellas', barras(pasadas, uno('Entregas')), numeros(['Departamento', 'Entregas'], pasadas)),
         caja('Ensayos', `${es(suma(ens))} ensayos de los requisitos`, ensayos, tabla(['Resultado', 'Ensayos'], ens.map((v, i) => [RES[i][0], es(v)]), [1])),
         caja('Lo que cuestan las no conformidades', `${es(nc.length)} no conformidades y ${es(suma(nc, x => x.coste))} €, según su causa`, barras(causas, uno('Coste'), ' €'), numeros(['Causa', 'Coste (€)'], causas, 2)),
         caja('Proveedores que nos paran', 'Piezas críticas de cada uno que están a cero en el almacén. Los ocho con más', barras(prov, uno('Piezas')), numeros(['Proveedor', 'Piezas críticas a cero'], prov)),
@@ -158,14 +160,14 @@ const VISTAS = {
     const no = ps.filter(p => p.no_cuadra.length).sort((a, b) => D.fases.indexOf(b.fase) - D.fases.indexOf(a.fase));
     const si = ps.filter(p => p.siguiente && !p.no_cuadra.length);
     return h('div', {class: 'rejilla'},
-      caja('Fases que no cuadran', `En ${no.length} de ${ps.length} proyectos, la ficha va por delante de lo que dicen los documentos`,
+      caja('Fases que no cuadran', `En ${no.length} de ${ps.length} proyectos, a los documentos les falta algo para la fase que dice la ficha`,
         no.length ? tabla(['Proyecto', 'La ficha dice', 'Le falta'], no.map(p => [boton(p), p.fase, p.no_cuadra.join('. ')])) : vacio('Todas cuadran.'), null, true),
       caja('Qué les falta a los demás para pasar', 'Los que sí tienen lo de su fase',
         si.length ? tabla(['Proyecto', 'Está en', 'Pasaría a', 'Le falta'], si.map(p => [boton(p), p.fase, p.siguiente, p.para_pasar.length ? p.para_pasar.join('. ') : marca('bien', 'Nada: puede pasar')])) : vacio('Ninguno con estos filtros.'), null, true));
   },
 
   Plan(ps) {
-    const l = ps.map(p => [p, p.plan.filter(e => suyo(e.quien))]).filter(x => x[1].length);
+    const l = ps.map(p => [p, p.plan.filter(e => suyo(e.quien) && e.fecha)]).filter(x => x[1].length);
     if (!l.length) return vacio('Ninguna entrega con estos filtros.');
     const f = l.flatMap(x => x[1].map(e => e.fecha)).concat(HOY).sort(), u = new Date(f.at(-1));
     const a = Date.parse(f[0].slice(0, 8) + '01'), b = Date.UTC(u.getUTCFullYear(), u.getUTCMonth() + 1, 1), x = s => (Date.parse(s) - a) / (b - a) * 100;
@@ -237,9 +239,9 @@ function vienen(pend) {
 }
 
 function tarjeta(p) {
-  const s = p.plan.filter(e => e.estado !== 'Entregado').sort((a, b) => a.fecha.localeCompare(b.fecha))[0], n = p.propuestas.filter(porDecidir).length;
+  const quedan = p.plan.filter(e => e.estado !== 'Entregado'), s = quedan.filter(tarde).sort(porFecha)[0] || quedan[0], n = p.propuestas.filter(porDecidir).length;
   return h('button', {class: 'ficha', onclick: () => abrir(p)}, p.foto ? h('img', {src: encodeURI(p.foto), alt: '', loading: 'lazy'}) : h('span', {}),
-    h('div', {}, h('b', {}, p.nombre), h('span', {}, `${p.cod}, ${p.familia}`), s && h('span', {}, `${s.que}, ${dia(s.fecha)}`),
+    h('div', {}, h('b', {}, p.nombre), h('span', {}, `${p.cod}, ${p.familia}`), s && h('span', {}, s.fecha ? `${s.que}, ${dia(s.fecha)}` : s.que),
       s && comoVa(s)[0] !== 'nada' && marca(...comoVa(s)), n > 0 && h('span', {}, n === 1 ? '1 cambio por decidir' : `${n} cambios por decidir`)));
 }
 
@@ -248,7 +250,7 @@ function abrir(p) {
   const docs = ['Diseño base', 'Diagramas', 'Requisitos', 'Ensayos', 'Piezas', 'Plan', 'Tareas', 'Riesgos'].concat(p.fab ? ['Fabricación'] : []);
   d.replaceChildren(h('div', {class: 'dent'},
     h('div', {class: 'cab'}, p.foto && h('img', {src: encodeURI(p.foto), alt: `${p.nombre}. Imagen hecha con IA`}),
-      h('div', {}, h('h2', {}, `${p.cod} ${p.nombre}`), h('p', {class: 'sub'}, `${p.familia}. Fase: ${p.fase}. Entrega: ${dia(p.entrega)}. Coste objetivo: ${es(p.coste)} €`), p.no_cuadra.length > 0 && marca('ojo', 'La fase va por delante del plan')),
+      h('div', {}, h('h2', {}, `${p.cod} ${p.nombre}`), h('p', {class: 'sub'}, `${p.familia}. Fase: ${p.fase}. Entrega: ${dia(p.entrega) || 'sin fecha'}. Coste objetivo: ${p.coste ? es(p.coste) + ' €' : 'sin definir'}`), p.no_cuadra.length > 0 && marca('ojo', `Le falta algo para estar en ${p.fase}`)),
       h('button', {class: 'cerrar', onclick: () => d.close()}, 'Cerrar')),
     h('h3', {}, 'Abrir en Obsidian'), h('p', {class: 'docs'}, doc(p.carpeta, 'Ficha'), doc(`${p.cod} Estado`, 'Estado'), docs.map(n => doc(`${p.cod} ${n}`, n))),
     h('h3', {}, 'Lo siguiente'), h('ol', {}, p.sigue.map(x => h('li', {}, entera(x)))),
@@ -259,6 +261,7 @@ function abrir(p) {
       ['Piezas críticas', `${es(p.criticas - p.sin_existencias.length)} en el almacén`, `${es(p.sin_existencias.length)} a cero`],
       ['Cambios', `Aplicados: ${es(p.propuestas.filter(x => x.estado === 'aplicada').length)}`, `Por decidir: ${es(p.propuestas.filter(porDecidir).length)}`]]),
     h('h3', {}, 'Plan'), tabla(['Entrega', 'Fecha', 'Responsable', 'Cómo va'], p.plan.map(e => [e.que, dia(e.fecha), e.quien, marca(...comoVa(e))])),
+    p.no_cuadra.length > 0 && [h('h3', {}, `Para estar en ${p.fase}, como dice su ficha`), h('ul', {}, p.no_cuadra.map(x => h('li', {}, x)))],
     p.siguiente && [h('h3', {}, `Para pasar a ${p.siguiente}`), p.para_pasar.length ? h('ul', {}, p.para_pasar.map(x => h('li', {}, x))) : marca('bien', 'No le falta nada')],
     p.propuestas.length > 0 && [h('h3', {}, 'Cambios'), tabla(['Propuesta', 'Propone', 'Cómo está'], p.propuestas.map(x => [enlaceCambio(p, x), x.propone, marca(...dePropuesta(x.estado))]))],
     p.reuniones.length > 0 && [h('h3', {}, 'Reuniones'), tabla(['Fecha', 'Tema'], p.reuniones.map(r => [dia(r.fecha), h('a', {href: nota(`proyectos/${p.carpeta}/reuniones/${r.nombre}`)}, r.tema)]))],
