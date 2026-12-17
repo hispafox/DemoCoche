@@ -24,7 +24,7 @@ views:
   - type: table
     name: Por fase
     groupBy:
-      property: note.fase
+      property: fase
       direction: ASC
     order:
       - file.name

@@ -18,5 +18,5 @@ views:
       - fecha
       - tema
     sort:
-      - property: note.fecha
+      - property: fecha
         direction: DESC
