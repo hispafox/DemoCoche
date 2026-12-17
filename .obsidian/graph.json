@@ -1,0 +1,58 @@
+{
+  "collapse-filter": true,
+  "search": "-path:plantillas -file:README -file:CLAUDE",
+  "showTags": false,
+  "showAttachments": false,
+  "hideUnresolved": true,
+  "showOrphans": false,
+  "collapse-color-groups": false,
+  "colorGroups": [
+    {
+      "query": "path:\"P-101\"",
+      "color": {
+        "a": 1,
+        "rgb": 14711359
+      }
+    },
+    {
+      "query": "path:\"P-201\"",
+      "color": {
+        "a": 1,
+        "rgb": 3113197
+      }
+    },
+    {
+      "query": "path:departamentos",
+      "color": {
+        "a": 1,
+        "rgb": 2600544
+      }
+    },
+    {
+      "query": "path:sistema",
+      "color": {
+        "a": 1,
+        "rgb": 10179040
+      }
+    },
+    {
+      "query": "path:proyectos",
+      "color": {
+        "a": 1,
+        "rgb": 10134961
+      }
+    }
+  ],
+  "collapse-display": true,
+  "showArrow": true,
+  "textFadeMultiplier": 0,
+  "nodeSizeMultiplier": 1.3,
+  "lineSizeMultiplier": 1,
+  "collapse-forces": true,
+  "centerStrength": 0.5,
+  "repelStrength": 10,
+  "linkStrength": 1,
+  "linkDistance": 120,
+  "scale": 1,
+  "close": false
+}

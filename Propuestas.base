@@ -1,0 +1,38 @@
+filters:
+  and:
+    - 'tipo == "propuesta"'
+    - '!file.inFolder("plantillas")'
+properties:
+  note.proyecto:
+    displayName: Proyecto
+  note.propone:
+    displayName: Propone
+  note.fecha:
+    displayName: Fecha
+  note.estado:
+    displayName: Estado
+  note.decide:
+    displayName: Decide
+views:
+  - type: table
+    name: Por decidir
+    filters:
+      and:
+        - 'estado != "aprobada"'
+        - 'estado != "rechazada"'
+        - 'estado != "aplicada"'
+    order:
+      - file.name
+      - note.proyecto
+      - note.propone
+      - note.fecha
+      - note.estado
+  - type: table
+    name: Todas
+    order:
+      - file.name
+      - note.proyecto
+      - note.propone
+      - note.fecha
+      - note.estado
+      - note.decide

@@ -1,0 +1,19 @@
+filters:
+  and:
+    - 'tipo == "proyecto"'
+    - '!file.inFolder("plantillas")'
+properties:
+  note.fase:
+    displayName: Fase
+  note.entrega:
+    displayName: Entrega
+  note.coste_objetivo:
+    displayName: Coste objetivo (€)
+views:
+  - type: table
+    name: Proyectos
+    order:
+      - file.name
+      - note.fase
+      - note.entrega
+      - note.coste_objetivo
