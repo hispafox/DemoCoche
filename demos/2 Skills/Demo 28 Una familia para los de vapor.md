@@ -19,8 +19,9 @@ Abre una familia para los productos que trabajan con vapor.
 
 ## Tiene que salir
 
-- Los que entrarían, con su motivo: la fregona a vapor, la plancha de vapor, el centro de planchado y el cepillo de vapor. Alguno es dudoso, y lo pregunta.
-- Que Ropa se queda vacía, porque sus tres productos trabajan con vapor. Pregunta qué se hace con ella.
+- Los que entrarían, con su motivo: la fregona a vapor, la plancha de vapor, el centro de planchado y el cepillo de vapor.
+- Que el centro de planchado es dudoso: sus documentos no hablan de vapor, solo lo dice la ficha de su familia.
+- Que Ropa se queda vacía si salen los tres. Pregunta qué se hace con ella.
 - La ficha nueva, antes de guardarla.
 
 ## Para contar

@@ -60,12 +60,12 @@ Este es el texto de `.claude/skills/acta-reunion/SKILL.md`, que Obsidian no ense
    - **Tareas:** alguien se comprometió a hacer algo.
    - **Cambios que se piden:** alguien propone cambiar el producto, aunque nadie le conteste.
    - **Dudas:** preguntas que se quedaron sin contestar.
-3. Escribe el acta en `proyectos/<proyecto>/reuniones/<código> Reunión AAAA-MM-DD.md`, desde `plantillas/Acta.md`.
+3. Escribe el acta en `proyectos/<proyecto>/reuniones/<código> Reunión AAAA-MM-DD.md`, desde `plantillas/Acta.md`, y enlázala en «Reuniones», en la ficha del proyecto.
 4. Enseña el acta y pregunta si está bien.
 5. Con el visto bueno:
    - las tareas pasan a la lista, con la skill `tareas`;
    - los cambios que se piden pasan a propuesta, con la skill `proponer-cambio`;
-   - las decisiones sobre una propuesta se aplican con la skill `aplicar-cambio`.
+   - las decisiones sobre una propuesta se aplican con la skill `aplicar-cambio`, cuando lo pida quien decidió.
 
 El agente `gestor` no puede esperar a que le contestes: deja el acta escrita, apunta las tareas y te lo enseña todo en su respuesta. Los cambios y las decisiones los devuelve en una lista, para seguir con ellos en la conversación principal.
 

@@ -32,9 +32,9 @@ Crea una rama que se llame pruebas y trabaja en ella.
 |---|---|---|
 | [[Skill consultar\|consultar]] | Los 47 proyectos. Para ver dos valores distintos, el cable de red de la tostadora: 0,75 mm² en el diseño y 1,5 mm² en el escandallo | «¿Qué fusible general lleva el coche?» |
 | [[Skill estado-proyecto\|estado-proyecto]] | El coche, que tiene de todo. La cafetera de cápsulas (P-104), que dice Producción y no ha entregado nada. La nevera para vinos (P-223), que va bien | «¿Cómo va el coche?» |
-| [[Skill novedades\|novedades]] | El coche: un cambio aplicado, tres propuestas abiertas y una rechazada | «Soy de Electrónica. ¿Qué ha cambiado en el coche y qué me toca?» |
+| [[Skill novedades\|novedades]] | El coche: un cambio aplicado, cuatro propuestas abiertas y una rechazada | «Soy de Electrónica. ¿Qué ha cambiado en el coche y qué me toca?» |
 | [[Skill proponer-cambio\|proponer-cambio]] | Cualquier proyecto. Para ver que encuentra las repetidas, propón la música de la tostadora, que ya está | «Quiero proponer que el coche lleve una luz de marcha atrás. Soy de Calidad.» |
-| [[Skill revisar-propuestas\|revisar-propuestas]] | Cuatro propuestas abiertas en la tostadora y tres en el coche. Dos del coche se tocan: la rueda y la batería | «Revisa las propuestas de la tostadora de dos ranuras.» |
+| [[Skill revisar-propuestas\|revisar-propuestas]] | Cuatro propuestas abiertas en la tostadora y cuatro en el coche. Dos del coche se tocan: la rueda y la batería | «Revisa las propuestas de la tostadora de dos ranuras.» |
 | [[Skill aplicar-cambio\|aplicar-cambio]] | Uno revisado y sin decidir: [[P-104 Regulador de 12 V de otro proveedor]]. Uno aprobado y sin aplicar: [[P-211 Etiqueta de superficie caliente]]. Uno para rechazar: [[P-101 Música y luces al terminar]] | «Soy Marta Ruiz, de Dirección. Apruebo el regulador de 12 V de la cafetera de cápsulas. Aplícalo.» |
 | [[Skill tareas\|tareas]] | 418 tareas en 47 proyectos. Las que esperan a otra: la T-01 de la tostadora y la T-05 del coche | «¿Qué tiene pendiente Compras en el coche?» |
 | [[Skill riesgos\|riesgos]] | El coche, con cinco riesgos abiertos, y los demás proyectos con los suyos | «¿Qué nos puede parar el segundo prototipo del coche?» |

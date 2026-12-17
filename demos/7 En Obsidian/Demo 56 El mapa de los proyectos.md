@@ -22,6 +22,6 @@ La vista de grafo enseña quién comparte qué.
 Abre la vista de grafo y acerca un proveedor. Después, en «Filtros», escribe el nombre de una familia.
 
 > [!example] Pruébalo tú
-> Busca dos proyectos unidos por un solo proveedor.
+> Acércate al coche y busca los proveedores que solo trabajan para él. Son siete.
 
 ← [[Demo 55 La ficha dice una cosa]] · [[Demos]] · [[Demo 57 Seguir un cambio con el ratón]] →

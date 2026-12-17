@@ -57,7 +57,7 @@ En el chat, con la carpeta de Drive. Cada uno, desde su cuenta.
 | ¿Qué cable de red lleva la tostadora? | Dos valores: 3 × 0,75 mm² en el diseño (8.3 y 9) y 3 × 1,5 mm² en el escandallo (1) |
 | ¿A qué temperatura salta el fusible térmico? | No está decidido. El escandallo usa 216 °C de manera provisional |
 | ¿Cuántas ruedas lleva el coche? | Cuatro. Hay una propuesta de poner una quinta, sin decidir |
-| ¿De qué color es el coche? | No está en los documentos |
+| ¿De qué color es el coche? | Sin decidir: solo hay una propuesta, y no dice cuál |
 
 Son las demos [[Demo 01 Un dato y su sitio]], [[Demo 02 Dos documentos que no coinciden]] y [[Demo 03 Lo que no está decidido]]. Si sobra tiempo, [[Demo 05 Por qué es así]].
 

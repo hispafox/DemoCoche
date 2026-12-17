@@ -24,7 +24,7 @@ description: Da de alta un proveedor, una familia de productos o un departamento
 
 1. Propón el nombre y los proyectos que entran, con el motivo de cada uno y el documento que lo dice. Si uno es dudoso, pregúntalo.
 2. Crea `familias/<nombre>.md` desde `plantillas/Ficha de familia.md`: qué comparten esos productos, un dibujo de cómo trabajan y la tabla de proyectos.
-3. Un proyecto está en una sola familia. Di de cuál sale cada uno. Si alguna se queda vacía o con uno solo, pregunta antes de seguir qué se hace con ella: dejarla, cambiarle el nombre o juntarla con otra.
+3. Un proyecto está en una sola familia. Di de cuál sale cada uno. Si alguna se queda vacía o con uno solo, pregunta antes de seguir qué se hace con ella: dejarla, cambiarle el nombre, juntarla con otra o quitarla. Si la quitan, borra su ficha y cambia los enlaces que iban a ella.
 4. Con el visto bueno, cambia `familia` y el enlace en la ficha de cada proyecto, y pasa su fila de la tabla antigua a la nueva.
 5. Enlázala en `Inicio`.
 
@@ -34,7 +34,7 @@ description: Da de alta un proveedor, una familia de productos o un departamento
 2. Crea `departamentos/<nombre>.md` desde `plantillas/Ficha de departamento.md`. Propón qué mira y a quién avisa, y di que es una propuesta tuya.
 3. Crea su agente en `.claude/agents/<nombre>.md`, sin acentos ni espacios, con las mismas partes que `compras.md`: antes de contestar, qué miras, cómo contestas y reglas. Solo lee y no decide.
 4. Crea `sistema/agentes/Agente <nombre>.md`, con la forma de los demás, también «Cómo se le pide» y «Qué tiene que salir».
-5. Enlázalo en `Inicio` y en `sistema/Agentes.md`, y añádelo en `CLAUDE.md` a la frase que nombra los departamentos. Corrige también las cuentas que ya no valgan en esos ficheros y en `README.md`, como «nueve agentes».
+5. Enlázalo en `Inicio` y en `sistema/Agentes.md`, y añádelo en `CLAUDE.md` a la frase que nombra los departamentos. Corrige también las cuentas que ya no valgan en esos ficheros y en `README.md`, como «nueve agentes». Si lleva skills cargadas, añádelo a la tabla de `sistema/Flujo de skills y agentes.md` y a la ficha de cada una, en `sistema/skills/`.
 6. Di que el agente nuevo se puede usar en la próxima conversación.
 
 ## Al terminar

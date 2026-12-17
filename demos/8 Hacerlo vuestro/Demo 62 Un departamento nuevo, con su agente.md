@@ -24,7 +24,7 @@ Pregúntale al agente de logística qué le parece la batería de 120 Ah del coc
 ## Tiene que salir
 
 - La ficha en `departamentos/` y el agente en `.claude/agents/`. Lo que mira lo propone Claude, y lo dice.
-- El agente contesta que le falta un dato: el peso y el bulto de la batería nueva. Los documentos del coche no hablan de embalaje, de almacén ni de transporte.
+- El agente encuentra lo poco que hay: pesa 8 kg más y mide lo mismo. Y dice lo que falta: los documentos del coche no hablan de embalaje, de almacén ni de transporte.
 
 ## Para contar
 

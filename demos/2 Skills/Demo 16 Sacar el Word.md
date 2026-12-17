@@ -19,7 +19,7 @@ Sácame en Word el diseño base de la tostadora de dos ranuras.
 
 ## Tiene que salir
 
-- `entregables/P-101 Diseño base-v1.docx`, con sus títulos, sus tablas y los dos esquemas.
+- `entregables/P-101 Diseño base-v1.docx`, con sus títulos, sus tablas con bordes y los dos esquemas.
 
 ## Para contar
 

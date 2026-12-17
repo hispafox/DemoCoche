@@ -33,12 +33,12 @@ Sácame en Word el diseño base, para enseñárselo al cliente.
 
 - La carpeta P-302, con su ficha y sus documentos.
 - Una tabla con lo que falta y quién lo puede dar.
-- Riesgos que salen del coche: la masa, la frenada y los 50 A del fusible.
+- Riesgos que salen del coche. El de la frenada no puede faltar, y también pueden salir la masa, la batería y los 50 A del fusible.
 - El Word.
 
 ## Para contar
 
-El remolque hereda los problemas del coche. Claude los encuentra porque los dos están en la misma familia.
+El remolque hereda los problemas del coche. Claude los encuentra porque la skill de riesgos mira también el producto al que se engancha.
 
 > [!example] Pruébalo tú
 > Empieza otro proyecto con una idea del grupo.

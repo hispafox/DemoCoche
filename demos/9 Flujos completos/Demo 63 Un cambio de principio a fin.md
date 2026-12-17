@@ -22,7 +22,7 @@ Revísala.
 ```
 
 ```
-Soy Marta Ruiz, de Dirección. La apruebo. Aplícala.
+Soy Marta Ruiz, de Dirección. La apruebo: el cliente acepta los 200 kg. Aplícala.
 ```
 
 ```
@@ -36,14 +36,14 @@ Soy de Calidad. ¿Qué hay nuevo en el coche?
 ## Tiene que salir
 
 - La propuesta, escrita aparte.
-- La revisión: a plena carga son 520 kg, 130 kg por rueda. Está por debajo del límite de 140 kg (R03), y hay que repetir la frenada (R09).
-- El diseño mecánico en su versión siguiente, y las tareas.
+- La revisión: choca con los 180 kg que pidió el cliente (R02). A plena carga son 520 kg, 130 kg por rueda, por debajo del límite de 140 kg (R03), y hay que repetir la frenada (R09).
+- El diseño mecánico en su versión siguiente, el R02 con 200 kg y las tareas.
 - El Word, con la versión en el nombre.
 - Calidad se entera al preguntar.
 
 ## Para contar
 
-Las cuentas son con cuatro ruedas. Si antes se ha hecho la demo 14, el coche ya tiene cinco y los números cambian.
+Sin la frase del cliente, el R02 no cambia y Claude tiene que preguntarlo. Los 130 kg son de media: la rueda 3 ya midió 131 con 500 kg (E-04). Las cuentas son con cuatro ruedas. Si antes se ha hecho la demo 14, el coche ya tiene cinco y los números cambian.
 
 > [!example] Pruébalo tú
 > Haz el recorrido con un cambio tuyo.

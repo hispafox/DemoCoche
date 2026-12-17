@@ -24,11 +24,11 @@ Saber que un dato falta también es una respuesta.
 ## Tiene que salir
 
 - El fusible está sin decidir: depende del ensayo de calentamiento. El escandallo usa 216 °C solo para poder dar precio.
-- El color no está en ningún documento.
+- El color tampoco está decidido. Solo hay una propuesta de Electrónica, y no dice cuál.
 
 ## Para contar
 
-Son dos casos distintos. En el primero se sabe qué falta y quién lo tiene que dar. En el segundo no hay nada escrito.
+Son dos casos distintos. En el primero se sabe qué falta y quién lo tiene que dar. En el segundo hay una idea de alguien, y una propuesta no vale hasta que se aprueba.
 
 > [!example] Pruébalo tú
 > Pregunta algo que sepas que no está y mira cómo lo dice.

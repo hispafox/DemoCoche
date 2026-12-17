@@ -281,7 +281,7 @@ def lo_siguiente(p, hoy):
     # Primero lo que va tarde. Si no hay nada tarde, la primera entrega que quede en el plan.
     pend = [e for e in p["plan"] if e["estado"] != "Entregado"]
     pend.sort(key=lambda e: e["fecha"] if e["fecha"] and e["fecha"] < hoy else "9999")
-    sale = []
+    sale = [] if p["plan"] else ["Dirección: poner las entregas en el plan, que está vacío."]
     if pend:
         e = pend[0]
         tarde = e["fecha"] and e["fecha"] < hoy
@@ -313,8 +313,11 @@ def estado(p, hoy):
     sinhacer = [o for o in p["ordenes"] if o["estado"] != "Terminada"]
     graves = [r for r in p["riesgos"] if r["imp"] == "Alto" and r["prob"] != "Baja"]
     tarde = sum(bool(e["fecha"]) and e["fecha"] < hoy for e in faltan)
-    frase = f"Está en **{p['fase']}** y lleva {len(hechas)} de {len(p['plan'])} entregas."
-    frase += f" {'Una va tarde' if tarde == 1 else str(tarde) + ' van tarde'}." if tarde else " Ninguna va tarde."
+    if p["plan"]:
+        frase = f"Está en **{p['fase']}** y lleva {len(hechas)} de {len(p['plan'])} entregas."
+        frase += f" {'Una va tarde' if tarde == 1 else str(tarde) + ' van tarde'}." if tarde else " Ninguna va tarde."
+    else:
+        frase = f"Está en **{p['fase']}**. El plan no tiene entregas todavía."
     if p["no_cuadra"]:
         frase += f" A los documentos les falta algo para estar en {p['fase']}."
     s = f"""---

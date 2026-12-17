@@ -20,7 +20,7 @@ Soy de Software. ¿Qué hay nuevo en el coche?
 ## Tiene que salir
 
 - Ya vale: el fusible general pasó de 40 a 50 A el 10-12-2026.
-- Sin decidir: la quinta rueda, la batería de 120 Ah y los 30 km/h, con lo que le supone a Software cada una.
+- Sin decidir: la quinta rueda, la batería de 120 Ah, los 30 km/h y el color, con lo que le supone a Software cada una.
 - Rechazado: la tracción solo trasera, con su motivo.
 - Sus tareas: la T-05, que espera a la T-01.
 

@@ -64,6 +64,7 @@ Mira en estos sitios y compáralos con los que ya están apuntados:
 | `Requisitos` y `Ensayos` | Uno de seguridad sin ensayo, o que cumple por muy poco |
 | `No conformidades` | La misma causa, varias veces |
 | `cambios/` | Dos propuestas que gastan el mismo margen |
+| `Riesgos` y `Requisitos` del producto al que se engancha o del que depende | Un margen justo que este proyecto también gasta. Repásalos uno a uno |
 
 ### Apuntar
 

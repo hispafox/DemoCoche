@@ -19,13 +19,13 @@ Pídele al delineante una infografía para Dirección con lo que supone la quint
 
 ## Tiene que salir
 
-- Un dibujo con pocos números: 334 kg, 54,1 A, cinco salidas y el 20 %.
-- El límite al lado de cada número.
-- Ningún dato que no esté en los documentos.
+- Un dibujo con pocos números. Dos no pueden faltar, porque pasan del límite: 334 kg y 54,1 A.
+- El límite al lado de cada uno: 330 kg y 50 A.
+- Ningún dato que no salga de los documentos.
 
 ## Para contar
 
-Compárala con la que ya hay en el proyecto, `P-301-infografia-quinta-rueda.svg`. Los números tienen que ser los mismos.
+Compárala con la que ya hay en el proyecto, `P-301-infografia-quinta-rueda.svg`. Pueden elegir números distintos, pero los que se repitan tienen que coincidir.
 
 > [!example] Pruébalo tú
 > Pide la de la tercera ranura de la tostadora.
