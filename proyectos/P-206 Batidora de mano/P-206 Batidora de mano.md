@@ -12,11 +12,14 @@ original: material/CLING-cartera-40-productos.xlsx
 
 # P-206 Batidora de mano
 
+![Foto de batidora de mano, hecha con IA](img/P-206-foto.jpg)
+
 Familia: [[Triturar y mezclar]]
 
 ## Documentos
 
 - [[P-206 Diseño base]]
+- [[P-206 Diagramas]]
 - [[P-206 Requisitos]]
 - [[P-206 Ensayos]]
 - [[P-206 Piezas]]

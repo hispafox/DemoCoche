@@ -12,11 +12,14 @@ original: material/CLING-cartera-40-productos.xlsx
 
 # P-235 Humidificador ultrasónico
 
+![Foto de humidificador ultrasónico, hecha con IA](img/P-235-foto.jpg)
+
 Familia: [[Aire y clima]]
 
 ## Documentos
 
 - [[P-235 Diseño base]]
+- [[P-235 Diagramas]]
 - [[P-235 Requisitos]]
 - [[P-235 Ensayos]]
 - [[P-235 Piezas]]

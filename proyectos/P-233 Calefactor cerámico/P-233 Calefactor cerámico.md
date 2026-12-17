@@ -12,11 +12,14 @@ original: material/CLING-cartera-40-productos.xlsx
 
 # P-233 Calefactor cerámico
 
+![Foto de calefactor cerámico, hecha con IA](img/P-233-foto.jpg)
+
 Familia: [[Aire y clima]]
 
 ## Documentos
 
 - [[P-233 Diseño base]]
+- [[P-233 Diagramas]]
 - [[P-233 Requisitos]]
 - [[P-233 Ensayos]]
 - [[P-233 Piezas]]

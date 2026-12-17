@@ -12,11 +12,14 @@ original: material/CLING-cartera-40-productos.xlsx
 
 # P-223 Nevera para vinos de 12 botellas
 
+![Foto de nevera para vinos de 12 botellas, hecha con IA](img/P-223-foto.jpg)
+
 Familia: [[Conservar]]
 
 ## Documentos
 
 - [[P-223 Diseño base]]
+- [[P-223 Diagramas]]
 - [[P-223 Requisitos]]
 - [[P-223 Ensayos]]
 - [[P-223 Piezas]]

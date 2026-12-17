@@ -12,11 +12,14 @@ original: material/CLING-cartera-40-productos.xlsx
 
 # P-205 Molinillo de café
 
+![Foto de molinillo de café, hecha con IA](img/P-205-foto.jpg)
+
 Familia: [[Triturar y mezclar]]
 
 ## Documentos
 
 - [[P-205 Diseño base]]
+- [[P-205 Diagramas]]
 - [[P-205 Requisitos]]
 - [[P-205 Ensayos]]
 - [[P-205 Piezas]]

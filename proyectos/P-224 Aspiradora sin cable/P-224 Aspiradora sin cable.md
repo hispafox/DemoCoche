@@ -12,11 +12,14 @@ original: material/CLING-cartera-40-productos.xlsx
 
 # P-224 Aspiradora sin cable
 
+![Foto de aspiradora sin cable, hecha con IA](img/P-224-foto.jpg)
+
 Familia: [[Limpieza]]
 
 ## Documentos
 
 - [[P-224 Diseño base]]
+- [[P-224 Diagramas]]
 - [[P-224 Requisitos]]
 - [[P-224 Ensayos]]
 - [[P-224 Piezas]]

@@ -12,11 +12,14 @@ original: material/CLING-cartera-40-productos.xlsx
 
 # P-204 Cafetera exprés manual
 
+![Foto de cafetera exprés manual, hecha con IA](img/P-204-foto.jpg)
+
 Familia: [[Café y bebidas]]
 
 ## Documentos
 
 - [[P-204 Diseño base]]
+- [[P-204 Diagramas]]
 - [[P-204 Requisitos]]
 - [[P-204 Ensayos]]
 - [[P-204 Piezas]]

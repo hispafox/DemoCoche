@@ -16,6 +16,10 @@ Afecta a: [[P-301 Diseño mecánico]], secciones 1, 2 y 3
 
 Poner una quinta rueda en el centro, debajo de la batería, con su motor, igual que las otras cuatro.
 
+![Plano de planta con la quinta rueda](../img/P-301-plano-planta-propuesta.svg)
+
+![El coche por debajo, con la quinta rueda](../img/P-301-por-debajo-5-ruedas.jpg)
+
 ## Por qué
 
 A plena carga, el suelo de la zona central cede. Con un apoyo más, aguanta.

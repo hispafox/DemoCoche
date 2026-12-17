@@ -12,11 +12,14 @@ original: material/CLING-cartera-40-productos.xlsx
 
 # P-207 Robot de cocina
 
+![Foto de robot de cocina, hecha con IA](img/P-207-foto.jpg)
+
 Familia: [[Triturar y mezclar]]
 
 ## Documentos
 
 - [[P-207 Diseño base]]
+- [[P-207 Diagramas]]
 - [[P-207 Requisitos]]
 - [[P-207 Ensayos]]
 - [[P-207 Piezas]]

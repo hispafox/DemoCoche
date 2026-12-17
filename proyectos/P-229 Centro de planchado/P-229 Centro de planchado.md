@@ -12,11 +12,14 @@ original: material/CLING-cartera-40-productos.xlsx
 
 # P-229 Centro de planchado
 
+![Foto de centro de planchado, hecha con IA](img/P-229-foto.jpg)
+
 Familia: [[Ropa]]
 
 ## Documentos
 
 - [[P-229 Diseño base]]
+- [[P-229 Diagramas]]
 - [[P-229 Requisitos]]
 - [[P-229 Ensayos]]
 - [[P-229 Piezas]]

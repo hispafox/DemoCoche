@@ -12,11 +12,14 @@ original: material/CLING-cartera-40-productos.xlsx
 
 # P-225 Aspiradora de trineo
 
+![Foto de aspiradora de trineo, hecha con IA](img/P-225-foto.jpg)
+
 Familia: [[Limpieza]]
 
 ## Documentos
 
 - [[P-225 Diseño base]]
+- [[P-225 Diagramas]]
 - [[P-225 Requisitos]]
 - [[P-225 Ensayos]]
 - [[P-225 Piezas]]

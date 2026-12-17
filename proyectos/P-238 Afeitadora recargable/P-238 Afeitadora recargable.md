@@ -12,11 +12,14 @@ original: material/CLING-cartera-40-productos.xlsx
 
 # P-238 Afeitadora recargable
 
+![Foto de afeitadora recargable, hecha con IA](img/P-238-foto.jpg)
+
 Familia: [[Cuidado personal]]
 
 ## Documentos
 
 - [[P-238 Diseño base]]
+- [[P-238 Diagramas]]
 - [[P-238 Requisitos]]
 - [[P-238 Ensayos]]
 - [[P-238 Piezas]]

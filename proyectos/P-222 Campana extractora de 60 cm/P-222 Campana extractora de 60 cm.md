@@ -12,11 +12,14 @@ original: material/CLING-cartera-40-productos.xlsx
 
 # P-222 Campana extractora de 60 cm
 
+![Foto de campana extractora de 60 cm, hecha con IA](img/P-222-foto.jpg)
+
 Familia: [[Aire y clima]]
 
 ## Documentos
 
 - [[P-222 Diseño base]]
+- [[P-222 Diagramas]]
 - [[P-222 Requisitos]]
 - [[P-222 Ensayos]]
 - [[P-222 Piezas]]

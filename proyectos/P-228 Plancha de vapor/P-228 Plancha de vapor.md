@@ -12,11 +12,14 @@ original: material/CLING-cartera-40-productos.xlsx
 
 # P-228 Plancha de vapor
 
+![Foto de plancha de vapor, hecha con IA](img/P-228-foto.jpg)
+
 Familia: [[Ropa]]
 
 ## Documentos
 
 - [[P-228 Diseño base]]
+- [[P-228 Diagramas]]
 - [[P-228 Requisitos]]
 - [[P-228 Ensayos]]
 - [[P-228 Piezas]]

@@ -12,11 +12,14 @@ original: material/CLING-cartera-40-productos.xlsx
 
 # P-203 Cafetera de goteo
 
+![Foto de cafetera de goteo, hecha con IA](img/P-203-foto.jpg)
+
 Familia: [[Café y bebidas]]
 
 ## Documentos
 
 - [[P-203 Diseño base]]
+- [[P-203 Diagramas]]
 - [[P-203 Requisitos]]
 - [[P-203 Ensayos]]
 - [[P-203 Piezas]]

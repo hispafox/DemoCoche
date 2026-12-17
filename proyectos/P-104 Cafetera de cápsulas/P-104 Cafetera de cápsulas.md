@@ -11,11 +11,14 @@ original: material/CLING-datos-ejemplo.xlsx
 
 # P-104 Cafetera de cápsulas
 
+![Foto de cafetera de cápsulas, hecha con IA](img/P-104-foto.jpg)
+
 Familia: [[Café y bebidas]]
 
 ## Documentos
 
 - [[P-104 Diseño base]]
+- [[P-104 Diagramas]]
 - [[P-104 Requisitos]]
 - [[P-104 Ensayos]]
 - [[P-104 Piezas]]

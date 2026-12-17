@@ -12,11 +12,14 @@ original: material/CLING-cartera-40-productos.xlsx
 
 # P-208 Amasadora planetaria
 
+![Foto de amasadora planetaria, hecha con IA](img/P-208-foto.jpg)
+
 Familia: [[Triturar y mezclar]]
 
 ## Documentos
 
 - [[P-208 Diseño base]]
+- [[P-208 Diagramas]]
 - [[P-208 Requisitos]]
 - [[P-208 Ensayos]]
 - [[P-208 Piezas]]

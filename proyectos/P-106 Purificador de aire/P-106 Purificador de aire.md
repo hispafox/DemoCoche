@@ -11,11 +11,14 @@ original: material/CLING-datos-ejemplo.xlsx
 
 # P-106 Purificador de aire
 
+![Foto de purificador de aire, hecha con IA](img/P-106-foto.jpg)
+
 Familia: [[Aire y clima]]
 
 ## Documentos
 
 - [[P-106 Diseño base]]
+- [[P-106 Diagramas]]
 - [[P-106 Requisitos]]
 - [[P-106 Ensayos]]
 - [[P-106 Piezas]]

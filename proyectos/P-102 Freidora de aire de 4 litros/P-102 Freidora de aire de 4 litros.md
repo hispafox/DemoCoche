@@ -11,11 +11,14 @@ original: material/CLING-datos-ejemplo.xlsx
 
 # P-102 Freidora de aire de 4 litros
 
+![Foto de freidora de aire de 4 litros, hecha con IA](img/P-102-foto.jpg)
+
 Familia: [[Cocinar]]
 
 ## Documentos
 
 - [[P-102 Diseño base]]
+- [[P-102 Diagramas]]
 - [[P-102 Requisitos]]
 - [[P-102 Ensayos]]
 - [[P-102 Piezas]]

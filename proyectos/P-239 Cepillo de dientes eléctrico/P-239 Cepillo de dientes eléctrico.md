@@ -12,11 +12,14 @@ original: material/CLING-cartera-40-productos.xlsx
 
 # P-239 Cepillo de dientes eléctrico
 
+![Foto de cepillo de dientes eléctrico, hecha con IA](img/P-239-foto.jpg)
+
 Familia: [[Cuidado personal]]
 
 ## Documentos
 
 - [[P-239 Diseño base]]
+- [[P-239 Diagramas]]
 - [[P-239 Requisitos]]
 - [[P-239 Ensayos]]
 - [[P-239 Piezas]]

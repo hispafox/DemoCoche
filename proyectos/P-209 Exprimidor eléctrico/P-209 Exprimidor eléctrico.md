@@ -12,11 +12,14 @@ original: material/CLING-cartera-40-productos.xlsx
 
 # P-209 Exprimidor eléctrico
 
+![Foto de exprimidor eléctrico, hecha con IA](img/P-209-foto.jpg)
+
 Familia: [[Triturar y mezclar]]
 
 ## Documentos
 
 - [[P-209 Diseño base]]
+- [[P-209 Diagramas]]
 - [[P-209 Requisitos]]
 - [[P-209 Ensayos]]
 - [[P-209 Piezas]]

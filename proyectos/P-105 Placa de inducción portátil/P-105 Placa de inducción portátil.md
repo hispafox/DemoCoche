@@ -11,11 +11,14 @@ original: material/CLING-datos-ejemplo.xlsx
 
 # P-105 Placa de inducción portátil
 
+![Foto de placa de inducción portátil, hecha con IA](img/P-105-foto.jpg)
+
 Familia: [[Cocinar]]
 
 ## Documentos
 
 - [[P-105 Diseño base]]
+- [[P-105 Diagramas]]
 - [[P-105 Requisitos]]
 - [[P-105 Ensayos]]
 - [[P-105 Piezas]]

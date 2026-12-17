@@ -13,6 +13,8 @@ coste_objetivo: 6500
 
 Un vehículo eléctrico pequeño para repartir dentro de un recinto. Tiene cuatro ruedas y un motor en cada una.
 
+![Foto de coche de reparto, hecha con IA](img/P-301-foto.jpg)
+
 Familia: [[Vehículos]]
 
 ## Documentos
@@ -21,6 +23,7 @@ Familia: [[Vehículos]]
 - [[P-301 Diseño mecánico]]
 - [[P-301 Electrónica de control]]
 - [[P-301 Software de control]]
+- [[P-301 Diagramas]]
 - [[P-301 Requisitos]]
 - [[P-301 Ensayos]]
 - [[P-301 Piezas]]

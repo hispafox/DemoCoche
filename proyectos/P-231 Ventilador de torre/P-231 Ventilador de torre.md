@@ -12,11 +12,14 @@ original: material/CLING-cartera-40-productos.xlsx
 
 # P-231 Ventilador de torre
 
+![Foto de ventilador de torre, hecha con IA](img/P-231-foto.jpg)
+
 Familia: [[Aire y clima]]
 
 ## Documentos
 
 - [[P-231 Diseño base]]
+- [[P-231 Diagramas]]
 - [[P-231 Requisitos]]
 - [[P-231 Ensayos]]
 - [[P-231 Piezas]]

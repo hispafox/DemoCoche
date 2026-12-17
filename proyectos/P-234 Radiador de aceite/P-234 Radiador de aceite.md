@@ -12,11 +12,14 @@ original: material/CLING-cartera-40-productos.xlsx
 
 # P-234 Radiador de aceite
 
+![Foto de radiador de aceite, hecha con IA](img/P-234-foto.jpg)
+
 Familia: [[Aire y clima]]
 
 ## Documentos
 
 - [[P-234 Diseño base]]
+- [[P-234 Diagramas]]
 - [[P-234 Requisitos]]
 - [[P-234 Ensayos]]
 - [[P-234 Piezas]]

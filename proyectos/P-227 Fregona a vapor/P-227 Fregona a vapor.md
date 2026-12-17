@@ -12,11 +12,14 @@ original: material/CLING-cartera-40-productos.xlsx
 
 # P-227 Fregona a vapor
 
+![Foto de fregona a vapor, hecha con IA](img/P-227-foto.jpg)
+
 Familia: [[Limpieza]]
 
 ## Documentos
 
 - [[P-227 Diseño base]]
+- [[P-227 Diagramas]]
 - [[P-227 Requisitos]]
 - [[P-227 Ensayos]]
 - [[P-227 Piezas]]

@@ -12,11 +12,14 @@ original: material/CLING-cartera-40-productos.xlsx
 
 # P-201 Tostadora de cuatro ranuras
 
+![Foto de tostadora de cuatro ranuras, hecha con IA](img/P-201-foto.jpg)
+
 Familia: [[Tostar y asar]]
 
 ## Documentos
 
 - [[P-201 Diseño base]]
+- [[P-201 Diagramas]]
 - [[P-201 Requisitos]]
 - [[P-201 Ensayos]]
 - [[P-201 Piezas]]

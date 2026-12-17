@@ -12,11 +12,14 @@ original: material/CLING-cartera-40-productos.xlsx
 
 # P-217 Arrocera
 
+![Foto de arrocera, hecha con IA](img/P-217-foto.jpg)
+
 Familia: [[Cocinar]]
 
 ## Documentos
 
 - [[P-217 Diseño base]]
+- [[P-217 Diagramas]]
 - [[P-217 Requisitos]]
 - [[P-217 Ensayos]]
 - [[P-217 Piezas]]

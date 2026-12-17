@@ -12,11 +12,14 @@ original: material/CLING-cartera-40-productos.xlsx
 
 # P-211 Sandwichera
 
+![Foto de sandwichera, hecha con IA](img/P-211-foto.jpg)
+
 Familia: [[Tostar y asar]]
 
 ## Documentos
 
 - [[P-211 Diseño base]]
+- [[P-211 Diagramas]]
 - [[P-211 Requisitos]]
 - [[P-211 Ensayos]]
 - [[P-211 Piezas]]

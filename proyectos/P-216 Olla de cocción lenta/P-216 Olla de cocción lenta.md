@@ -12,11 +12,14 @@ original: material/CLING-cartera-40-productos.xlsx
 
 # P-216 Olla de cocción lenta
 
+![Foto de olla de cocción lenta, hecha con IA](img/P-216-foto.jpg)
+
 Familia: [[Cocinar]]
 
 ## Documentos
 
 - [[P-216 Diseño base]]
+- [[P-216 Diagramas]]
 - [[P-216 Requisitos]]
 - [[P-216 Ensayos]]
 - [[P-216 Piezas]]

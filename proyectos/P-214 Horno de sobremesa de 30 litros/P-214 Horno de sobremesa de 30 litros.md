@@ -12,11 +12,14 @@ original: material/CLING-cartera-40-productos.xlsx
 
 # P-214 Horno de sobremesa de 30 litros
 
+![Foto de horno de sobremesa de 30 litros, hecha con IA](img/P-214-foto.jpg)
+
 Familia: [[Tostar y asar]]
 
 ## Documentos
 
 - [[P-214 Diseño base]]
+- [[P-214 Diagramas]]
 - [[P-214 Requisitos]]
 - [[P-214 Ensayos]]
 - [[P-214 Piezas]]

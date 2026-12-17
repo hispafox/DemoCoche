@@ -12,11 +12,14 @@ original: material/CLING-cartera-40-productos.xlsx
 
 # P-230 Cepillo de vapor para ropa
 
+![Foto de cepillo de vapor para ropa, hecha con IA](img/P-230-foto.jpg)
+
 Familia: [[Ropa]]
 
 ## Documentos
 
 - [[P-230 Diseño base]]
+- [[P-230 Diagramas]]
 - [[P-230 Requisitos]]
 - [[P-230 Ensayos]]
 - [[P-230 Piezas]]

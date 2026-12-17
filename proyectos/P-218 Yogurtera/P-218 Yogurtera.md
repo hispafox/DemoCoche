@@ -12,11 +12,14 @@ original: material/CLING-cartera-40-productos.xlsx
 
 # P-218 Yogurtera
 
+![Foto de yogurtera, hecha con IA](img/P-218-foto.jpg)
+
 Familia: [[Cocinar]]
 
 ## Documentos
 
 - [[P-218 Diseño base]]
+- [[P-218 Diagramas]]
 - [[P-218 Requisitos]]
 - [[P-218 Ensayos]]
 - [[P-218 Piezas]]

@@ -11,12 +11,15 @@ original: material/CLING-datos-ejemplo.xlsx
 
 # P-101 Tostadora de dos ranuras
 
+![Foto de tostadora de dos ranuras, hecha con IA](img/P-101-foto.jpg)
+
 Familia: [[Tostar y asar]]
 
 ## Documentos
 
 - [[P-101 Diseño base]]
 - [[P-101 Escandallo]]
+- [[P-101 Diagramas]]
 - [[P-101 Requisitos]]
 - [[P-101 Ensayos]]
 - [[P-101 Piezas]]

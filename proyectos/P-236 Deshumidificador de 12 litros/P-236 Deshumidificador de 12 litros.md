@@ -12,11 +12,14 @@ original: material/CLING-cartera-40-productos.xlsx
 
 # P-236 Deshumidificador de 12 litros
 
+![Foto de deshumidificador de 12 litros, hecha con IA](img/P-236-foto.jpg)
+
 Familia: [[Aire y clima]]
 
 ## Documentos
 
 - [[P-236 Diseño base]]
+- [[P-236 Diagramas]]
 - [[P-236 Requisitos]]
 - [[P-236 Ensayos]]
 - [[P-236 Piezas]]

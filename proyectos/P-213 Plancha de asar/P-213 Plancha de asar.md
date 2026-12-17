@@ -12,11 +12,14 @@ original: material/CLING-cartera-40-productos.xlsx
 
 # P-213 Plancha de asar
 
+![Foto de plancha de asar, hecha con IA](img/P-213-foto.jpg)
+
 Familia: [[Tostar y asar]]
 
 ## Documentos
 
 - [[P-213 Diseño base]]
+- [[P-213 Diagramas]]
 - [[P-213 Requisitos]]
 - [[P-213 Ensayos]]
 - [[P-213 Piezas]]

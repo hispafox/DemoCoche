@@ -12,11 +12,14 @@ original: material/CLING-cartera-40-productos.xlsx
 
 # P-221 Panificadora
 
+![Foto de panificadora, hecha con IA](img/P-221-foto.jpg)
+
 Familia: [[Cocinar]]
 
 ## Documentos
 
 - [[P-221 Diseño base]]
+- [[P-221 Diagramas]]
 - [[P-221 Requisitos]]
 - [[P-221 Ensayos]]
 - [[P-221 Piezas]]

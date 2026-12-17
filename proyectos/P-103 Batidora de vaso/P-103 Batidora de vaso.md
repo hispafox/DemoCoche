@@ -11,11 +11,14 @@ original: material/CLING-datos-ejemplo.xlsx
 
 # P-103 Batidora de vaso
 
+![Foto de batidora de vaso, hecha con IA](img/P-103-foto.jpg)
+
 Familia: [[Triturar y mezclar]]
 
 ## Documentos
 
 - [[P-103 Diseño base]]
+- [[P-103 Diagramas]]
 - [[P-103 Requisitos]]
 - [[P-103 Ensayos]]
 - [[P-103 Piezas]]

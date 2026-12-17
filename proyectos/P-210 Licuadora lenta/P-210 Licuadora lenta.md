@@ -12,11 +12,14 @@ original: material/CLING-cartera-40-productos.xlsx
 
 # P-210 Licuadora lenta
 
+![Foto de licuadora lenta, hecha con IA](img/P-210-foto.jpg)
+
 Familia: [[Triturar y mezclar]]
 
 ## Documentos
 
 - [[P-210 Diseño base]]
+- [[P-210 Diagramas]]
 - [[P-210 Requisitos]]
 - [[P-210 Ensayos]]
 - [[P-210 Piezas]]

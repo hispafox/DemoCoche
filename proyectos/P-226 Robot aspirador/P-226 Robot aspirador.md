@@ -12,11 +12,14 @@ original: material/CLING-cartera-40-productos.xlsx
 
 # P-226 Robot aspirador
 
+![Foto de robot aspirador, hecha con IA](img/P-226-foto.jpg)
+
 Familia: [[Limpieza]]
 
 ## Documentos
 
 - [[P-226 Diseño base]]
+- [[P-226 Diagramas]]
 - [[P-226 Requisitos]]
 - [[P-226 Ensayos]]
 - [[P-226 Piezas]]

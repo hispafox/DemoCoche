@@ -12,11 +12,14 @@ original: material/CLING-cartera-40-productos.xlsx
 
 # P-202 Hervidor de agua de 1,7 litros
 
+![Foto de hervidor de agua de 1,7 litros, hecha con IA](img/P-202-foto.jpg)
+
 Familia: [[Café y bebidas]]
 
 ## Documentos
 
 - [[P-202 Diseño base]]
+- [[P-202 Diagramas]]
 - [[P-202 Requisitos]]
 - [[P-202 Ensayos]]
 - [[P-202 Piezas]]

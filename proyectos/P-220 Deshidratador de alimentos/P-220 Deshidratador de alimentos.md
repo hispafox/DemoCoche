@@ -12,11 +12,14 @@ original: material/CLING-cartera-40-productos.xlsx
 
 # P-220 Deshidratador de alimentos
 
+![Foto de deshidratador de alimentos, hecha con IA](img/P-220-foto.jpg)
+
 Familia: [[Conservar]]
 
 ## Documentos
 
 - [[P-220 Diseño base]]
+- [[P-220 Diagramas]]
 - [[P-220 Requisitos]]
 - [[P-220 Ensayos]]
 - [[P-220 Piezas]]

@@ -12,11 +12,14 @@ original: material/CLING-cartera-40-productos.xlsx
 
 # P-215 Microondas de 23 litros
 
+![Foto de microondas de 23 litros, hecha con IA](img/P-215-foto.jpg)
+
 Familia: [[Cocinar]]
 
 ## Documentos
 
 - [[P-215 Diseño base]]
+- [[P-215 Diagramas]]
 - [[P-215 Requisitos]]
 - [[P-215 Ensayos]]
 - [[P-215 Piezas]]

@@ -16,6 +16,8 @@ Afecta a: [[P-101 Diseño base]], secciones 1 y 2.1
 
 Pasar de dos ranuras a tres. El carro baja las tres rebanadas a la vez, y los mandos se quedan como están.
 
+![Idea de la tostadora con tres ranuras, hecha con IA](../img/P-101-tres-ranuras.jpg)
+
 ## Por qué
 
 Con dos ranuras, hacer tres tostadas son dos tandas.

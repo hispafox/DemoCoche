@@ -12,11 +12,14 @@ original: material/CLING-cartera-40-productos.xlsx
 
 # P-237 Secador de pelo
 
+![Foto de secador de pelo, hecha con IA](img/P-237-foto.jpg)
+
 Familia: [[Cuidado personal]]
 
 ## Documentos
 
 - [[P-237 Diseño base]]
+- [[P-237 Diagramas]]
 - [[P-237 Requisitos]]
 - [[P-237 Ensayos]]
 - [[P-237 Piezas]]
