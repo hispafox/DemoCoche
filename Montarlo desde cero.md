@@ -73,7 +73,7 @@ Crea tres plantillas en la carpeta plantillas, con sus propiedades de Obsidian e
 
 - Proyecto. Propiedades: tipo, proyecto, fase, inicio, entrega y coste_objetivo. Texto: qué es, sus documentos y quién depende de quién.
 - Documento. Propiedades: tipo, proyecto, departamento, version y original. La primera versión es la 1. Al final, los puntos abiertos y una tabla «Historial» con versión, fecha, qué cambia y propuesta.
-- Propuesta de cambio. Propiedades: tipo, proyecto, propone, fecha, estado, decide y fecha_decision. Texto: qué proponemos, por qué, lo que ya hemos mirado y lo que no hemos mirado. El estado es uno de estos: propuesta, revisada, aprobada, rechazada o aplicada.
+- Propuesta de cambio. Propiedades: tipo, proyecto, propone, fecha, estado, decide y fecha_decision. Texto: qué proponemos, por qué, lo que ya hemos mirado, lo que no hemos mirado, Revisión y Decisión. El fichero se llama como el cambio, con el código delante. El estado es uno de estos: propuesta, revisada, aprobada, rechazada o aplicada.
 
 Déjalas vacías, sin ejemplos.
 ```
@@ -83,9 +83,9 @@ Déjalas vacías, sin ejemplos.
 ## Paso 4 · El primer documento
 
 ```
-Crea el proyecto P-101 Tostadora de dos ranuras. Pasa a Markdown los dos Word de material con la plantilla Documento: P-101 Diseño base y P-101 Escandallo. El Word del diseño lleva el escandallo repetido al final; déjalo solo en su documento. Guarda los dos dibujos en img, ponlos en su sitio con un solo pie y enlaza todo desde la ficha.
+Crea el proyecto P-101 Tostadora de dos ranuras. Pasa a Markdown los dos Word de material con la plantilla Documento: P-101 Diseño base y P-101 Escandallo. El Word del diseño lleva el escandallo repetido al final; déjalo solo en su documento. Guarda los dos dibujos en img, ponlos en su sitio con un solo pie y enlaza todo desde la ficha, con la fase en Diseño. Los dos documentos empiezan en la versión 1.
 
-No corrijas ni resumas nada. Al terminar, cuenta los apartados, las tablas y las imágenes en los dos lados y dime si coinciden.
+Si el Word ya trae un apartado de la plantilla, no lo repitas. Las propiedades que no sepas se quedan vacías. No corrijas ni resumas nada. Al terminar, cuenta los apartados, las tablas y las imágenes en los dos lados y dime si coinciden.
 ```
 
 **Comprueba:**
@@ -123,7 +123,7 @@ Pasos: averiguar de qué proyecto hablan, buscar en sus documentos, mirar si hay
 Respuesta: primero el dato; después, el documento y la sección; y al final lo que convenga saber, solo si lo hay. Una cuenta hecha en el momento se enseña como cuenta. No escribe en el vault.
 ```
 
-**Comprueba:** abre una conversación nueva y pregunta «¿A qué temperatura salta el fusible térmico?», sin nombrar la skill. Tiene que usarla y decir que los 216 °C son provisionales. Si no la usa, pide: «No has usado la skill consultar. Cambia su descripción para que entre con preguntas como esta».
+**Comprueba:** abre una conversación nueva y pregunta «¿A qué temperatura salta el fusible térmico?», sin nombrar la skill. Tiene que usarla y decir que está sin decidir: los 216 °C solo salen en el escandallo, y son provisionales. Si no la usa, pide: «No has usado la skill consultar. Cambia su descripción para que entre con preguntas como esta».
 
 ## Paso 7 · Los cambios
 
@@ -133,8 +133,8 @@ Son tres skills, porque son tres momentos y casi nunca los hace la misma persona
 Crea tres skills para los cambios:
 
 - proponer-cambio: pregunta lo que falte, escribe la propuesta con su plantilla en la carpeta cambios del proyecto y no toca ningún documento.
-- revisar-propuestas: compara cada propuesta con los documentos, dice con qué choca y qué habría que volver a mirar, y recomienda adelante, falta un dato o descartar. Lo escribe en la propuesta, en el apartado Revisión. No decide.
-- aplicar-cambio: necesita que una persona lo apruebe con su nombre. Enseña la lista de lo que va a cambiar, con el valor de antes y el de después, y espera el visto bueno. Después cambia solo eso, sube la versión, añade la fila del historial con el enlace a la propuesta y marca la propuesta como aplicada. Al acabar, busca el valor antiguo en los demás documentos y dice dónde sigue. Si se rechaza, guarda el motivo.
+- revisar-propuestas: compara cada propuesta con los documentos, dice con qué choca y qué habría que volver a mirar, y recomienda adelante, falta un dato o descartar. Lo escribe en la propuesta, en el apartado Revisión, y la deja en revisada. No decide.
+- aplicar-cambio: necesita que una persona lo apruebe con su nombre. Enseña la lista de lo que va a cambiar, con el valor de antes y el de después, y espera el visto bueno. Después cambia solo eso, sube la versión, añade la fila del historial con el enlace a la propuesta y marca la propuesta como aplicada. Antes de enseñar la lista, busca el valor antiguo en los demás documentos del proyecto e incluye los sitios donde quede mal. Si se rechaza, escribe el motivo en Decisión.
 ```
 
 Pruébalas seguidas, en una conversación nueva:
@@ -156,17 +156,17 @@ Soy Marta Ruiz, de Dirección. Apruebo el cable de 1,5 mm². Aplícalo.
 - Después de proponer, el diseño sigue igual.
 - Antes de aplicar, Claude enseña la lista y espera.
 - Al final, el diseño está en la versión 2, con su fila en el historial, y la propuesta dice «aplicada».
-- Claude avisa de que el escandallo todavía habla de 0,75 mm². Pídele que lo corrija también.
+- En la lista está también el escandallo, que compara su cable con los 0,75 mm² del diseño. Si no sale, dile que lo añada antes de dar el visto bueno.
 
 ## Paso 8 · Las tareas y las novedades
 
 ```
-Crea la plantilla Tareas, con las propiedades tipo y proyecto y una tabla: número, qué hay que hacer, quién, de dónde sale, estado y hecha el. Cada proyecto tiene la suya, en el documento <código> Tareas. Los estados son Pendiente, En curso, Espera a otra y Hecha. Después crea dos skills:
+Crea la plantilla Tareas, con las propiedades tipo y proyecto y una tabla: número, qué hay que hacer, quién, de dónde sale, estado y hecha el. Cada proyecto tiene la suya, en el documento <código> Tareas. De dónde sale es un documento o una propuesta. Los estados son Pendiente, En curso, Hecha y «Espera a», con el número de la otra tarea. Después crea dos skills:
 
 - tareas: enseña, apunta y cierra tareas de un proyecto. Cuando se cierra una, mira si otra la estaba esperando.
 - novedades: cuenta qué ha cambiado en un proyecto. Primero lo que ya vale, después lo propuesto y al final las tareas de quien pregunta. Si dice su departamento, lo cuenta desde ahí. No escribe nada.
 
-Cambia aplicar-cambio para que apunte las tareas que salgan de cada cambio.
+Cambia aplicar-cambio para que apunte como tarea lo que la propuesta dejó sin mirar y lo que haya que volver a comprobar.
 ```
 
 En una conversación nueva:
@@ -194,9 +194,9 @@ Crea la carpeta departamentos, con un documento por departamento. Cada uno dice 
 - Calidad: requisitos, ensayos, normas y seguridad.
 - Compras: piezas, proveedores, precios y plazos.
 
-Después crea un agente por departamento en .claude/agents. Todos tienen cargada la skill consultar, leen su documento de departamentos, hablan solo de lo suyo y contestan: me afecta o no, qué cambia con su cuenta, con qué choca, qué falta por saber y su opinión. Solo leen y no deciden.
+Después crea un agente por departamento en .claude/agents. Todos tienen cargada la skill consultar, leen su documento de departamentos, hablan solo de lo suyo y contestan: me afecta o no, qué cambia con su cuenta, con qué choca, qué falta por saber y su opinión. Solo leen y no deciden. Si les falta un dato, lo dicen en su respuesta en lugar de preguntar.
 
-Cambia revisar-propuestas para que mire qué documentos y qué requisitos toca el cambio, y pregunte a la vez a los agentes de esos departamentos. Calidad entra siempre.
+Cambia revisar-propuestas para que mire qué documentos y qué datos toca el cambio, y pregunte a la vez a los agentes de esos departamentos. Calidad entra siempre.
 ```
 
 En una conversación nueva:
@@ -209,7 +209,7 @@ Quiero proponer una tercera ranura en la tostadora. Soy de Mecánica.
 Revísala.
 ```
 
-**Comprueba:** trabajan varios agentes a la vez, y Electrónica avisa de la potencia: con tres ranuras, la cuenta da 1.350 W, y el diseño es de 900. Ese número no está en ningún documento, así que tiene que decir que es una cuenta suya.
+**Comprueba:** trabajan varios agentes a la vez, y Electrónica avisa de la potencia: si dos ranuras son 900 W, tres son 1.350. Ese número no está en ningún documento, así que tiene que decir que es una cuenta suya y de dónde sale.
 
 # Que crezca
 
@@ -242,7 +242,7 @@ Hasta aquí hay documentos y tareas. Falta saber en qué punto está cada proyec
 ```
 Crea la plantilla Plan, con una tabla de entregas: entrega, fecha, responsable y estado. Las entregas son: requisitos aprobados, revisión de diseño, planos para prototipo, prototipo montado, informe de ensayos, expediente técnico y primera serie.
 
-Haz el plan de la tostadora con fechas inventadas a partir de hoy. Las dos primeras, entregadas.
+Haz el plan de la tostadora con fechas inventadas. Las dos primeras entregas, hechas el mes pasado, y las demás, de hoy en adelante. Reparte los responsables entre los departamentos.
 ```
 
 ```
@@ -265,14 +265,14 @@ En una conversación nueva:
 ```
 Añade el departamento de Fabricación, con su documento y su agente, igual que los demás. Responde de las órdenes, los pasos y los tiempos de montaje, y el control final.
 
-Crea la skill preparar-fabricacion. Cuando pregunten si se pueden fabricar unas unidades, multiplica las piezas, resta lo que hay en el almacén y contesta sí o no, con lo que falta, lo que cuesta y lo que más tarda. Cuando pidan abrir una orden, hace el documento de fabricación: la orden, las piezas que faltan, los pasos de montaje y el control final. Un tiempo que nadie ha medido se llama estimado.
+Crea la skill preparar-fabricacion. Cuando pregunten si se pueden fabricar unas unidades, multiplica las piezas, resta lo que hay en el almacén y contesta en la primera frase: sí, no, o no se puede saber porque falta un dato. Después, lo que falta, lo que cuesta y lo que más tarda, si esos datos están. Cuando pidan abrir una orden, hace el documento de fabricación: la orden, las piezas que faltan, los pasos de montaje y el control final. Un tiempo que nadie ha medido se llama estimado.
 ```
 
 ```
 ¿Podemos fabricar 25 tostadoras?
 ```
 
-**Comprueba:** el escandallo no dice cuántas piezas hay en el almacén, y Claude tiene que decirlo. Si se inventa las existencias, la skill está mal.
+**Comprueba:** contesta que no se puede saber. El escandallo trae precios, pero no dice cuántas piezas hay en el almacén ni cuánto tardan. Si Claude se inventa las existencias, la skill está mal.
 
 ## Paso 13 · Las imágenes y los diagramas
 
@@ -326,7 +326,7 @@ Crea la skill panel. Lleva un programa en Python, sin instalar nada, que lee las
 - una lista de proyectos con lo hecho, lo que falta y lo siguiente;
 - filtros por fase y por departamento, que cambien todo a la vez.
 
-Todo en un solo fichero, sin cargar nada de internet, y con la fecha en que se hizo. Cuando pida actualizar el panel, se ejecuta el programa y me dices qué ha cambiado.
+Todo en un solo fichero, sin cargar nada de internet, y con la fecha en que se hizo. Las cuentas se guardan también dentro de Panel.html, para poder comparar. Cuando pida actualizar el panel, se ejecuta el programa y me dices qué ha cambiado desde la vez anterior.
 ```
 
 ```
@@ -334,6 +334,8 @@ Pon al día el panel.
 ```
 
 **Comprueba:** cierra una tarea, vuelve a pedirlo y recarga la página. La cuenta baja en uno. Elige también una cuenta y hazla a mano: si no coincide, el programa lee mal alguna tabla.
+
+Con un proyecto solo, el panel funciona y enseña poco. Luce cuando has hecho el paso 10.
 
 El de este vault está en `.claude/skills/panel`. Si tus documentos tienen las mismas tablas, puedes copiar la carpeta entera.
 

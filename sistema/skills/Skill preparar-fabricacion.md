@@ -64,7 +64,7 @@ Este es el texto de `.claude/skills/preparar-fabricacion/SKILL.md`, que Obsidian
 5. Mira en `cambios/` si hay una propuesta sin decidir que cambie piezas o montaje. Fabricar antes de decidirla deja piezas sin usar.
 6. Calcula las horas con los minutos por unidad de `Fabricación`. Si nadie los ha medido, dilo.
 
-Contesta con un sí o un no en la primera frase, y después con lo que falta, empezando por lo que más tarda. No escribas nada.
+Contesta en la primera frase: sí, no, o no se puede saber porque falta un dato, y cuál. Después, lo que falta, empezando por lo que más tarda. No escribas nada.
 
 ### Preparar el documento
 
