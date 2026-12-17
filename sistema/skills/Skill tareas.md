@@ -42,7 +42,7 @@ El ensayo de calentamiento de la tostadora de dos ranuras ya está hecho.
 
 418 tareas en 47 proyectos. Las que esperan a otra: la T-01 de la tostadora y la T-05 del coche.
 
-Demos: [[Demo 11 Las tareas de cada uno]], [[Demo 37 El lunes del gestor]], [[Demo 38 De la reunión a las tareas]], [[Demo 39 Una reunión de varios proyectos]], [[Demo 40 El gestor prepara la mañana]], [[Demo 62 De la reunión a los documentos]] y [[Demo 63 Del proveedor a la solución]].
+Demos: [[Demo 11 Las tareas de cada uno]], [[Demo 39 El lunes del gestor]], [[Demo 40 De la reunión a las tareas]], [[Demo 41 Una reunión de varios proyectos]], [[Demo 42 El gestor prepara la mañana]], [[Demo 64 De la reunión a los documentos]] y [[Demo 65 Del proveedor a la solución]].
 
 ## Si no sale bien
 

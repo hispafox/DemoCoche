@@ -43,7 +43,7 @@ Sácame en Word el diseño base de la sandwichera.
 
 La tostadora, para verlo bien. La sandwichera (P-211), para ver el aviso.
 
-Demos: [[Demo 16 Sacar el Word]], [[Demo 61 Un cambio de principio a fin]] y [[Demo 65 Un proyecto que nace]].
+Demos: [[Demo 16 Sacar el Word]], [[Demo 63 Un cambio de principio a fin]] y [[Demo 67 Un proyecto que nace]].
 
 ## Si no sale bien
 

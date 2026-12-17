@@ -40,7 +40,7 @@ Pregúntale a calidad qué le parece subir el coche a 30 km/h.
 - Choca con el requisito R06, que es del cliente: 25 km/h como máximo.
 - Hay que repetir la frenada, que a 25 km/h ya da 5,7 m con un límite de 6.
 
-Demos: [[Demo 27 Preguntar a Calidad]] y [[Demo 33 Seis opiniones de una vez]].
+Demos: [[Demo 29 Preguntar a Calidad]] y [[Demo 35 Seis opiniones de una vez]].
 
 ## Lo que lee el agente
 

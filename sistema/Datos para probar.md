@@ -47,6 +47,7 @@ Crea una rama que se llame pruebas y trabaja en ella.
 | [[Skill entregar-word\|entregar-word]] | La tostadora, para verlo bien. La sandwichera (P-211), para ver el aviso | «Sácame en Word el diseño base de la tostadora de dos ranuras.» |
 | [[Skill completar-proyecto\|completar-proyecto]] | El coche, con huecos por dentro. Para uno al que le falte un documento entero, bórralo en la rama de clase | «¿Está completa la documentación del coche?» |
 | [[Skill nuevo-proyecto\|nuevo-proyecto]] | El encargo del remolque, en `demos/ficheros/` | «Empieza un proyecto con el encargo de demos/ficheros/Encargo del remolque.txt.» |
+| [[Skill nueva-ficha\|nueva-ficha]] | Los tres proveedores del Excel de ofertas, que no tienen ficha. Para ver que encuentra los que ya están, pídele el alta de «Reles Orvalle» | «Da de alta a Motores Alcaraván como proveedor, con los datos de demos/ficheros/Ofertas de motores del coche.xlsx.» |
 | [[Skill imagenes\|imagenes]] | La captura del chasis, las dos fotos del coche por debajo y una foto por producto | «Guarda en el coche la captura demos/ficheros/Captura del chasis.jpg. Es del chasis, versión 2, de Mecánica.» |
 | [[Skill diagramas\|diagramas]] | Los `Diagramas` de los 47 proyectos. El más completo, [[P-301 Diagramas]] | «Hazme un diagrama de lo que hace el coche cuando un motor deja de contestar.» |
 

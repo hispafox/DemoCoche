@@ -39,7 +39,7 @@ flowchart LR
 
 El coche, con cinco riesgos abiertos, y los demás proyectos con los suyos.
 
-Demos: [[Demo 18 Qué puede salir mal]], [[Demo 37 El lunes del gestor]], [[Demo 63 Del proveedor a la solución]] y [[Demo 65 Un proyecto que nace]].
+Demos: [[Demo 18 Qué puede salir mal]], [[Demo 39 El lunes del gestor]], [[Demo 65 Del proveedor a la solución]] y [[Demo 67 Un proyecto que nace]].
 
 ## Si no sale bien
 

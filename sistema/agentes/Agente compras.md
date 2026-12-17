@@ -38,7 +38,7 @@ Pregúntale a compras qué supone pedir ya los motores del coche.
 - Que están sin oferta, sin proveedor y sin precio.
 - Las demás piezas suman 4.992,30 €, con un tope de 6.500.
 
-Demos: [[Demo 31 Lo que cuesta y lo que tarda]] y [[Demo 33 Seis opiniones de una vez]].
+Demos: [[Demo 33 Lo que cuesta y lo que tarda]] y [[Demo 35 Seis opiniones de una vez]].
 
 ## Lo que lee el agente
 

@@ -38,7 +38,7 @@ Pregúntale a electronica si el coche aguanta una quinta rueda.
 - No con lo que hay: 54,1 A con un fusible de 50 A.
 - Las cuatro salidas de la placa están ocupadas.
 
-Demos: [[Demo 28 Dos agentes, dos opiniones]] y [[Demo 33 Seis opiniones de una vez]].
+Demos: [[Demo 30 Dos agentes, dos opiniones]] y [[Demo 35 Seis opiniones de una vez]].
 
 ## Lo que lee el agente
 

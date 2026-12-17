@@ -43,7 +43,7 @@ flowchart LR
 
 Quince productos con su documento de fabricación y el coche. Hoy ninguno tiene todas las piezas: si bajas a 5 unidades, faltan menos.
 
-Demos: [[Demo 23 Cincuenta cafeteras]] y [[Demo 64 Del encargo a la fábrica]].
+Demos: [[Demo 23 Cincuenta cafeteras]] y [[Demo 66 Del encargo a la fábrica]].
 
 ## Si no sale bien
 

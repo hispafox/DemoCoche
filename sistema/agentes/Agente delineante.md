@@ -42,7 +42,7 @@ Pídele al delineante que compruebe si los planos y los esquemas del coche está
 - Los planos, uno por uno, con el documento y la versión.
 - Que la quinta rueda está dibujada aparte y sin aprobar.
 
-Demos: [[Demo 47 Planos que se quedan viejos]] y [[Demo 48 Una infografía para Dirección]].
+Demos: [[Demo 49 Planos que se quedan viejos]] y [[Demo 50 Una infografía para Dirección]].
 
 ## Lo que lee el agente
 

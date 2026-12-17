@@ -14,8 +14,8 @@ Crea la carpeta de un proyecto con todos sus documentos.
 | Qué lee | Lo que le cuentes y las plantillas |
 | Qué escribe | La carpeta entera |
 | Quién la lleva cargada | Ningún agente. La usa Claude en la conversación |
-| En qué procesos está | [[Empezar un proyecto]] |
-| Qué viene después | [[Skill importar-documento\|importar-documento]], [[Skill diagramas\|diagramas]], [[Skill completar-proyecto\|completar-proyecto]] y [[Skill panel\|panel]] |
+| En qué procesos está | [[Dar de alta]] y [[Empezar un proyecto]] |
+| Qué viene después | [[Skill nueva-ficha\|nueva-ficha]], [[Skill importar-documento\|importar-documento]], [[Skill diagramas\|diagramas]], [[Skill completar-proyecto\|completar-proyecto]] y [[Skill panel\|panel]] |
 
 ## Cómo trabaja
 
@@ -40,7 +40,7 @@ Empieza un proyecto con el encargo de demos/ficheros/Encargo del remolque.txt.
 
 El encargo del remolque, en `demos/ficheros/`.
 
-Demos: [[Demo 20 Un proyecto nuevo]], [[Demo 64 Del encargo a la fábrica]] y [[Demo 65 Un proyecto que nace]].
+Demos: [[Demo 20 Un proyecto nuevo]], [[Demo 66 Del encargo a la fábrica]] y [[Demo 67 Un proyecto que nace]].
 
 ## Si no sale bien
 
@@ -61,7 +61,7 @@ Este es el texto de `.claude/skills/nuevo-proyecto/SKILL.md`, que Obsidian no en
 5. Crea `<código> Requisitos.md`. Cada requisito lleva su número, se puede comprobar y dice de dónde sale.
 6. Crea también `Ensayos`, `Piezas`, `Hallazgos`, `No conformidades` y `Cambios de piezas`, con la misma tabla que tienen en otro proyecto y sin filas.
 7. Crea `<código> Plan.md`, `<código> Tareas.md` y `<código> Riesgos.md` desde sus plantillas. En las tareas va lo que ha quedado por definir.
-8. Enlaza el proyecto en su familia, en `familias/`, y añade a la ficha el diagrama de quién depende de quién.
+8. Enlaza el proyecto en su familia, en `familias/`, y añade a la ficha el diagrama de quién depende de quién. Si la familia no existe, o hace falta un proveedor o un departamento que no está, créalo con la skill `nueva-ficha`.
 9. Crea `<código> Diagramas.md` con la skill `diagramas`: al menos los bloques, los estados y el montaje.
 10. Comprueba el resultado con la skill `completar-proyecto`.
 11. Pon al día el panel con la skill `panel`.

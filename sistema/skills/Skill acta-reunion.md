@@ -40,7 +40,7 @@ Haz el acta con las notas de demos/ficheros/Notas reunión de la tostadora.txt.
 
 Cuatro notas en sucio en `demos/ficheros/`: la del coche, la de la tostadora, una transcripción de varios proyectos y una visita al cliente en la que nadie decide. Y cuatro actas hechas para comparar.
 
-Demos: [[Demo 17 El acta de una reunión]], [[Demo 26 Una reunión sin decisiones]], [[Demo 38 De la reunión a las tareas]], [[Demo 39 Una reunión de varios proyectos]] y [[Demo 62 De la reunión a los documentos]].
+Demos: [[Demo 17 El acta de una reunión]], [[Demo 26 Una reunión sin decisiones]], [[Demo 40 De la reunión a las tareas]], [[Demo 41 Una reunión de varios proyectos]] y [[Demo 64 De la reunión a los documentos]].
 
 ## Si no sale bien
 

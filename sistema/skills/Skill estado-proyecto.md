@@ -43,7 +43,7 @@ flowchart LR
 
 El coche, que tiene de todo. La cafetera de cápsulas (P-104), que dice Producción y no ha entregado nada. La nevera para vinos (P-223), que va bien.
 
-Demos: [[Demo 21 Cómo va un proyecto]] y [[Demo 40 El gestor prepara la mañana]].
+Demos: [[Demo 21 Cómo va un proyecto]] y [[Demo 42 El gestor prepara la mañana]].
 
 ## Si no sale bien
 

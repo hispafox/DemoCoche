@@ -43,7 +43,7 @@ flowchart LR
 
 Uno que puede pasar: la nevera para vinos (P-223). Uno al que le falta poco: el coche. Uno en el que la ficha y el plan no coinciden: la cafetera de cápsulas (P-104).
 
-Demos: [[Demo 22 Listo para la fase siguiente]], [[Demo 40 El gestor prepara la mañana]], [[Demo 53 La ficha dice una cosa]] y [[Demo 64 Del encargo a la fábrica]].
+Demos: [[Demo 22 Listo para la fase siguiente]], [[Demo 42 El gestor prepara la mañana]], [[Demo 55 La ficha dice una cosa]] y [[Demo 66 Del encargo a la fábrica]].
 
 ## Si no sale bien
 

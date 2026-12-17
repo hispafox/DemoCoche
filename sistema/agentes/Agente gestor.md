@@ -56,7 +56,7 @@ Pídele al gestor el acta de demos/ficheros/Transcripción seguimiento semanal.t
 - Un informe, con lo que hay que decidir lo primero.
 - De la transcripción: cinco tareas, en dos proyectos. Una es para Mecánica, que tiene que escribir su propuesta.
 
-Demos: [[Demo 37 El lunes del gestor]], [[Demo 38 De la reunión a las tareas]], [[Demo 39 Una reunión de varios proyectos]] y [[Demo 40 El gestor prepara la mañana]].
+Demos: [[Demo 39 El lunes del gestor]], [[Demo 40 De la reunión a las tareas]], [[Demo 41 Una reunión de varios proyectos]] y [[Demo 42 El gestor prepara la mañana]].
 
 ## Lo que lee el agente
 

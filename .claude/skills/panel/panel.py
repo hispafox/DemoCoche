@@ -1,4 +1,5 @@
 """Lee los documentos del vault y hace Panel.html, Gestión.md, «Tareas de todos.md» y el Estado de cada proyecto.
+También pone al día las fichas de los proveedores y la fase de cada proyecto en la tabla de su familia.
 
 Uso, desde la carpeta del vault:
     python .claude/skills/panel/panel.py                     con la fecha de hoy
@@ -10,6 +11,7 @@ import json
 import pathlib
 import re
 import sys
+import unicodedata
 
 sys.stdout.reconfigure(encoding="utf-8")
 AQUI = pathlib.Path(__file__).resolve().parent
@@ -115,6 +117,7 @@ def proyecto(carpeta):
     p["nc"] = [{"causa": x["Causa"], "coste": numero(x["Coste (€)"]), "abierta": x["Estado"] != "Cerrada"} for x in tabla(doc("No conformidades"), "Causa")]
     piezas = tabla(doc("Piezas"), "En almacén")
     criticas = [x for x in piezas if x["Crítica"] == "Sí"]
+    p["_piezas"] = piezas
     p["criticas"] = len(criticas)
     p["sin_existencias"] = [x["Proveedor"] or "Sin proveedor" for x in criticas if numero(x["En almacén"]) == 0]
     p["criticas_sin_proveedor"] = sum(not x["Proveedor"] for x in criticas)
@@ -152,6 +155,80 @@ def proyecto(carpeta):
         if not doc(nombre):
             avisos.append(f"{cod}: falta el documento {nombre}")
     return p
+
+
+VACIOS = ("Ahora mismo, a ninguno.", "Ninguna.")
+
+
+def apartado(texto, titulo, cuerpo):
+    """Cambia lo que hay debajo de un título, hasta el título siguiente."""
+    nuevo = f"## {titulo}\n\n{cuerpo.strip()}\n"
+    patron = rf"(?ms)^## {re.escape(titulo)}\n.*?(?=^## |\Z)"
+    if re.search(patron, texto):
+        return re.sub(patron, lambda m: nuevo + ("\n" if m.end() < len(texto) else ""), texto, count=1)
+    return texto if cuerpo in VACIOS else texto.rstrip() + "\n\n" + nuevo
+
+
+def proveedores(ps):
+    piezas = collections.defaultdict(list)
+    for p in ps:
+        for x in p["_piezas"]:
+            if x["Proveedor"]:
+                piezas[x["Proveedor"]].append((p, x))
+    fichas = {f.stem: f for f in (VAULT / "proveedores").glob("*.md") if cabecera(leer(f)).get("tipo") == "proveedor"}
+    for nombre in sorted(set(piezas) - set(fichas)):
+        avisos.append(f"{nombre}: sale en las piezas y no tiene ficha de proveedor")
+    cambiadas = []
+    for nombre, f in sorted(fichas.items()):
+        suyas = piezas[nombre]
+        proyectos = list(dict.fromkeys(p["carpeta"] for p, _ in suyas))
+        cero = sorted(((p, x) for p, x in suyas if x["Crítica"] == "Sí" and numero(x["En almacén"]) == 0), key=lambda y: -numero(y[1]["Plazo (días)"]))
+        antes = texto = leer(f)
+        for clave, valor in (("proyectos", len(proyectos)), ("piezas", len(suyas)), ("criticas_sin_existencias", len(cero))):
+            texto = re.sub(rf"(?m)^{clave}:.*$", f"{clave}: {valor}", texto, count=1)
+        texto = apartado(texto, "A qué proyectos sirve", " · ".join(f"[[{c}]]" for c in proyectos) or VACIOS[0])
+        texto = apartado(texto, "Piezas críticas sin existencias", "| Proyecto | Pieza | Plazo (días) |\n|---|---|---|\n" + "".join(
+            f"| [[{p['carpeta']}]] | {x['Referencia']} {x['Pieza']} | {x['Plazo (días)']} |\n" for p, x in cero) if cero else VACIOS[1])
+        texto = apartado(texto, "Todas las piezas", "| Referencia | Pieza | Plazo (días) | En almacén | Crítica |\n|---|---|---|---|---|\n" + "".join(
+            f"| {x['Referencia']} | {x['Pieza']} | {x['Plazo (días)']} | {x['En almacén']} | {x['Crítica']} |\n" for _, x in suyas) if suyas else VACIOS[1])
+        if texto != antes:
+            f.write_text(texto, encoding="utf-8")
+            cambiadas.append(nombre)
+    return cambiadas
+
+
+def familias(ps):
+    fichas = {f.stem: f for f in (VAULT / "familias").glob("*.md") if cabecera(leer(f)).get("tipo") == "familia"}
+    for p in ps:
+        if not p["familia"]:
+            avisos.append(f"{p['cod']}: la ficha no dice de qué familia es")
+        elif p["familia"] not in fichas:
+            avisos.append(f"{p['cod']}: su familia, «{p['familia']}», no tiene ficha")
+    for nombre, f in fichas.items():
+        texto = leer(f)
+        suyos = [p for p in ps if p["familia"] == nombre]
+        for p in suyos:
+            fila = re.search(rf"(?m)^(\|.*\| \[\[{re.escape(p['carpeta'])}\]\] \|) [^|]* (\|.*)$", texto)
+            if fila:
+                texto = texto.replace(fila[0], f"{fila[1]} {p['fase']} {fila[2]}")
+            else:
+                avisos.append(f"{p['cod']}: no está en la tabla de su familia, «{nombre}»")
+        for c in re.findall(r"(?m)^\|.*\| \[\[(P-\d{3})[^\]]*\]\] \|", texto):
+            if c not in [p["cod"] for p in suyos]:
+                avisos.append(f"{c}: está en la tabla de «{nombre}», y su ficha dice otra familia")
+        texto = re.sub(r"(?m)^proyectos:.*$", f"proyectos: {len(suyos)}", texto, count=1)
+        if texto != leer(f):
+            f.write_text(texto, encoding="utf-8")
+
+
+def departamentos():
+    """Los de siempre, en su orden, y después los que se hayan dado de alta."""
+    llano = lambda s: "".join(c for c in unicodedata.normalize("NFD", s.lower()) if not unicodedata.combining(c)).replace(" ", "-")
+    con_ficha = sorted(f.stem for f in (VAULT / "departamentos").glob("*.md"))
+    for d in con_ficha:
+        if not (VAULT / ".claude/agents" / f"{llano(d)}.md").exists():
+            avisos.append(f"{d}: es un departamento y no tiene agente")
+    DEPARTAMENTOS[-1:-1] = [d for d in con_ficha if d not in DEPARTAMENTOS]
 
 
 def sistema():
@@ -349,7 +426,7 @@ En {len(nofase)} de {len(ps)} proyectos, la ficha dice una fase y a los document
 
 | Departamento | En curso | Pendientes | Esperan a otra | Entregas con la fecha pasada |
 |---|---|---|---|---|
-""" + "".join(f"| [[{d}]] | {por[d, 'En curso']} | {por[d, 'Pendiente']} | {por[d, 'Espera']} | {pasadas[d]} |\n" if d != "Dirección" else f"| {d} | {por[d, 'En curso']} | {por[d, 'Pendiente']} | {por[d, 'Espera']} | {pasadas[d]} |\n" for d in deps) + """
+""" + "".join(f"| [[{d}]] | {por[d, 'En curso']} | {por[d, 'Pendiente']} | {por[d, 'Espera']} | {pasadas[d]} |\n" if (VAULT / "departamentos" / f"{d}.md").exists() else f"| {d} | {por[d, 'En curso']} | {por[d, 'Pendiente']} | {por[d, 'Espera']} | {pasadas[d]} |\n" for d in deps) + """
 Una a una, en [[Tareas de todos]].
 
 ## Los cambios por decidir
@@ -387,6 +464,11 @@ Lo hace la skill [[Skill panel|panel]], leyendo los documentos. Esta página no 
 def main():
     hoy = sys.argv[sys.argv.index("--fecha") + 1] if "--fecha" in sys.argv else dt.date.today().isoformat()
     ps = [p for p in map(proyecto, sorted(x for x in (VAULT / "proyectos").iterdir() if x.is_dir())) if p]
+    departamentos()
+    tocados = proveedores(ps)
+    familias(ps)
+    for p in ps:
+        del p["_piezas"]
     n = cuentas(ps, hoy)
     salida = VAULT / "Panel.html"
     antes = re.search(r'<script id="datos" type="application/json">(.*?)</script>', leer(salida), re.S)
@@ -407,6 +489,8 @@ def main():
         print(f"  {k}: {v}{cambio}")
     if antes and antes["cuentas"] == n:
         print("  Las cuentas son las mismas que la última vez.")
+    if tocados:
+        print(f"  Fichas de proveedor puestas al día: {len(tocados)}" + (f" ({', '.join(tocados)})" if len(tocados) < 6 else ""))
     print("Avisos: " + ("ninguno" if not avisos else ""))
     for a in avisos:
         print("  - " + a)

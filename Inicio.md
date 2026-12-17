@@ -30,7 +30,7 @@ Aquí está lo que el equipo sabe de sus proyectos: los documentos que valen, lo
 - `Panel.html`: lo mismo con gráficos y filtros. Se abre con doble clic desde el explorador.
 - [[Cuadro de mando]]: cómo van los plazos, las piezas y la calidad, con gráficos.
 - [[P-301 Diagramas]]: planos, esquemas y fotos del coche.
-- [[Demos]]: 65 demos cortas, agrupadas por lo que hace falta para hacerlas.
+- [[Demos]]: 67 demos cortas, agrupadas por lo que hace falta para hacerlas.
 - [[Guion]]: las dos sesiones.
 - [[Montarlo desde cero]]: dieciocho pasos para hacer un vault como este a partir de una carpeta vacía.
 
@@ -62,8 +62,8 @@ flowchart LR
 ## Cómo está hecho
 
 - [[Cómo funciona]]: las carpetas y el camino de un cambio.
-- [[Procesos]]: diez maneras de trabajar, paso a paso.
-- [[Skills]]: las 19, con una ficha cada una.
+- [[Procesos]]: once maneras de trabajar, paso a paso.
+- [[Skills]]: las 20, con una ficha cada una.
 - [[Agentes]]: los nueve, con una ficha cada uno.
 - [[Flujo de skills y agentes]]: quién llama a quién, qué escribe y dónde decide una persona.
 - [[Datos para probar]]: con qué se prueba cada skill.

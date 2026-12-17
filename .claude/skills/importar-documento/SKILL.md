@@ -17,6 +17,7 @@ description: Pasa a Markdown un documento de Word, PDF o Excel y lo coloca en su
 4. Las imágenes se tratan con la skill `imagenes`: van a la carpeta `img`, con su nombre y su descripción, y se enlazan en su sitio.
 5. Ponle la cabecera de `plantillas/Documento.md`, con `original: material/<fichero>`, `version: 1` y la tabla «Historial» al final. Cambia `tipo` por lo que sea el documento: diseño, ofertas, hoja de datos…
 6. Enlázalo en la ficha del proyecto.
+7. Si nombra a un proveedor que no tiene ficha, dilo y ofrece la skill `nueva-ficha`.
 
 ## Comprueba la conversión
 

@@ -38,7 +38,7 @@ Hazme un diagrama de lo que hace el coche cuando un motor deja de contestar.
 
 Los `Diagramas` de los 47 proyectos. El más completo, [[P-301 Diagramas]].
 
-Demos: [[Demo 45 Un diagrama desde un documento]], [[Demo 46 Un gráfico con los datos]], [[Demo 47 Planos que se quedan viejos]] y [[Demo 48 Una infografía para Dirección]].
+Demos: [[Demo 47 Un diagrama desde un documento]], [[Demo 48 Un gráfico con los datos]], [[Demo 49 Planos que se quedan viejos]] y [[Demo 50 Una infografía para Dirección]].
 
 ## Si no sale bien
 

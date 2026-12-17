@@ -237,6 +237,14 @@ Hazlo con un programa, no a mano. Al terminar, compara las filas de cada hoja co
 
 **Comprueba:** hay 40 carpetas nuevas, cada una con su `Plan`, y las filas coinciden hoja por hoja.
 
+Los proveedores y los departamentos que lleguen después se dan de alta con otra skill:
+
+```
+Crea la skill nueva-ficha. Da de alta un proveedor o un departamento con su plantilla. Antes mira si ya existe, también con un nombre parecido, y enseña la ficha antes de guardarla. Si es un proveedor, no guarda datos de personas. Si es un departamento, crea también su agente, con la misma forma que los demás.
+```
+
+Para probarla, pide el alta de un proveedor que ya tengas, escrito de otra manera. Tiene que encontrarlo.
+
 ## Paso 11 · La gestión: plan, fases y estado
 
 Hasta aquí hay documentos y tareas. Falta saber en qué punto está cada proyecto.

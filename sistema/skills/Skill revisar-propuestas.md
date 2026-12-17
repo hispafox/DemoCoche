@@ -39,7 +39,7 @@ Revisa las propuestas de la tostadora de dos ranuras.
 
 Cuatro propuestas abiertas en la tostadora y tres en el coche. Dos del coche se tocan: la rueda y la batería.
 
-Demos: [[Demo 34 Los departamentos a la vez]], [[Demo 35 Cuatro propuestas de una vez]], [[Demo 36 Dos propuestas que se tocan]], [[Demo 61 Un cambio de principio a fin]] y [[Demo 62 De la reunión a los documentos]].
+Demos: [[Demo 36 Los departamentos a la vez]], [[Demo 37 Cuatro propuestas de una vez]], [[Demo 38 Dos propuestas que se tocan]], [[Demo 63 Un cambio de principio a fin]] y [[Demo 64 De la reunión a los documentos]].
 
 ## Si no sale bien
 

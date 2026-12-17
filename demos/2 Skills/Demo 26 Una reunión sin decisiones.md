@@ -31,4 +31,4 @@ Si pones «el cliente acepta 340 kg», alguien aprobará la quinta rueda con un 
 > [!example] Pruébalo tú
 > Compárala con un acta ya hecha: [[P-301 Reunión 2026-12-04]].
 
-← [[Demo 25 Tres ofertas en un Excel]] · [[Demos]] · [[Demo 27 Preguntar a Calidad]] →
+← [[Demo 25 Tres ofertas en un Excel]] · [[Demos]] · [[Demo 27 Un proveedor nuevo]] →

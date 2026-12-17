@@ -6,7 +6,7 @@ tipo: sistema
 
 Una skill guarda los pasos de una tarea para que salga igual la pida quien la pida. Claude lee siempre su descripción y, cuando la pregunta encaja, sigue los pasos. No hace falta acordarse del nombre: se pregunta como se habla.
 
-Hay 19. Cada una tiene su ficha, con lo que lee, lo que escribe, cómo se pide y con qué se prueba. Los ficheros de verdad están en `.claude/skills/`, una carpeta por skill, y Obsidian no enseña las carpetas que empiezan por punto.
+Hay 20. Cada una tiene su ficha, con lo que lee, lo que escribe, cómo se pide y con qué se prueba. Los ficheros de verdad están en `.claude/skills/`, una carpeta por skill, y Obsidian no enseña las carpetas que empiezan por punto.
 
 ## Preguntar y ponerse al día
 
@@ -44,6 +44,7 @@ Hay 19. Cada una tiene su ficha, con lo que lee, lo que escribe, cómo se pide y
 | [[Skill entregar-word\|entregar-word]] | Saca un documento en Word, con el estilo de la casa. | Un Word en `entregables/` |
 | [[Skill completar-proyecto\|completar-proyecto]] | Dice qué documentación falta y quién la puede dar. | Lo que digas que se complete |
 | [[Skill nuevo-proyecto\|nuevo-proyecto]] | Crea la carpeta de un proyecto con todos sus documentos. | La carpeta entera |
+| [[Skill nueva-ficha\|nueva-ficha]] | Da de alta un proveedor, una familia o un departamento. | La ficha, sus enlaces y, si es un departamento, su agente |
 
 ## Imágenes y diagramas
 
@@ -204,6 +205,14 @@ Crea la carpeta de un proyecto con todos sus documentos. [[Skill nuevo-proyecto|
 
 ```
 Empieza un proyecto con el encargo de demos/ficheros/Encargo del remolque.txt.
+```
+
+### nueva-ficha
+
+Da de alta un proveedor, una familia o un departamento. [[Skill nueva-ficha|Su ficha]].
+
+```
+Da de alta a Motores Alcaraván como proveedor, con los datos de demos/ficheros/Ofertas de motores del coche.xlsx.
 ```
 
 ### imagenes

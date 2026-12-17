@@ -38,7 +38,7 @@ Pregúntale a mecanica qué le parece la batería de 120 Ah del coche.
 - Son 8 kg más: de 320 a 328 kg en vacío, con un límite de 330 (R01).
 - Las medidas son las mismas, así que cabe.
 
-Demos: [[Demo 28 Dos agentes, dos opiniones]] y [[Demo 33 Seis opiniones de una vez]].
+Demos: [[Demo 30 Dos agentes, dos opiniones]] y [[Demo 35 Seis opiniones de una vez]].
 
 ## Lo que lee el agente
 

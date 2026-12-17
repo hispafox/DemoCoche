@@ -39,7 +39,7 @@ flowchart LR
 
 El coche, con huecos por dentro. Para uno al que le falte un documento entero, bórralo en la rama de clase.
 
-Demos: [[Demo 19 Qué documentación falta]], [[Demo 41 Repaso a la documentación]], [[Demo 64 Del encargo a la fábrica]] y [[Demo 65 Un proyecto que nace]].
+Demos: [[Demo 19 Qué documentación falta]], [[Demo 43 Repaso a la documentación]], [[Demo 66 Del encargo a la fábrica]] y [[Demo 67 Un proyecto que nace]].
 
 ## Si no sale bien
 

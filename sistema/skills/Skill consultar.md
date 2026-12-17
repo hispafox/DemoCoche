@@ -43,7 +43,7 @@ flowchart LR
 
 Los 47 proyectos. Para ver dos valores distintos, el cable de red de la tostadora: 0,75 mm² en el diseño y 1,5 mm² en el escandallo.
 
-Demos: [[Demo 09 La misma pregunta de tres maneras]], [[Demo 25 Tres ofertas en un Excel]], [[Demo 41 Repaso a la documentación]], [[Demo 47 Planos que se quedan viejos]], [[Demo 48 Una infografía para Dirección]], [[Demo 49 De qué nos quejamos]], [[Demo 50 Un proveedor que falla]], [[Demo 52 Piezas que nos pueden parar]] y [[Demo 63 Del proveedor a la solución]].
+Demos: [[Demo 09 La misma pregunta de tres maneras]], [[Demo 25 Tres ofertas en un Excel]], [[Demo 43 Repaso a la documentación]], [[Demo 49 Planos que se quedan viejos]], [[Demo 50 Una infografía para Dirección]], [[Demo 51 De qué nos quejamos]], [[Demo 52 Un proveedor que falla]], [[Demo 54 Piezas que nos pueden parar]] y [[Demo 65 Del proveedor a la solución]].
 
 ## Si no sale bien
 

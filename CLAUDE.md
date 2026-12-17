@@ -46,6 +46,7 @@ El detalle está en la skill `consultar`. Lo que no cambia nunca:
 
 - Los documentos de un proyecto cambian solo con una propuesta aprobada, con la skill `aplicar-cambio`. `Tareas`, `Riesgos`, `Diagramas` y `Fabricación` se ponen al día con sus skills, porque recogen lo que ya está escrito en los demás.
 - Aprobar, rechazar, cambiar de fase y poner en marcha una orden es cosa de una persona. Claude comprueba y recomienda.
+- Un proyecto nuevo se crea con `nuevo-proyecto`, y un proveedor, una familia o un departamento, con `nueva-ficha`.
 - Para traer o sacar un Word, un PDF o un Excel mandan `importar-documento` y `entregar-word`. Las skills `docx`, `pdf` y `xlsx` son la herramienta con la que se abren.
 - Cada documento nuevo sale de su plantilla y lleva el código del proyecto delante: `P-301 Quinta rueda.md`.
 - Los documentos se enlazan con `[[nombre]]`.

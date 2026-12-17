@@ -40,7 +40,7 @@ Soy de Electrónica. ¿Qué ha cambiado en el coche y qué me toca?
 
 El coche: un cambio aplicado, tres propuestas abiertas y una rechazada.
 
-Demos: [[Demo 10 Qué hay de nuevo]], [[Demo 37 El lunes del gestor]], [[Demo 59 Corregir una skill]] y [[Demo 61 Un cambio de principio a fin]].
+Demos: [[Demo 10 Qué hay de nuevo]], [[Demo 39 El lunes del gestor]], [[Demo 61 Corregir una skill]] y [[Demo 63 Un cambio de principio a fin]].
 
 ## Si no sale bien
 

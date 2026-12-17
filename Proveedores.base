@@ -1,6 +1,7 @@
 filters:
   and:
     - tipo == "proveedor"
+    - '!file.inFolder("plantillas")'
 properties:
   note.proyectos:
     displayName: Proyectos

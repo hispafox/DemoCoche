@@ -39,7 +39,7 @@ Pon al día el panel.
 
 Cierra una tarea o rechaza una propuesta y vuelve a pedirlo: la cuenta baja en uno.
 
-Demos: [[Demo 24 Poner al día el panel]], [[Demo 40 El gestor prepara la mañana]], [[Demo 53 La ficha dice una cosa]] y [[Demo 64 Del encargo a la fábrica]].
+Demos: [[Demo 24 Poner al día el panel]], [[Demo 42 El gestor prepara la mañana]], [[Demo 55 La ficha dice una cosa]] y [[Demo 66 Del encargo a la fábrica]].
 
 ## Si no sale bien
 
@@ -51,7 +51,7 @@ Este es el texto de `.claude/skills/panel/SKILL.md`, que Obsidian no enseña por
 
 > Pone al día el panel con todos los proyectos, en Panel.html, la página Gestión, la de Tareas de todos y el Estado de cada proyecto, a partir de los documentos del vault. Úsala cuando pidan actualizar, refrescar o rehacer el panel o el dashboard, o ver todos los proyectos, las tareas de todos o las órdenes juntas.
 
-`Panel.html`, `Gestión.md`, `Tareas de todos.md` y el `<código> Estado.md` de cada proyecto se hacen con un programa que lee los documentos. No se escriben a mano.
+`Panel.html`, `Gestión.md`, `Tareas de todos.md` y el `<código> Estado.md` de cada proyecto se hacen con un programa que lee los documentos. No se escriben a mano. El mismo programa pone al día a qué proyectos sirve cada proveedor, y la fase de cada proyecto en la tabla de su familia.
 
 ### Pasos
 
@@ -64,7 +64,7 @@ Este es el texto de `.claude/skills/panel/SKILL.md`, que Obsidian no enseña por
    Si `python` no responde, prueba con `py` o con `python3`. No necesita instalar nada más. Usa la fecha de hoy; para ver otro día, añade `--fecha AAAA-MM-DD`.
 2. Lee lo que escribe: los proyectos, las entregas, las tareas y las órdenes que ha contado, y los avisos.
 3. Cuenta qué ha cambiado desde la última vez. El programa lo dice comparando con el panel anterior.
-4. Si hay avisos, enséñalos: son documentos que no ha podido leer, o entregas que faltan en un plan.
+4. Si hay avisos, enséñalos: son documentos que no ha podido leer, entregas que faltan en un plan, proveedores sin ficha, proyectos fuera de su familia o departamentos sin agente.
 5. Di que se abre con doble clic en `Panel.html`, y que si ya estaba abierto basta con recargarlo.
 
 ### Si no hay Python

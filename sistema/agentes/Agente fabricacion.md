@@ -41,7 +41,7 @@ Pregúntale a fabricacion si podemos montar ya el segundo prototipo del coche.
 - Hay dos propuestas sin decidir que cambian el montaje.
 - Las horas de montaje no se han medido: es la T-08.
 
-Demos: [[Demo 32 Montar el segundo prototipo]] y [[Demo 33 Seis opiniones de una vez]].
+Demos: [[Demo 34 Montar el segundo prototipo]] y [[Demo 35 Seis opiniones de una vez]].
 
 ## Lo que lee el agente
 

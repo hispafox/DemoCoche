@@ -84,7 +84,7 @@ En Claude Code, al abrir esta carpeta. En el chat normal no hay agentes: las ski
 ## Añadir un agente
 
 ```
-Crea el departamento de Logística y su agente, igual que los otros seis. Responde del embalaje, el almacén y el transporte.
+Crea el departamento de Logística. Responde del embalaje, el almacén y el transporte.
 ```
 
 ## El recorrido completo

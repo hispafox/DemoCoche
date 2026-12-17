@@ -43,7 +43,7 @@ Aplica el cambio aprobado de la sandwichera.
 
 Uno revisado y sin decidir: [[P-104 Regulador de 12 V de otro proveedor]]. Uno aprobado y sin aplicar: [[P-211 Etiqueta de superficie caliente]]. Uno para rechazar: [[P-101 Música y luces al terminar]].
 
-Demos: [[Demo 13 Decir que no]], [[Demo 14 Decir que sí y aplicarlo]], [[Demo 61 Un cambio de principio a fin]] y [[Demo 62 De la reunión a los documentos]].
+Demos: [[Demo 13 Decir que no]], [[Demo 14 Decir que sí y aplicarlo]], [[Demo 63 Un cambio de principio a fin]] y [[Demo 64 De la reunión a los documentos]].
 
 ## Si no sale bien
 

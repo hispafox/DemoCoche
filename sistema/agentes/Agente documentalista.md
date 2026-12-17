@@ -40,7 +40,7 @@ Pídele al documentalista qué requisitos de la tostadora de dos ranuras no tien
 - Seis: R08, R13, R22, R26, R28 y R35.
 - Solo lee. Si hace falta un cambio, lo dice en una línea.
 
-Demos: [[Demo 29 Que busque el documentalista]] y [[Demo 41 Repaso a la documentación]].
+Demos: [[Demo 31 Que busque el documentalista]] y [[Demo 43 Repaso a la documentación]].
 
 ## Lo que lee el agente
 

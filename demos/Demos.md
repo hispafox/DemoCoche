@@ -4,7 +4,7 @@ tipo: demos
 
 # Demos
 
-65 demos cortas, agrupadas por lo que hace falta para hacerlas. Van de menos a más, y casi todas se pueden hacer sueltas.
+67 demos cortas, agrupadas por lo que hace falta para hacerlas. Van de menos a más, y casi todas se pueden hacer sueltas.
 
 ## Antes de empezar
 
@@ -61,6 +61,8 @@ Una demo por skill. Se pide como se habla, y Claude elige la skill por su descri
 | [[Demo 24 Poner al día el panel]] | panel | 5 |
 | [[Demo 25 Tres ofertas en un Excel]] | importar-documento y consultar | 7 |
 | [[Demo 26 Una reunión sin decisiones]] | acta-reunion | 6 |
+| [[Demo 27 Un proveedor nuevo]] | nueva-ficha | 5 |
+| [[Demo 28 Una familia para los de vapor]] | nueva-ficha | 7 |
 
 ## Agentes
 
@@ -70,13 +72,13 @@ Un especialista mira el problema solo desde lo suyo.
 
 | Demo | Se apoya en | Min |
 |---|---|---|
-| [[Demo 27 Preguntar a Calidad]] | calidad | 5 |
-| [[Demo 28 Dos agentes, dos opiniones]] | mecanica y electronica | 6 |
-| [[Demo 29 Que busque el documentalista]] | documentalista | 5 |
-| [[Demo 30 El número que alguien dejó fijo]] | software | 5 |
-| [[Demo 31 Lo que cuesta y lo que tarda]] | compras | 5 |
-| [[Demo 32 Montar el segundo prototipo]] | fabricacion | 6 |
-| [[Demo 33 Seis opiniones de una vez]] | mecanica, electronica, software, calidad, compras y fabricacion | 8 |
+| [[Demo 29 Preguntar a Calidad]] | calidad | 5 |
+| [[Demo 30 Dos agentes, dos opiniones]] | mecanica y electronica | 6 |
+| [[Demo 31 Que busque el documentalista]] | documentalista | 5 |
+| [[Demo 32 El número que alguien dejó fijo]] | software | 5 |
+| [[Demo 33 Lo que cuesta y lo que tarda]] | compras | 5 |
+| [[Demo 34 Montar el segundo prototipo]] | fabricacion | 6 |
+| [[Demo 35 Seis opiniones de una vez]] | mecanica, electronica, software, calidad, compras y fabricacion | 8 |
 
 ## Agentes con skills
 
@@ -86,14 +88,14 @@ Los agentes se apoyan en varias skills para hacer un trabajo entero.
 
 | Demo | Se apoya en | Min |
 |---|---|---|
-| [[Demo 34 Los departamentos a la vez]] | revisar-propuestas, con los agentes de los departamentos | 8 |
-| [[Demo 35 Cuatro propuestas de una vez]] | revisar-propuestas, con los agentes de los departamentos | 8 |
-| [[Demo 36 Dos propuestas que se tocan]] | revisar-propuestas, con los agentes de los departamentos | 6 |
-| [[Demo 37 El lunes del gestor]] | gestor, con novedades, tareas, riesgos e informe-semanal | 10 |
-| [[Demo 38 De la reunión a las tareas]] | gestor, con acta-reunion y tareas | 8 |
-| [[Demo 39 Una reunión de varios proyectos]] | gestor, con acta-reunion y tareas | 8 |
-| [[Demo 40 El gestor prepara la mañana]] | gestor, con panel, estado-proyecto, tareas y pasar-de-fase | 10 |
-| [[Demo 41 Repaso a la documentación]] | documentalista, con consultar y completar-proyecto | 8 |
+| [[Demo 36 Los departamentos a la vez]] | revisar-propuestas, con los agentes de los departamentos | 8 |
+| [[Demo 37 Cuatro propuestas de una vez]] | revisar-propuestas, con los agentes de los departamentos | 8 |
+| [[Demo 38 Dos propuestas que se tocan]] | revisar-propuestas, con los agentes de los departamentos | 6 |
+| [[Demo 39 El lunes del gestor]] | gestor, con novedades, tareas, riesgos e informe-semanal | 10 |
+| [[Demo 40 De la reunión a las tareas]] | gestor, con acta-reunion y tareas | 8 |
+| [[Demo 41 Una reunión de varios proyectos]] | gestor, con acta-reunion y tareas | 8 |
+| [[Demo 42 El gestor prepara la mañana]] | gestor, con panel, estado-proyecto, tareas y pasar-de-fase | 10 |
+| [[Demo 43 Repaso a la documentación]] | documentalista, con consultar y completar-proyecto | 8 |
 
 ## Imágenes y diagramas
 
@@ -103,13 +105,13 @@ Planos, capturas, fotos y gráficos, con su texto al lado para poder preguntar p
 
 | Demo | Se apoya en | Min |
 |---|---|---|
-| [[Demo 42 Qué se ve en una foto]] | imagenes | 4 |
-| [[Demo 43 De cuatro a cinco ruedas]] | imagenes | 5 |
-| [[Demo 44 Guardar una captura de 3D]] | imagenes | 7 |
-| [[Demo 45 Un diagrama desde un documento]] | diagramas | 5 |
-| [[Demo 46 Un gráfico con los datos]] | diagramas | 4 |
-| [[Demo 47 Planos que se quedan viejos]] | delineante, con consultar y diagramas | 6 |
-| [[Demo 48 Una infografía para Dirección]] | delineante, con consultar y diagramas | 8 |
+| [[Demo 44 Qué se ve en una foto]] | imagenes | 4 |
+| [[Demo 45 De cuatro a cinco ruedas]] | imagenes | 5 |
+| [[Demo 46 Guardar una captura de 3D]] | imagenes | 7 |
+| [[Demo 47 Un diagrama desde un documento]] | diagramas | 5 |
+| [[Demo 48 Un gráfico con los datos]] | diagramas | 4 |
+| [[Demo 49 Planos que se quedan viejos]] | delineante, con consultar y diagramas | 6 |
+| [[Demo 50 Una infografía para Dirección]] | delineante, con consultar y diagramas | 8 |
 
 ## Muchos proyectos
 
@@ -119,11 +121,11 @@ Cuarenta y siete productos a la vez: lo que a mano no se hace nunca.
 
 | Demo | Se apoya en | Min |
 |---|---|---|
-| [[Demo 49 De qué nos quejamos]] | consultar | 6 |
-| [[Demo 50 Un proveedor que falla]] | consultar, con las fichas de proveedores | 6 |
-| [[Demo 51 Lo que va con retraso]] | informe-semanal | 5 |
-| [[Demo 52 Piezas que nos pueden parar]] | consultar | 4 |
-| [[Demo 53 La ficha dice una cosa]] | pasar-de-fase y panel | 5 |
+| [[Demo 51 De qué nos quejamos]] | consultar | 6 |
+| [[Demo 52 Un proveedor que falla]] | consultar, con las fichas de proveedores | 6 |
+| [[Demo 53 Lo que va con retraso]] | informe-semanal | 5 |
+| [[Demo 54 Piezas que nos pueden parar]] | consultar | 4 |
+| [[Demo 55 La ficha dice una cosa]] | pasar-de-fase y panel | 5 |
 
 ## En Obsidian
 
@@ -133,10 +135,10 @@ Sin Claude. Lo mismo, visto con los ojos.
 
 | Demo | Min |
 |---|---|
-| [[Demo 54 El mapa de los proyectos]] | 4 |
-| [[Demo 55 Seguir un cambio con el ratón]] | 4 |
-| [[Demo 56 Las propuestas por decidir]] | 3 |
-| [[Demo 57 El panel y la ficha]] | 5 |
+| [[Demo 56 El mapa de los proyectos]] | 4 |
+| [[Demo 57 Seguir un cambio con el ratón]] | 4 |
+| [[Demo 58 Las propuestas por decidir]] | 3 |
+| [[Demo 59 El panel y la ficha]] | 5 |
 
 ## Hacerlo vuestro
 
@@ -146,9 +148,9 @@ Crear y corregir las skills y los agentes.
 
 | Demo | Se apoya en | Min |
 |---|---|---|
-| [[Demo 58 Una skill desde cero]] |  | 12 |
-| [[Demo 59 Corregir una skill]] | novedades | 4 |
-| [[Demo 60 Un agente nuevo]] |  | 6 |
+| [[Demo 60 Una skill desde cero]] |  | 12 |
+| [[Demo 61 Corregir una skill]] | novedades | 4 |
+| [[Demo 62 Un departamento nuevo, con su agente]] | nueva-ficha | 8 |
 
 ## Flujos completos
 
@@ -158,30 +160,30 @@ De principio a fin. Para abrir la sesión o para cerrarla.
 
 | Demo | Se apoya en | Min |
 |---|---|---|
-| [[Demo 61 Un cambio de principio a fin]] | proponer-cambio, revisar-propuestas, aplicar-cambio, entregar-word y novedades | 15 |
-| [[Demo 62 De la reunión a los documentos]] | acta-reunion, tareas, proponer-cambio, revisar-propuestas y aplicar-cambio | 15 |
-| [[Demo 63 Del proveedor a la solución]] | consultar, riesgos, tareas y proponer-cambio | 12 |
-| [[Demo 64 Del encargo a la fábrica]] | nuevo-proyecto, completar-proyecto, pasar-de-fase, preparar-fabricacion y panel | 20 |
-| [[Demo 65 Un proyecto que nace]] | nuevo-proyecto, completar-proyecto, riesgos y entregar-word | 15 |
+| [[Demo 63 Un cambio de principio a fin]] | proponer-cambio, revisar-propuestas, aplicar-cambio, entregar-word y novedades | 15 |
+| [[Demo 64 De la reunión a los documentos]] | acta-reunion, tareas, proponer-cambio, revisar-propuestas y aplicar-cambio | 15 |
+| [[Demo 65 Del proveedor a la solución]] | consultar, riesgos, tareas y proponer-cambio | 12 |
+| [[Demo 66 Del encargo a la fábrica]] | nuevo-proyecto, completar-proyecto, pasar-de-fase, preparar-fabricacion y panel | 20 |
+| [[Demo 67 Un proyecto que nace]] | nuevo-proyecto, completar-proyecto, riesgos y entregar-word | 15 |
 
 ## Qué demos cuentan cada parte del flujo
 
 | Parte | Demos |
 |---|---|
 | Preguntar | 1, 2, 4 y 9 |
-| Enterarse | 10, 21, 11 y 37 |
+| Enterarse | 10, 21, 11 y 39 |
 | Proponer | 6 y 12 |
-| Revisar | 27, 34 y 36 |
+| Revisar | 29, 36 y 38 |
 | Decidir y aplicar | 13 y 14 |
-| Comprobar | 5 y 55 |
+| Comprobar | 5 y 57 |
 | Entregar | 16 |
-| Pasar de fase y fabricar | 22, 23 y 32 |
-| Verlo todo | 24 y 57 |
-| Enseñar | 43, 45 y 48 |
-| Todo seguido | 61 |
+| Pasar de fase y fabricar | 22, 23 y 34 |
+| Verlo todo | 24 y 59 |
+| Enseñar | 45, 47 y 50 |
+| Todo seguido | 63 |
 
 ## Si hay poco tiempo
 
-- **Diez minutos:** la 1, la 5 y la 54.
-- **Media hora:** la 4, la 10, la 34 y la 14.
-- **Para quien no ha visto nada:** la 61, despacio.
+- **Diez minutos:** la 1, la 5 y la 56.
+- **Media hora:** la 4, la 10, la 36 y la 14.
+- **Para quien no ha visto nada:** la 63, despacio.

@@ -38,7 +38,7 @@ Pregúntale a software qué cambia en el programa con una quinta rueda.
 - El número de motores está fijo en cuatro.
 - El reparto pasa del 25 al 20 % por rueda, y falta una dirección en el bus.
 
-Demos: [[Demo 30 El número que alguien dejó fijo]] y [[Demo 33 Seis opiniones de una vez]].
+Demos: [[Demo 32 El número que alguien dejó fijo]] y [[Demo 35 Seis opiniones de una vez]].
 
 ## Lo que lee el agente
 

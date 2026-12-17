@@ -43,7 +43,7 @@ Compara las dos fotos del coche por debajo y dime qué ha cambiado.
 
 La captura del chasis, las dos fotos del coche por debajo y una foto por producto.
 
-Demos: [[Demo 42 Qué se ve en una foto]], [[Demo 43 De cuatro a cinco ruedas]] y [[Demo 44 Guardar una captura de 3D]].
+Demos: [[Demo 44 Qué se ve en una foto]], [[Demo 45 De cuatro a cinco ruedas]] y [[Demo 46 Guardar una captura de 3D]].
 
 ## Si no sale bien
 

@@ -72,7 +72,8 @@ El `gestor` llega hasta el acta y las tareas. Las dos flechas discontinuas las s
 
 ```mermaid
 flowchart LR
-    NU[nuevo-proyecto] --> CP[completar-proyecto]
+    NF[nueva-ficha] --> NU[nuevo-proyecto]
+    NU --> CP[completar-proyecto]
     CP --> PF[pasar-de-fase]
     PF --> FA[preparar-fabricacion]
     FA --> TA[tareas]
@@ -101,7 +102,7 @@ Un agente lleva las suyas ya leídas cuando arranca. Un punto quiere decir que l
 | [[Skill imagenes\|imagenes]] |  |  |  |  |  |  |  |  | ● |
 | [[Skill diagramas\|diagramas]] |  |  |  |  |  |  |  |  | ● |
 
-Sin agente, porque se trabajan contigo en la conversación: [[Skill proponer-cambio|proponer-cambio]], [[Skill revisar-propuestas|revisar-propuestas]], [[Skill aplicar-cambio|aplicar-cambio]], [[Skill importar-documento|importar-documento]], [[Skill entregar-word|entregar-word]] y [[Skill nuevo-proyecto|nuevo-proyecto]].
+Sin agente, porque se trabajan contigo en la conversación: [[Skill proponer-cambio|proponer-cambio]], [[Skill revisar-propuestas|revisar-propuestas]], [[Skill aplicar-cambio|aplicar-cambio]], [[Skill importar-documento|importar-documento]], [[Skill entregar-word|entregar-word]], [[Skill nuevo-proyecto|nuevo-proyecto]] y [[Skill nueva-ficha|nueva-ficha]].
 
 ## Quién escribe dónde
 
@@ -114,8 +115,9 @@ Sin agente, porque se trabajan contigo en la conversación: [[Skill proponer-cam
 | La fase, en la ficha | [[Skill pasar-de-fase\|pasar-de-fase]] | Sí, con su nombre |
 | `Diagramas` e `img/` | [[Skill diagramas\|diagramas]], [[Skill imagenes\|imagenes]] y el agente [[Agente delineante\|delineante]] | No |
 | `reuniones/` e `informes/` | [[Skill acta-reunion\|acta-reunion]] e [[Skill informe-semanal\|informe-semanal]] | El acta la da por buena alguien que estuvo |
+| `proveedores/`, `familias/` y `departamentos/` | [[Skill nueva-ficha\|nueva-ficha]] | Sí, se enseña antes de guardar |
 | `material/` | [[Skill importar-documento\|importar-documento]], solo para guardar el original | No |
-| `Estado`, `Gestión`, `Tareas de todos` y `Panel.html` | [[Skill panel\|panel]] | No |
+| `Estado`, `Gestión`, `Tareas de todos`, `Panel.html` y los proyectos de cada proveedor | [[Skill panel\|panel]] | No |
 | `entregables/` | [[Skill entregar-word\|entregar-word]] | Lo lee una persona antes de mandarlo |
 
 ## Las tres cosas que no hace ninguno
