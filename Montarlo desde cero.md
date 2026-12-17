@@ -372,12 +372,12 @@ Se escribe al final, cuando ya se sabe cómo se trabaja de verdad.
 ```
 Documenta el vault para alguien que llega hoy. En la carpeta procesos, un documento por cada manera de trabajar: consultar un dato, cambiar un producto, empezar un proyecto, traer un documento y entregarlo. Salta las que todavía no tengan skill. Cada uno con quién lo hace, los pasos, la skill que usa y cómo se pide.
 
-En la carpeta sistema, una ficha por skill y otra por agente: cuándo entra, qué lee, qué escribe, los pasos en un dibujo, cómo se pide y con qué se prueba. Y un documento con el flujo entero: qué skill llama a cuál, qué agente lleva cada una, quién escribe en cada sitio y dónde decide una persona.
+En la carpeta sistema, un documento con la estructura de carpetas: el árbol, qué va en cada una, quién escribe ahí y cómo se llaman los ficheros. Una ficha por skill y otra por agente: cuándo entra, qué lee, qué escribe, los pasos en un dibujo, cómo se pide y con qué se prueba. Y un documento con el flujo entero: qué skill llama a cuál, qué agente lleva cada una, quién escribe en cada sitio y dónde decide una persona.
 
 Cuenta solo lo que hay en .claude, sin inventar nada.
 ```
 
-Así quedó en este vault: [[Flujo de skills y agentes]], [[Skills]], [[Agentes]] y [[Datos para probar]].
+Así quedó en este vault: [[Estructura de carpetas]], [[Flujo de skills y agentes]], [[Skills]], [[Agentes]] y [[Datos para probar]].
 
 **Comprueba:** dale el vault a alguien que no lo conozca y pídele que cambie algo. Donde se pare, falta una línea.
 

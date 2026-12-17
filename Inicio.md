@@ -61,7 +61,8 @@ flowchart LR
 
 ## Cómo está hecho
 
-- [[Cómo funciona]]: las carpetas y el camino de un cambio.
+- [[Estructura de carpetas]]: qué hay en cada una, quién escribe y dónde se guarda lo nuevo.
+- [[Cómo funciona]]: el camino de un cambio y en qué se apoya Claude.
 - [[Procesos]]: once maneras de trabajar, paso a paso.
 - [[Skills]]: las 20, con una ficha cada una.
 - [[Agentes]]: los nueve, con una ficha cada uno.

@@ -28,6 +28,8 @@ Otras carpetas:
 
 Los proyectos P-101 a P-106 y P-201 a P-240 son electrodomésticos. El P-301 es el coche de reparto, y su diseño va en tres documentos, uno por departamento. En las tablas que vienen del Excel, «Diseño mecánico» es Mecánica. Dirección decide y Ventas propone, pero no tienen agente.
 
+Qué va en cada carpeta y cómo se llaman los ficheros está en `sistema/Estructura de carpetas.md`.
+
 ## Cómo se contesta
 
 El detalle está en la skill `consultar`. Lo que no cambia nunca:

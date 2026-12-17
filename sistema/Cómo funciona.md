@@ -4,9 +4,11 @@ tipo: sistema
 
 # Cómo funciona
 
-El sistema es una carpeta de documentos de texto. Obsidian los enseña, y Claude los lee y los escribe siguiendo unas reglas. No hay programa que instalar ni base de datos.
+El sistema es una carpeta de documentos de texto. Obsidian los enseña, y Claude los lee y los escribe siguiendo unas reglas. No hay base de datos. El único programa es el que hace el panel, y solo necesita Python.
 
 ## Las carpetas
+
+En corto. Con todo el detalle, en [[Estructura de carpetas]].
 
 | Carpeta | Qué hay |
 |---|---|
@@ -34,9 +36,11 @@ El sistema es una carpeta de documentos de texto. Obsidian los enseña, y Claude
 | Hallazgos | Lo que alguien ha visto al revisar |
 | No conformidades | Lo que ha salido mal |
 | Cambios de piezas | Los cambios pequeños, pieza a pieza |
+| Estado | Lo hecho, lo que falta y lo siguiente |
 | Plan | Las entregas y sus fechas |
 | Tareas | Lo que hay que hacer, con su departamento |
 | Riesgos | Lo que puede salir mal y quién lo vigila |
+| Fabricación | Las órdenes, los pasos de montaje y el control final, si se fabrica |
 | `cambios/` y `reuniones/` | Las propuestas y las actas |
 
 ## Por qué en Markdown
