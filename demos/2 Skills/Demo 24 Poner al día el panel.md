@@ -23,7 +23,7 @@ Pon al día el panel.
 
 ## Tiene que salir
 
-- Las propuestas por decidir bajan de 8 a 7, y Claude lo dice.
+- Las propuestas por decidir bajan en una, y Claude dice cuántas había y cuántas quedan.
 - `Panel.html`, con la hora nueva al recargar.
 - También se rehacen [[Gestión]], [[Tareas de todos]] y los estados.
 

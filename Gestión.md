@@ -13,7 +13,7 @@ Todos los proyectos juntos, a 17-12-2026. Para verlo con gráficos y filtros, ab
 | Entregas con la fecha pasada | 32 |
 | Entregas que vencen en siete días | 18 |
 | Tareas sin hacer | 418 |
-| Propuestas por decidir | 8 |
+| Propuestas por decidir | 9 |
 | Órdenes sin terminar | 17 |
 | Proyectos en una fase que no cuadra | 40 |
 

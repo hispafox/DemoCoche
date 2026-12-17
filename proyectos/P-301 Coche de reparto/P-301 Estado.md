@@ -22,14 +22,14 @@ Está en **Prototipo** y lleva 3 de 9 entregas. Ninguna va tarde. A los document
 | Ensayos | 10 que cumplen | 6 por hacer y 1 que no cumplen |
 | Tareas | 0 | 8 |
 | Piezas críticas | 11 en el almacén | 3 a cero |
-| Cambios | 1 aplicado | 3 por decidir |
+| Cambios | 1 aplicado | 4 por decidir |
 | Documentos | 11 de 11 | Ninguno |
 
 ## Lo siguiente
 
 1. Compras: entregar «Ofertas de motores y ruedas», para el 22-12-2026.
 2. Cerrar el hallazgo que bloquea.
-3. Dirección: decidir las 3 propuestas de cambio.
+3. Dirección: decidir las 4 propuestas de cambio.
 4. Compras: pedir las 3 piezas críticas que están a cero.
 
 ## Lo que está hecho
@@ -67,6 +67,7 @@ Para pasar a Validación le falta:
 ## Lo que hay que decidir
 
 - [[P-301 Batería de 120 Ah]], de Electrónica, del 15-12-2026.
+- [[P-301 Color del coche]], de Electrónica, del 17-12-2026.
 - [[P-301 Quinta rueda]], de Mecánica, del 16-12-2026.
 - [[P-301 Velocidad máxima de 30 km por hora]], de Software, del 16-12-2026.
 

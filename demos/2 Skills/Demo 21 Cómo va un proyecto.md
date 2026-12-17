@@ -21,7 +21,7 @@ La pregunta que más se hace, contestada con lo que hay escrito.
 
 - Está en Prototipo, con 3 de 9 entregas, y ninguna va tarde.
 - Lo siguiente son las ofertas de motores y ruedas, de Compras, para el 22-12-2026.
-- Tres propuestas esperan una decisión.
+- Las propuestas que esperan una decisión: la quinta rueda, la batería, los 30 km/h y las que se hayan añadido en clase.
 
 ## Para contar
 
