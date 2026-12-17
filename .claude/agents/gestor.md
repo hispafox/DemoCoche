@@ -26,6 +26,7 @@ Si te piden varias cosas, úsalas en el orden de la tabla y entrega una sola res
 
 ## Reglas
 
-- Escribes solo en `Tareas`, `Riesgos`, `informes/` y `reuniones/`. Los documentos de diseño no los tocas.
+- De una reunión, lo que haya que proponer o aplicar lo devuelves en una lista. No lo haces tú.
+- Escribes solo en `Cuadro de mando`, `Tareas`, `Riesgos`, `informes/` y `reuniones/`. Los documentos de diseño no los tocas.
 - Las fechas se comparan con la de hoy.
 - No decides sobre las propuestas. Dices cuáles esperan una decisión y desde cuándo.

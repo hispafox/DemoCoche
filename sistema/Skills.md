@@ -23,6 +23,8 @@ Están en `.claude/skills/`, una carpeta por skill. Obsidian no enseña las carp
 | Sacar un Word | [[#entregar-word]] | Un fichero en `entregables/` |
 | Saber qué documentación falta | [[#completar-proyecto]] | Lo que digas que se complete |
 | Empezar un proyecto | [[#nuevo-proyecto]] | La carpeta entera |
+| Guardar, entender o comparar imágenes | [[#imagenes]] | La imagen y su descripción |
+| Ver algo dibujado | [[#diagramas]] | El diagrama |
 
 ## Cómo se encadenan
 
@@ -36,6 +38,8 @@ flowchart LR
     AP --> TA
     AP --> EN[entregar-word]
     AP --> NO[novedades]
+    AP --> DI[diagramas]
+    IM --> IG[imagenes]
     TA --> IN[informe-semanal]
     RI[riesgos] --> IN
     NU[nuevo-proyecto] --> CP[completar-proyecto]
@@ -162,6 +166,28 @@ Crea la ficha, los documentos de cada departamento, el plan, las tareas y los ri
 
 ```
 Empezamos un proyecto nuevo: un remolque para el coche de reparto.
+```
+
+# Imágenes y diagramas
+
+## imagenes
+
+Guarda una captura con su descripción, contesta sobre lo que se ve y compara dos versiones.
+
+```
+Guarda esta captura en el coche. Es del chasis, versión 2, de Mecánica.
+```
+
+```
+Compara las dos fotos del coche por debajo y dime qué ha cambiado.
+```
+
+## diagramas
+
+Dibuja a partir de los documentos: bloques, esquemas, estados, secuencias, montaje, planos y gráficos. Y los pone al día cuando algo cambia.
+
+```
+Hazme un diagrama de cómo frena el coche cuando un motor deja de contestar.
 ```
 
 # Cambiar una skill

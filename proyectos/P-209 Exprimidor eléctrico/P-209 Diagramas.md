@@ -13,6 +13,10 @@ Proyecto: [[P-209 Exprimidor eléctrico]]
 
 Imagen inventada, para hacerse una idea. No es una foto del producto.
 
+![Despiece de exprimidor eléctrico, hecho con IA](img/P-209-despiece.jpg)
+
+El despiece da una idea del orden de montaje. Las piezas que valen son las de [[P-209 Piezas]].
+
 ## 2. Esquema eléctrico
 
 ![Esquema eléctrico de principio](img/P-209-esquema.svg)
@@ -95,3 +99,24 @@ flowchart LR
 ```
 
 [[P-209 Requisitos]] · [[P-209 Diseño base]] · [[P-209 Piezas]] · [[P-209 Ensayos]] · [[P-209 Hallazgos]] · [[P-209 No conformidades]] · [[P-209 Cambios de piezas]]
+
+## 8. En números
+
+```mermaid
+pie showData title En qué se va el coste de las piezas (€)
+    "Cuerpo" : 2.10
+    "Mecanismo" : 3.07
+    "Control" : 5.00
+    "Potencia" : 2.92
+    "Tornillos, etiqueta y caja" : 0.68
+```
+
+Las piezas suman 13,77 € por unidad, contando la cantidad de cada una. La lista está en [[P-209 Piezas]].
+
+```mermaid
+pie showData title Cómo van los ensayos
+    "Cumple" : 108
+    "No cumple" : 3
+```
+
+Son 111 ensayos. El detalle, en [[P-209 Ensayos]].

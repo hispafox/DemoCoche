@@ -13,6 +13,10 @@ Proyecto: [[P-103 Batidora de vaso]]
 
 Imagen inventada, para hacerse una idea. No es una foto del producto.
 
+![Despiece de batidora de vaso, hecho con IA](img/P-103-despiece.jpg)
+
+El despiece da una idea del orden de montaje. Las piezas que valen son las de [[P-103 Piezas]].
+
 ## 2. Esquema eléctrico
 
 ![Esquema eléctrico de principio](img/P-103-esquema.svg)
@@ -95,3 +99,25 @@ flowchart LR
 ```
 
 [[P-103 Requisitos]] · [[P-103 Diseño base]] · [[P-103 Piezas]] · [[P-103 Ensayos]] · [[P-103 Hallazgos]] · [[P-103 No conformidades]] · [[P-103 Cambios de piezas]]
+
+## 8. En números
+
+```mermaid
+pie showData title En qué se va el coste de las piezas (€)
+    "Cuerpo" : 7.04
+    "Mecanismo" : 8.10
+    "Control" : 14.86
+    "Potencia" : 9.00
+    "Tornillos, etiqueta y caja" : 2.19
+```
+
+Las piezas suman 41,19 € por unidad, contando la cantidad de cada una. La lista está en [[P-103 Piezas]].
+
+```mermaid
+pie showData title Cómo van los ensayos
+    "Cumple" : 59
+    "No cumple" : 6
+    "Pendiente" : 13
+```
+
+Son 78 ensayos. El detalle, en [[P-103 Ensayos]].

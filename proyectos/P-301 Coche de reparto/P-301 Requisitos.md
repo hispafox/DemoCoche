@@ -12,7 +12,7 @@ Proyecto: [[P-301 Coche de reparto]]
 | P-301-R01 | Mecánica | La masa en vacío no pasa de 330 kg | Cliente | A | Diseño mecánico |
 | P-301-R02 | Mecánica | Lleva 180 kg de carga | Cliente | A | Diseño mecánico |
 | P-301-R03 | Mecánica | Ninguna rueda soporta más de 140 kg a plena carga | Diseño | A | Diseño mecánico |
-| P-301-R04 | Electrónica | La corriente total no pasa de 50 A | Diseño | A | Electrónica |
+| P-301-R04 | Electrónica | La corriente total no pasa de 50 A | Diseño | B | Electrónica |
 | P-301-R05 | Electrónica | Cada salida de motor aguanta 15 A | Diseño | A | Electrónica |
 | P-301-R06 | Software | La velocidad no pasa de 25 km/h | Cliente | A | Software |
 | P-301-R07 | Software | Si una rueda patina, se le baja la potencia antes de 100 ms | Seguridad | A | Software |

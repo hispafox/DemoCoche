@@ -14,7 +14,7 @@ description: Pasa a Markdown un documento de Word, PDF o Excel y lo coloca en su
    - PDF y otros formatos: con `markitdown`, si está instalado.
    - Excel: una tabla por hoja, en un documento por hoja. Si una hoja mezcla proyectos, un documento por proyecto.
    - Si no hay ninguna herramienta, lee el original y escribe el Markdown tú.
-4. Las imágenes van en la carpeta `img` del proyecto, con un nombre que diga qué son, y se enlazan en su sitio.
+4. Las imágenes se tratan con la skill `imagenes`: van a la carpeta `img`, con su nombre y su descripción, y se enlazan en su sitio.
 5. Ponle la cabecera de `plantillas/Documento.md`, con `original: material/<fichero>` y `version: 1`, y la tabla «Historial» al final.
 6. Enlázalo en la ficha del proyecto.
 

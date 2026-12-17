@@ -13,6 +13,10 @@ Proyecto: [[P-239 Cepillo de dientes eléctrico]]
 
 Imagen inventada, para hacerse una idea. No es una foto del producto.
 
+![Despiece de cepillo de dientes eléctrico, hecho con IA](img/P-239-despiece.jpg)
+
+El despiece da una idea del orden de montaje. Las piezas que valen son las de [[P-239 Piezas]].
+
 ## 2. Esquema eléctrico
 
 ![Esquema eléctrico de principio](img/P-239-esquema.svg)
@@ -95,3 +99,25 @@ flowchart LR
 ```
 
 [[P-239 Requisitos]] · [[P-239 Diseño base]] · [[P-239 Piezas]] · [[P-239 Ensayos]] · [[P-239 Hallazgos]] · [[P-239 No conformidades]] · [[P-239 Cambios de piezas]]
+
+## 8. En números
+
+```mermaid
+pie showData title En qué se va el coste de las piezas (€)
+    "Cuerpo" : 2.15
+    "Mecanismo" : 2.85
+    "Control" : 4.74
+    "Potencia" : 3.43
+    "Tornillos, etiqueta y caja" : 0.93
+```
+
+Las piezas suman 14,10 € por unidad, contando la cantidad de cada una. La lista está en [[P-239 Piezas]].
+
+```mermaid
+pie showData title Cómo van los ensayos
+    "Cumple" : 46
+    "No cumple" : 5
+    "Pendiente" : 41
+```
+
+Son 92 ensayos. El detalle, en [[P-239 Ensayos]].

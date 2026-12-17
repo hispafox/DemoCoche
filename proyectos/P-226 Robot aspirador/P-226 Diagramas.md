@@ -13,6 +13,10 @@ Proyecto: [[P-226 Robot aspirador]]
 
 Imagen inventada, para hacerse una idea. No es una foto del producto.
 
+![Despiece de robot aspirador, hecho con IA](img/P-226-despiece.jpg)
+
+El despiece da una idea del orden de montaje. Las piezas que valen son las de [[P-226 Piezas]].
+
 ## 2. Esquema eléctrico
 
 ![Esquema eléctrico de principio](img/P-226-esquema.svg)
@@ -95,3 +99,25 @@ flowchart LR
 ```
 
 [[P-226 Requisitos]] · [[P-226 Diseño base]] · [[P-226 Piezas]] · [[P-226 Ensayos]] · [[P-226 Hallazgos]] · [[P-226 No conformidades]] · [[P-226 Cambios de piezas]]
+
+## 8. En números
+
+```mermaid
+pie showData title En qué se va el coste de las piezas (€)
+    "Cuerpo" : 18.77
+    "Mecanismo" : 20.25
+    "Control" : 37.51
+    "Potencia" : 20.95
+    "Tornillos, etiqueta y caja" : 5.55
+```
+
+Las piezas suman 103,03 € por unidad, contando la cantidad de cada una. La lista está en [[P-226 Piezas]].
+
+```mermaid
+pie showData title Cómo van los ensayos
+    "Cumple" : 19
+    "No cumple" : 2
+    "Pendiente" : 62
+```
+
+Son 83 ensayos. El detalle, en [[P-226 Ensayos]].

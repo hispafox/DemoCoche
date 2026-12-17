@@ -4,6 +4,8 @@ tipo: departamento
 
 # Software
 
+![Software. Imagen hecha con IA](img/software.jpg)
+
 ## De qué responde
 
 El programa de control: tiempos, modos, límites, avisos y lo que pasa cuando algo falla.
@@ -17,3 +19,11 @@ El programa de control: tiempos, modos, límites, avisos y lo que pasa cuando al
 ## A quién avisa
 
 A [[Electrónica]] si necesita otra entrada u otra salida. A [[Calidad]] si cambia un límite.
+
+## Su agente
+
+```
+Pregúntale a software qué le parece la quinta rueda del coche.
+```
+
+Cómo trabaja, en [[Agentes]].

@@ -13,6 +13,10 @@ Proyecto: [[P-104 Cafetera de cápsulas]]
 
 Imagen inventada, para hacerse una idea. No es una foto del producto.
 
+![Despiece de cafetera de cápsulas, hecho con IA](img/P-104-despiece.jpg)
+
+El despiece da una idea del orden de montaje. Las piezas que valen son las de [[P-104 Piezas]].
+
 ## 2. Esquema eléctrico
 
 ![Esquema eléctrico de principio](img/P-104-esquema.svg)
@@ -95,3 +99,24 @@ flowchart LR
 ```
 
 [[P-104 Requisitos]] · [[P-104 Diseño base]] · [[P-104 Piezas]] · [[P-104 Ensayos]] · [[P-104 Hallazgos]] · [[P-104 No conformidades]] · [[P-104 Cambios de piezas]]
+
+## 8. En números
+
+```mermaid
+pie showData title En qué se va el coste de las piezas (€)
+    "Cuerpo" : 9.63
+    "Mecanismo" : 12.99
+    "Control" : 20.26
+    "Potencia" : 11.87
+    "Tornillos, etiqueta y caja" : 3.00
+```
+
+Las piezas suman 57,75 € por unidad, contando la cantidad de cada una. La lista está en [[P-104 Piezas]].
+
+```mermaid
+pie showData title Cómo van los ensayos
+    "Cumple" : 75
+    "No cumple" : 12
+```
+
+Son 87 ensayos. El detalle, en [[P-104 Ensayos]].

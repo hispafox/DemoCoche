@@ -27,6 +27,7 @@ El sistema es una carpeta de documentos de texto. Obsidian los enseña, y Claude
 |---|---|
 | La ficha | La entrada: de qué familia es, en qué fase está y sus enlaces |
 | Diseño base | Qué es y cómo está hecho |
+| Diagramas | Fotos, esquema eléctrico, montaje, estados del programa y gráficos con sus datos |
 | Requisitos | Qué tiene que cumplir, y quién lo pidió |
 | Ensayos | Si lo cumple |
 | Piezas | De qué está hecho, a quién se compra y cuánto tarda |
@@ -44,7 +45,20 @@ Claude lo lee sin tener que convertirlo, Obsidian enlaza unos documentos con otr
 
 En `material/` sigue el original de cada documento, y el dato `original` de su cabecera dice cuál es.
 
+## Las imágenes
+
+Una imagen dentro de un Word no se puede consultar desde el chat: el conector de Google Drive lee el texto y se salta las imágenes. Por eso cada imagen va con su descripción al lado, en texto.
+
+| Tipo | Cómo está hecho | Para qué vale |
+|---|---|---|
+| Planos y esquemas | Dibujados con los datos de los documentos, con su versión | Para trabajar, dentro de lo que es un material de formación |
+| Diagramas y gráficos | Texto que Obsidian convierte en dibujo. Se corrigen escribiendo | Para entender y para explicar |
+| Capturas y fotos de verdad | Las que traiga cada departamento | Para enseñar cómo va quedando |
+| Fotos hechas con IA | Inventadas, y lo dicen | Para hacerse una idea. No prueban nada |
+
 ## Consultar y cambiar
+
+![Preguntar es una cosa y cambiar es otra](img/preguntar-o-cambiar.svg)
 
 | | Consultar | Cambiar |
 |---|---|---|
@@ -53,6 +67,8 @@ En `material/` sigue el original de cada documento, y el dato `original` de su c
 | Quién decide | Nadie, es un dato | Una persona, con su nombre y la fecha |
 
 ## El camino de un cambio
+
+![Los cinco pasos de un cambio](img/camino-de-un-cambio.svg)
 
 ```mermaid
 stateDiagram-v2

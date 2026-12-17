@@ -13,6 +13,10 @@ Proyecto: [[P-214 Horno de sobremesa de 30 litros]]
 
 Imagen inventada, para hacerse una idea. No es una foto del producto.
 
+![Despiece de horno de sobremesa de 30 litros, hecho con IA](img/P-214-despiece.jpg)
+
+El despiece da una idea del orden de montaje. Las piezas que valen son las de [[P-214 Piezas]].
+
 ## 2. Esquema eléctrico
 
 ![Esquema eléctrico de principio](img/P-214-esquema.svg)
@@ -95,3 +99,25 @@ flowchart LR
 ```
 
 [[P-214 Requisitos]] · [[P-214 Diseño base]] · [[P-214 Piezas]] · [[P-214 Ensayos]] · [[P-214 Hallazgos]] · [[P-214 No conformidades]] · [[P-214 Cambios de piezas]]
+
+## 8. En números
+
+```mermaid
+pie showData title En qué se va el coste de las piezas (€)
+    "Cuerpo" : 12.02
+    "Mecanismo" : 18.91
+    "Control" : 29.01
+    "Potencia" : 18.60
+    "Tornillos, etiqueta y caja" : 4.78
+```
+
+Las piezas suman 83,32 € por unidad, contando la cantidad de cada una. La lista está en [[P-214 Piezas]].
+
+```mermaid
+pie showData title Cómo van los ensayos
+    "Cumple" : 26
+    "No cumple" : 3
+    "Pendiente" : 59
+```
+
+Son 88 ensayos. El detalle, en [[P-214 Ensayos]].

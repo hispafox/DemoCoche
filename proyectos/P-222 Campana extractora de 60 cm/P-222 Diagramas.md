@@ -13,6 +13,10 @@ Proyecto: [[P-222 Campana extractora de 60 cm]]
 
 Imagen inventada, para hacerse una idea. No es una foto del producto.
 
+![Despiece de campana extractora de 60 cm, hecho con IA](img/P-222-despiece.jpg)
+
+El despiece da una idea del orden de montaje. Las piezas que valen son las de [[P-222 Piezas]].
+
 ## 2. Esquema eléctrico
 
 ![Esquema eléctrico de principio](img/P-222-esquema.svg)
@@ -95,3 +99,25 @@ flowchart LR
 ```
 
 [[P-222 Requisitos]] · [[P-222 Diseño base]] · [[P-222 Piezas]] · [[P-222 Ensayos]] · [[P-222 Hallazgos]] · [[P-222 No conformidades]] · [[P-222 Cambios de piezas]]
+
+## 8. En números
+
+```mermaid
+pie showData title En qué se va el coste de las piezas (€)
+    "Cuerpo" : 7.88
+    "Mecanismo" : 11.82
+    "Control" : 16.36
+    "Potencia" : 13.27
+    "Tornillos, etiqueta y caja" : 3.09
+```
+
+Las piezas suman 52,42 € por unidad, contando la cantidad de cada una. La lista está en [[P-222 Piezas]].
+
+```mermaid
+pie showData title Cómo van los ensayos
+    "Cumple" : 42
+    "No cumple" : 9
+    "Pendiente" : 35
+```
+
+Son 86 ensayos. El detalle, en [[P-222 Ensayos]].

@@ -13,6 +13,10 @@ Proyecto: [[P-235 Humidificador ultrasónico]]
 
 Imagen inventada, para hacerse una idea. No es una foto del producto.
 
+![Despiece de humidificador ultrasónico, hecho con IA](img/P-235-despiece.jpg)
+
+El despiece da una idea del orden de montaje. Las piezas que valen son las de [[P-235 Piezas]].
+
 ## 2. Esquema eléctrico
 
 ![Esquema eléctrico de principio](img/P-235-esquema.svg)
@@ -95,3 +99,25 @@ flowchart LR
 ```
 
 [[P-235 Requisitos]] · [[P-235 Diseño base]] · [[P-235 Piezas]] · [[P-235 Ensayos]] · [[P-235 Hallazgos]] · [[P-235 No conformidades]] · [[P-235 Cambios de piezas]]
+
+## 8. En números
+
+```mermaid
+pie showData title En qué se va el coste de las piezas (€)
+    "Cuerpo" : 4.11
+    "Mecanismo" : 5.58
+    "Control" : 8.49
+    "Potencia" : 5.72
+    "Tornillos, etiqueta y caja" : 1.50
+```
+
+Las piezas suman 25,40 € por unidad, contando la cantidad de cada una. La lista está en [[P-235 Piezas]].
+
+```mermaid
+pie showData title Cómo van los ensayos
+    "Cumple" : 83
+    "No cumple" : 4
+    "Pendiente" : 20
+```
+
+Son 107 ensayos. El detalle, en [[P-235 Ensayos]].

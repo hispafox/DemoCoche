@@ -13,6 +13,10 @@ Proyecto: [[P-213 Plancha de asar]]
 
 Imagen inventada, para hacerse una idea. No es una foto del producto.
 
+![Despiece de plancha de asar, hecho con IA](img/P-213-despiece.jpg)
+
+El despiece da una idea del orden de montaje. Las piezas que valen son las de [[P-213 Piezas]].
+
 ## 2. Esquema eléctrico
 
 ![Esquema eléctrico de principio](img/P-213-esquema.svg)
@@ -95,3 +99,25 @@ flowchart LR
 ```
 
 [[P-213 Requisitos]] · [[P-213 Diseño base]] · [[P-213 Piezas]] · [[P-213 Ensayos]] · [[P-213 Hallazgos]] · [[P-213 No conformidades]] · [[P-213 Cambios de piezas]]
+
+## 8. En números
+
+```mermaid
+pie showData title En qué se va el coste de las piezas (€)
+    "Cuerpo" : 4.73
+    "Mecanismo" : 5.65
+    "Control" : 9.55
+    "Potencia" : 5.75
+    "Tornillos, etiqueta y caja" : 1.42
+```
+
+Las piezas suman 27,10 € por unidad, contando la cantidad de cada una. La lista está en [[P-213 Piezas]].
+
+```mermaid
+pie showData title Cómo van los ensayos
+    "Cumple" : 9
+    "No cumple" : 2
+    "Pendiente" : 70
+```
+
+Son 81 ensayos. El detalle, en [[P-213 Ensayos]].

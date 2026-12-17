@@ -13,6 +13,10 @@ Proyecto: [[P-102 Freidora de aire de 4 litros]]
 
 Imagen inventada, para hacerse una idea. No es una foto del producto.
 
+![Despiece de freidora de aire de 4 litros, hecho con IA](img/P-102-despiece.jpg)
+
+El despiece da una idea del orden de montaje. Las piezas que valen son las de [[P-102 Piezas]].
+
 ## 2. Esquema eléctrico
 
 ![Esquema eléctrico de principio](img/P-102-esquema.svg)
@@ -95,3 +99,25 @@ flowchart LR
 ```
 
 [[P-102 Requisitos]] · [[P-102 Diseño base]] · [[P-102 Piezas]] · [[P-102 Ensayos]] · [[P-102 Hallazgos]] · [[P-102 No conformidades]] · [[P-102 Cambios de piezas]]
+
+## 8. En números
+
+```mermaid
+pie showData title En qué se va el coste de las piezas (€)
+    "Cuerpo" : 6.56
+    "Mecanismo" : 9.21
+    "Control" : 13.98
+    "Potencia" : 10.46
+    "Tornillos, etiqueta y caja" : 2.83
+```
+
+Las piezas suman 43,04 € por unidad, contando la cantidad de cada una. La lista está en [[P-102 Piezas]].
+
+```mermaid
+pie showData title Cómo van los ensayos
+    "Cumple" : 44
+    "No cumple" : 4
+    "Pendiente" : 33
+```
+
+Son 81 ensayos. El detalle, en [[P-102 Ensayos]].

@@ -4,7 +4,11 @@ tipo: portada
 
 # Inicio
 
+![Un taller con el coche de reparto y varios electrodomésticos. Imagen hecha con IA](sistema/img/portada.jpg)
+
 Aquí está lo que el equipo sabe de sus proyectos: los documentos que valen, los cambios que alguien ha propuesto y lo que queda por hacer. Todo es inventado.
+
+![Preguntar es una cosa y cambiar es otra](sistema/img/preguntar-o-cambiar.svg)
 
 > [!question] ¿Solo quieres un dato?
 > Pregúntalo. «¿Qué fusible lleva el coche?» se contesta con el dato y con el sitio del que sale. No abre ninguna petición.
@@ -19,7 +23,9 @@ Aquí está lo que el equipo sabe de sus proyectos: los documentos que valen, lo
 
 - [[P-301 Coche de reparto]]: el proyecto con más movimiento, y el que más se usa en las demos.
 - [[P-101 Tostadora de dos ranuras]]: un diseño completo, con sus esquemas y su Word original.
-- [[Demos]]: 43 demos cortas, agrupadas por lo que hace falta para hacerlas.
+- [[Cuadro de mando]]: cómo van los 47 proyectos, con gráficos.
+- [[P-301 Diagramas]]: planos, esquemas y fotos del coche.
+- [[Demos]]: 50 demos cortas, agrupadas por lo que hace falta para hacerlas.
 - [[Guion]]: las dos sesiones.
 
 ## Propuestas por decidir
@@ -27,6 +33,8 @@ Aquí está lo que el equipo sabe de sus proyectos: los documentos que valen, lo
 ![[Propuestas.base]]
 
 ## Cómo va un cambio
+
+![Los cinco pasos de un cambio](sistema/img/camino-de-un-cambio.svg)
 
 ```mermaid
 flowchart LR
@@ -48,9 +56,9 @@ flowchart LR
 ## Cómo está hecho
 
 - [[Cómo funciona]]: las carpetas y el camino de un cambio.
-- [[Procesos]]: siete maneras de trabajar, paso a paso.
+- [[Procesos]]: ocho maneras de trabajar, paso a paso.
 - [[Skills]]: qué hace cada una y cómo se le pide.
-- [[Agentes]]: los siete, y en qué skills se apoyan.
+- [[Agentes]]: los ocho, y en qué skills se apoyan.
 - [[Cómo se usa]]: en Obsidian, en Claude Code y en el chat con Google Drive.
 
 ## Todos los proyectos

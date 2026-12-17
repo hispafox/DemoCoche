@@ -13,6 +13,10 @@ Proyecto: [[P-234 Radiador de aceite]]
 
 Imagen inventada, para hacerse una idea. No es una foto del producto.
 
+![Despiece de radiador de aceite, hecho con IA](img/P-234-despiece.jpg)
+
+El despiece da una idea del orden de montaje. Las piezas que valen son las de [[P-234 Piezas]].
+
 ## 2. Esquema eléctrico
 
 ![Esquema eléctrico de principio](img/P-234-esquema.svg)
@@ -95,3 +99,25 @@ flowchart LR
 ```
 
 [[P-234 Requisitos]] · [[P-234 Diseño base]] · [[P-234 Piezas]] · [[P-234 Ensayos]] · [[P-234 Hallazgos]] · [[P-234 No conformidades]] · [[P-234 Cambios de piezas]]
+
+## 8. En números
+
+```mermaid
+pie showData title En qué se va el coste de las piezas (€)
+    "Cuerpo" : 6.16
+    "Mecanismo" : 10.32
+    "Control" : 12.98
+    "Potencia" : 9.71
+    "Tornillos, etiqueta y caja" : 2.21
+```
+
+Las piezas suman 41,38 € por unidad, contando la cantidad de cada una. La lista está en [[P-234 Piezas]].
+
+```mermaid
+pie showData title Cómo van los ensayos
+    "Cumple" : 48
+    "No cumple" : 5
+    "Pendiente" : 35
+```
+
+Son 88 ensayos. El detalle, en [[P-234 Ensayos]].

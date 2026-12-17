@@ -13,6 +13,10 @@ Proyecto: [[P-205 Molinillo de café]]
 
 Imagen inventada, para hacerse una idea. No es una foto del producto.
 
+![Despiece de molinillo de café, hecho con IA](img/P-205-despiece.jpg)
+
+El despiece da una idea del orden de montaje. Las piezas que valen son las de [[P-205 Piezas]].
+
 ## 2. Esquema eléctrico
 
 ![Esquema eléctrico de principio](img/P-205-esquema.svg)
@@ -95,3 +99,25 @@ flowchart LR
 ```
 
 [[P-205 Requisitos]] · [[P-205 Diseño base]] · [[P-205 Piezas]] · [[P-205 Ensayos]] · [[P-205 Hallazgos]] · [[P-205 No conformidades]] · [[P-205 Cambios de piezas]]
+
+## 8. En números
+
+```mermaid
+pie showData title En qué se va el coste de las piezas (€)
+    "Cuerpo" : 2.23
+    "Mecanismo" : 3.44
+    "Control" : 4.64
+    "Potencia" : 3.61
+    "Tornillos, etiqueta y caja" : 0.74
+```
+
+Las piezas suman 14,66 € por unidad, contando la cantidad de cada una. La lista está en [[P-205 Piezas]].
+
+```mermaid
+pie showData title Cómo van los ensayos
+    "Cumple" : 47
+    "No cumple" : 6
+    "Pendiente" : 26
+```
+
+Son 79 ensayos. El detalle, en [[P-205 Ensayos]].

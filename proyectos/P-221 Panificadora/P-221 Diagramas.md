@@ -13,6 +13,10 @@ Proyecto: [[P-221 Panificadora]]
 
 Imagen inventada, para hacerse una idea. No es una foto del producto.
 
+![Despiece de panificadora, hecho con IA](img/P-221-despiece.jpg)
+
+El despiece da una idea del orden de montaje. Las piezas que valen son las de [[P-221 Piezas]].
+
 ## 2. Esquema eléctrico
 
 ![Esquema eléctrico de principio](img/P-221-esquema.svg)
@@ -95,3 +99,25 @@ flowchart LR
 ```
 
 [[P-221 Requisitos]] · [[P-221 Diseño base]] · [[P-221 Piezas]] · [[P-221 Ensayos]] · [[P-221 Hallazgos]] · [[P-221 No conformidades]] · [[P-221 Cambios de piezas]]
+
+## 8. En números
+
+```mermaid
+pie showData title En qué se va el coste de las piezas (€)
+    "Cuerpo" : 6.95
+    "Mecanismo" : 9.83
+    "Control" : 14.60
+    "Potencia" : 10.59
+    "Tornillos, etiqueta y caja" : 2.59
+```
+
+Las piezas suman 44,56 € por unidad, contando la cantidad de cada una. La lista está en [[P-221 Piezas]].
+
+```mermaid
+pie showData title Cómo van los ensayos
+    "Cumple" : 20
+    "No cumple" : 4
+    "Pendiente" : 40
+```
+
+Son 64 ensayos. El detalle, en [[P-221 Ensayos]].

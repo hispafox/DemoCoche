@@ -13,6 +13,10 @@ Proyecto: [[P-211 Sandwichera]]
 
 Imagen inventada, para hacerse una idea. No es una foto del producto.
 
+![Despiece de sandwichera, hecho con IA](img/P-211-despiece.jpg)
+
+El despiece da una idea del orden de montaje. Las piezas que valen son las de [[P-211 Piezas]].
+
 ## 2. Esquema eléctrico
 
 ![Esquema eléctrico de principio](img/P-211-esquema.svg)
@@ -95,3 +99,25 @@ flowchart LR
 ```
 
 [[P-211 Requisitos]] · [[P-211 Diseño base]] · [[P-211 Piezas]] · [[P-211 Ensayos]] · [[P-211 Hallazgos]] · [[P-211 No conformidades]] · [[P-211 Cambios de piezas]]
+
+## 8. En números
+
+```mermaid
+pie showData title En qué se va el coste de las piezas (€)
+    "Cuerpo" : 2.23
+    "Mecanismo" : 3.17
+    "Control" : 4.48
+    "Potencia" : 3.33
+    "Tornillos, etiqueta y caja" : 0.73
+```
+
+Las piezas suman 13,94 € por unidad, contando la cantidad de cada una. La lista está en [[P-211 Piezas]].
+
+```mermaid
+pie showData title Cómo van los ensayos
+    "Cumple" : 21
+    "No cumple" : 2
+    "Pendiente" : 70
+```
+
+Son 93 ensayos. El detalle, en [[P-211 Ensayos]].

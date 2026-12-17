@@ -38,7 +38,8 @@ Busca en la carpeta «DemoCoche» de Google Drive y en ningún otro sitio.
 
 Tiene que decir 50 A, en «P-301 Electrónica de control», sección 2.
 
-5. Para usar una skill en el chat, comprime su carpeta en un ZIP y súbela a las skills de tu cuenta.
+5. Las imágenes que van dentro de los documentos no se leen desde Drive. Pregunta por su descripción, que está en `Diagramas`, o arrastra la imagen al chat.
+6. Para usar una skill en el chat, comprime su carpeta en un ZIP y súbela a las skills de tu cuenta.
 
 > [!tip] Un proyecto por persona
 > Cada uno crea su proyecto, con las mismas instrucciones y la misma carpeta de Drive. Todos preguntan a los mismos documentos, y cada conversación es de quien la abre.

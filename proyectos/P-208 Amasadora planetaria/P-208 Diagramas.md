@@ -13,6 +13,10 @@ Proyecto: [[P-208 Amasadora planetaria]]
 
 Imagen inventada, para hacerse una idea. No es una foto del producto.
 
+![Despiece de amasadora planetaria, hecho con IA](img/P-208-despiece.jpg)
+
+El despiece da una idea del orden de montaje. Las piezas que valen son las de [[P-208 Piezas]].
+
 ## 2. Esquema eléctrico
 
 ![Esquema eléctrico de principio](img/P-208-esquema.svg)
@@ -95,3 +99,25 @@ flowchart LR
 ```
 
 [[P-208 Requisitos]] · [[P-208 Diseño base]] · [[P-208 Piezas]] · [[P-208 Ensayos]] · [[P-208 Hallazgos]] · [[P-208 No conformidades]] · [[P-208 Cambios de piezas]]
+
+## 8. En números
+
+```mermaid
+pie showData title En qué se va el coste de las piezas (€)
+    "Cuerpo" : 24.48
+    "Mecanismo" : 25.43
+    "Control" : 50.54
+    "Potencia" : 29.28
+    "Tornillos, etiqueta y caja" : 7.11
+```
+
+Las piezas suman 136,84 € por unidad, contando la cantidad de cada una. La lista está en [[P-208 Piezas]].
+
+```mermaid
+pie showData title Cómo van los ensayos
+    "Cumple" : 54
+    "No cumple" : 6
+    "Pendiente" : 40
+```
+
+Son 100 ensayos. El detalle, en [[P-208 Ensayos]].

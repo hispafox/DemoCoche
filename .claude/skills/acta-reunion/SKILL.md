@@ -11,7 +11,7 @@ description: Convierte las notas o la transcripción de una reunión en un acta 
 2. Separa lo que se dijo en cuatro montones:
    - **Decisiones:** alguien con nombre dijo que sí o que no.
    - **Tareas:** alguien se comprometió a hacer algo.
-   - **Cambios que se piden:** todavía sin decidir.
+   - **Cambios que se piden:** alguien propone cambiar el producto, aunque nadie le conteste.
    - **Dudas:** preguntas que se quedaron sin contestar.
 3. Escribe el acta en `proyectos/<proyecto>/reuniones/<código> Reunión AAAA-MM-DD.md`, desde `plantillas/Acta.md`.
 4. Enseña el acta y pregunta si está bien.
@@ -19,6 +19,8 @@ description: Convierte las notas o la transcripción de una reunión en un acta 
    - las tareas pasan a la lista, con la skill `tareas`;
    - los cambios que se piden pasan a propuesta, con la skill `proponer-cambio`;
    - las decisiones sobre una propuesta se aplican con la skill `aplicar-cambio`.
+
+El agente `gestor` llega hasta el acta y las tareas. Los cambios y las decisiones los devuelve en una lista, para seguir con ellos en la conversación principal.
 
 ## Reglas
 

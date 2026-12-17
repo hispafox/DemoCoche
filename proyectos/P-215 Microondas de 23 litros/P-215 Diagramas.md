@@ -13,6 +13,10 @@ Proyecto: [[P-215 Microondas de 23 litros]]
 
 Imagen inventada, para hacerse una idea. No es una foto del producto.
 
+![Despiece de microondas de 23 litros, hecho con IA](img/P-215-despiece.jpg)
+
+El despiece da una idea del orden de montaje. Las piezas que valen son las de [[P-215 Piezas]].
+
 ## 2. Esquema eléctrico
 
 ![Esquema eléctrico de principio](img/P-215-esquema.svg)
@@ -95,3 +99,24 @@ flowchart LR
 ```
 
 [[P-215 Requisitos]] · [[P-215 Diseño base]] · [[P-215 Piezas]] · [[P-215 Ensayos]] · [[P-215 Hallazgos]] · [[P-215 No conformidades]] · [[P-215 Cambios de piezas]]
+
+## 8. En números
+
+```mermaid
+pie showData title En qué se va el coste de las piezas (€)
+    "Cuerpo" : 9.10
+    "Mecanismo" : 10.20
+    "Control" : 20.59
+    "Potencia" : 12.86
+    "Tornillos, etiqueta y caja" : 2.88
+```
+
+Las piezas suman 55,63 € por unidad, contando la cantidad de cada una. La lista está en [[P-215 Piezas]].
+
+```mermaid
+pie showData title Cómo van los ensayos
+    "Cumple" : 99
+    "No cumple" : 3
+```
+
+Son 102 ensayos. El detalle, en [[P-215 Ensayos]].

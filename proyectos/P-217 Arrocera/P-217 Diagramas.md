@@ -13,6 +13,10 @@ Proyecto: [[P-217 Arrocera]]
 
 Imagen inventada, para hacerse una idea. No es una foto del producto.
 
+![Despiece de arrocera, hecho con IA](img/P-217-despiece.jpg)
+
+El despiece da una idea del orden de montaje. Las piezas que valen son las de [[P-217 Piezas]].
+
 ## 2. Esquema eléctrico
 
 ![Esquema eléctrico de principio](img/P-217-esquema.svg)
@@ -95,3 +99,25 @@ flowchart LR
 ```
 
 [[P-217 Requisitos]] · [[P-217 Diseño base]] · [[P-217 Piezas]] · [[P-217 Ensayos]] · [[P-217 Hallazgos]] · [[P-217 No conformidades]] · [[P-217 Cambios de piezas]]
+
+## 8. En números
+
+```mermaid
+pie showData title En qué se va el coste de las piezas (€)
+    "Cuerpo" : 3.81
+    "Mecanismo" : 4.41
+    "Control" : 6.68
+    "Potencia" : 4.68
+    "Tornillos, etiqueta y caja" : 1.33
+```
+
+Las piezas suman 20,91 € por unidad, contando la cantidad de cada una. La lista está en [[P-217 Piezas]].
+
+```mermaid
+pie showData title Cómo van los ensayos
+    "Cumple" : 68
+    "No cumple" : 8
+    "Pendiente" : 13
+```
+
+Son 89 ensayos. El detalle, en [[P-217 Ensayos]].

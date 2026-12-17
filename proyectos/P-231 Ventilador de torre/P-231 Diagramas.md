@@ -13,6 +13,10 @@ Proyecto: [[P-231 Ventilador de torre]]
 
 Imagen inventada, para hacerse una idea. No es una foto del producto.
 
+![Despiece de ventilador de torre, hecho con IA](img/P-231-despiece.jpg)
+
+El despiece da una idea del orden de montaje. Las piezas que valen son las de [[P-231 Piezas]].
+
 ## 2. Esquema eléctrico
 
 ![Esquema eléctrico de principio](img/P-231-esquema.svg)
@@ -95,3 +99,24 @@ flowchart LR
 ```
 
 [[P-231 Requisitos]] · [[P-231 Diseño base]] · [[P-231 Piezas]] · [[P-231 Ensayos]] · [[P-231 Hallazgos]] · [[P-231 No conformidades]] · [[P-231 Cambios de piezas]]
+
+## 8. En números
+
+```mermaid
+pie showData title En qué se va el coste de las piezas (€)
+    "Cuerpo" : 3.39
+    "Mecanismo" : 5.97
+    "Control" : 7.30
+    "Potencia" : 5.05
+    "Tornillos, etiqueta y caja" : 1.12
+```
+
+Las piezas suman 22,83 € por unidad, contando la cantidad de cada una. La lista está en [[P-231 Piezas]].
+
+```mermaid
+pie showData title Cómo van los ensayos
+    "Cumple" : 113
+    "No cumple" : 4
+```
+
+Son 117 ensayos. El detalle, en [[P-231 Ensayos]].

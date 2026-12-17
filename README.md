@@ -17,12 +17,12 @@ Abre la carpeta en Obsidian y entra en `Inicio`. Para trabajar con Claude, abre 
 | `proyectos/` | 46 electrodomésticos y un coche de reparto, todos con los mismos documentos, en Markdown |
 | `material/` | Los Word y los Excel originales |
 | `proveedores/`, `familias/` y `departamentos/` | Lo que une a unos proyectos con otros |
-| `procesos/` | Siete maneras de trabajar, paso a paso |
-| `demos/` | 43 demos: solo chat, skills, agentes, agentes con skills y flujos completos |
+| `procesos/` | Ocho maneras de trabajar, paso a paso |
+| `demos/` | 50 demos: solo chat, skills, agentes, agentes con skills, imágenes y flujos completos |
 | `plantillas/` | La forma de cada documento nuevo |
 | `sistema/` | Cómo funciona, las skills, los agentes y cómo se usa |
-| `.claude/` | Trece skills y siete agentes |
+| `.claude/` | Quince skills y ocho agentes |
 
 El guion de las dos sesiones está en `Guion.md`.
 
-Los diseños son material de formación. Antes de fabricar nada, los revisa una persona cualificada.
+Los diseños son material de formación. Antes de fabricar nada, los revisa una persona cualificada. Las fotos están hechas con IA.

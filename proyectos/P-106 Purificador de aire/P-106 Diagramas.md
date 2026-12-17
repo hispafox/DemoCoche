@@ -13,6 +13,10 @@ Proyecto: [[P-106 Purificador de aire]]
 
 Imagen inventada, para hacerse una idea. No es una foto del producto.
 
+![Despiece de purificador de aire, hecho con IA](img/P-106-despiece.jpg)
+
+El despiece da una idea del orden de montaje. Las piezas que valen son las de [[P-106 Piezas]].
+
 ## 2. Esquema eléctrico
 
 ![Esquema eléctrico de principio](img/P-106-esquema.svg)
@@ -95,3 +99,25 @@ flowchart LR
 ```
 
 [[P-106 Requisitos]] · [[P-106 Diseño base]] · [[P-106 Piezas]] · [[P-106 Ensayos]] · [[P-106 Hallazgos]] · [[P-106 No conformidades]] · [[P-106 Cambios de piezas]]
+
+## 8. En números
+
+```mermaid
+pie showData title En qué se va el coste de las piezas (€)
+    "Cuerpo" : 15.45
+    "Mecanismo" : 18.91
+    "Control" : 24.93
+    "Potencia" : 19.01
+    "Tornillos, etiqueta y caja" : 5.05
+```
+
+Las piezas suman 83,35 € por unidad, contando la cantidad de cada una. La lista está en [[P-106 Piezas]].
+
+```mermaid
+pie showData title Cómo van los ensayos
+    "Cumple" : 44
+    "No cumple" : 5
+    "Pendiente" : 41
+```
+
+Son 90 ensayos. El detalle, en [[P-106 Ensayos]].

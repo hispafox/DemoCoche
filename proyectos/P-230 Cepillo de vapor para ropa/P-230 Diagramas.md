@@ -13,6 +13,10 @@ Proyecto: [[P-230 Cepillo de vapor para ropa]]
 
 Imagen inventada, para hacerse una idea. No es una foto del producto.
 
+![Despiece de cepillo de vapor para ropa, hecho con IA](img/P-230-despiece.jpg)
+
+El despiece da una idea del orden de montaje. Las piezas que valen son las de [[P-230 Piezas]].
+
 ## 2. Esquema eléctrico
 
 ![Esquema eléctrico de principio](img/P-230-esquema.svg)
@@ -95,3 +99,25 @@ flowchart LR
 ```
 
 [[P-230 Requisitos]] · [[P-230 Diseño base]] · [[P-230 Piezas]] · [[P-230 Ensayos]] · [[P-230 Hallazgos]] · [[P-230 No conformidades]] · [[P-230 Cambios de piezas]]
+
+## 8. En números
+
+```mermaid
+pie showData title En qué se va el coste de las piezas (€)
+    "Cuerpo" : 2.62
+    "Mecanismo" : 2.68
+    "Control" : 4.98
+    "Potencia" : 3.17
+    "Tornillos, etiqueta y caja" : 0.92
+```
+
+Las piezas suman 14,37 € por unidad, contando la cantidad de cada una. La lista está en [[P-230 Piezas]].
+
+```mermaid
+pie showData title Cómo van los ensayos
+    "Cumple" : 19
+    "No cumple" : 1
+    "Pendiente" : 49
+```
+
+Son 69 ensayos. El detalle, en [[P-230 Ensayos]].

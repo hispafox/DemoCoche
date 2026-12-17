@@ -13,6 +13,10 @@ Proyecto: [[P-203 Cafetera de goteo]]
 
 Imagen inventada, para hacerse una idea. No es una foto del producto.
 
+![Despiece de cafetera de goteo, hecho con IA](img/P-203-despiece.jpg)
+
+El despiece da una idea del orden de montaje. Las piezas que valen son las de [[P-203 Piezas]].
+
 ## 2. Esquema eléctrico
 
 ![Esquema eléctrico de principio](img/P-203-esquema.svg)
@@ -95,3 +99,24 @@ flowchart LR
 ```
 
 [[P-203 Requisitos]] · [[P-203 Diseño base]] · [[P-203 Piezas]] · [[P-203 Ensayos]] · [[P-203 Hallazgos]] · [[P-203 No conformidades]] · [[P-203 Cambios de piezas]]
+
+## 8. En números
+
+```mermaid
+pie showData title En qué se va el coste de las piezas (€)
+    "Cuerpo" : 2.84
+    "Mecanismo" : 3.75
+    "Control" : 6.46
+    "Potencia" : 4.10
+    "Tornillos, etiqueta y caja" : 0.96
+```
+
+Las piezas suman 18,11 € por unidad, contando la cantidad de cada una. La lista está en [[P-203 Piezas]].
+
+```mermaid
+pie showData title Cómo van los ensayos
+    "Cumple" : 86
+    "No cumple" : 5
+```
+
+Son 91 ensayos. El detalle, en [[P-203 Ensayos]].

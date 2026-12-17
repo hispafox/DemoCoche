@@ -4,6 +4,8 @@ tipo: departamento
 
 # Compras
 
+![Compras. Imagen hecha con IA](img/compras.jpg)
+
 ## De qué responde
 
 Piezas, proveedores, precios, plazos y el coste objetivo.
@@ -17,3 +19,11 @@ Piezas, proveedores, precios, plazos y el coste objetivo.
 ## A quién avisa
 
 A [[Mecánica]] y a [[Electrónica]] si una pieza no se encuentra o tarda demasiado.
+
+## Su agente
+
+```
+Pregúntale a compras qué le parece la quinta rueda del coche.
+```
+
+Cómo trabaja, en [[Agentes]].

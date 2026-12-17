@@ -13,6 +13,10 @@ Proyecto: [[P-201 Tostadora de cuatro ranuras]]
 
 Imagen inventada, para hacerse una idea. No es una foto del producto.
 
+![Despiece de tostadora de cuatro ranuras, hecho con IA](img/P-201-despiece.jpg)
+
+El despiece da una idea del orden de montaje. Las piezas que valen son las de [[P-201 Piezas]].
+
 ## 2. Esquema eléctrico
 
 ![Esquema eléctrico de principio](img/P-201-esquema.svg)
@@ -95,3 +99,25 @@ flowchart LR
 ```
 
 [[P-201 Requisitos]] · [[P-201 Diseño base]] · [[P-201 Piezas]] · [[P-201 Ensayos]] · [[P-201 Hallazgos]] · [[P-201 No conformidades]] · [[P-201 Cambios de piezas]]
+
+## 8. En números
+
+```mermaid
+pie showData title En qué se va el coste de las piezas (€)
+    "Cuerpo" : 3.87
+    "Mecanismo" : 4.78
+    "Control" : 8.72
+    "Potencia" : 5.71
+    "Tornillos, etiqueta y caja" : 1.36
+```
+
+Las piezas suman 24,44 € por unidad, contando la cantidad de cada una. La lista está en [[P-201 Piezas]].
+
+```mermaid
+pie showData title Cómo van los ensayos
+    "Cumple" : 17
+    "No cumple" : 1
+    "Pendiente" : 56
+```
+
+Son 74 ensayos. El detalle, en [[P-201 Ensayos]].

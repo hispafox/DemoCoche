@@ -7,7 +7,7 @@ description: Comprueba que un proyecto tiene toda su documentación y prepara la
 
 ## Lo que tiene que tener
 
-Ficha, `Diseño base`, `Requisitos`, `Ensayos`, `Piezas`, `Hallazgos`, `No conformidades`, `Cambios de piezas`, `Plan`, `Tareas` y `Riesgos`. Las carpetas `cambios` y `reuniones` aparecen con el primer documento.
+Ficha, `Diseño base`, `Diagramas`, `Requisitos`, `Ensayos`, `Piezas`, `Hallazgos`, `No conformidades`, `Cambios de piezas`, `Plan`, `Tareas` y `Riesgos`. Las carpetas `cambios` y `reuniones` aparecen con el primer documento.
 
 ## Pasos
 
@@ -17,7 +17,9 @@ Ficha, `Diseño base`, `Requisitos`, `Ensayos`, `Piezas`, `Hallazgos`, `No confo
    - requisitos sin ensayo;
    - piezas sin precio o sin proveedor;
    - entregas sin responsable;
-   - documentos sin «Historial».
+   - diseños sin «Historial»;
+   - imágenes sin su descripción al lado;
+   - hallazgos cerrados con un cambio que no ha llegado al diseño.
 3. Enseña una tabla: documento, si está, qué le falta y quién lo puede dar.
 4. Pregunta qué se completa ahora. Lo que se pueda sacar de otros documentos, escríbelo desde su plantilla. Lo demás queda como «a definir por» y se apunta como tarea.
 

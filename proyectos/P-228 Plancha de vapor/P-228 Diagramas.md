@@ -13,6 +13,10 @@ Proyecto: [[P-228 Plancha de vapor]]
 
 Imagen inventada, para hacerse una idea. No es una foto del producto.
 
+![Despiece de plancha de vapor, hecho con IA](img/P-228-despiece.jpg)
+
+El despiece da una idea del orden de montaje. Las piezas que valen son las de [[P-228 Piezas]].
+
 ## 2. Esquema eléctrico
 
 ![Esquema eléctrico de principio](img/P-228-esquema.svg)
@@ -95,3 +99,24 @@ flowchart LR
 ```
 
 [[P-228 Requisitos]] · [[P-228 Diseño base]] · [[P-228 Piezas]] · [[P-228 Ensayos]] · [[P-228 Hallazgos]] · [[P-228 No conformidades]] · [[P-228 Cambios de piezas]]
+
+## 8. En números
+
+```mermaid
+pie showData title En qué se va el coste de las piezas (€)
+    "Cuerpo" : 3.47
+    "Mecanismo" : 3.45
+    "Control" : 6.16
+    "Potencia" : 4.66
+    "Tornillos, etiqueta y caja" : 1.03
+```
+
+Las piezas suman 18,77 € por unidad, contando la cantidad de cada una. La lista está en [[P-228 Piezas]].
+
+```mermaid
+pie showData title Cómo van los ensayos
+    "Cumple" : 75
+    "No cumple" : 7
+```
+
+Son 82 ensayos. El detalle, en [[P-228 Ensayos]].

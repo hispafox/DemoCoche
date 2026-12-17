@@ -14,7 +14,7 @@ Afecta a: [[P-301 Diseño mecánico]], secciones 1, 2 y 3
 
 ## Qué proponemos
 
-Poner una quinta rueda en el centro, debajo de la batería, con su motor, igual que las otras cuatro.
+Poner una quinta rueda en el centro, justo detrás de la batería, con su motor, igual que las otras cuatro.
 
 ![Plano de planta con la quinta rueda](../img/P-301-plano-planta-propuesta.svg)
 

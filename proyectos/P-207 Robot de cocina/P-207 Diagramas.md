@@ -13,6 +13,10 @@ Proyecto: [[P-207 Robot de cocina]]
 
 Imagen inventada, para hacerse una idea. No es una foto del producto.
 
+![Despiece de robot de cocina, hecho con IA](img/P-207-despiece.jpg)
+
+El despiece da una idea del orden de montaje. Las piezas que valen son las de [[P-207 Piezas]].
+
 ## 2. Esquema eléctrico
 
 ![Esquema eléctrico de principio](img/P-207-esquema.svg)
@@ -95,3 +99,24 @@ flowchart LR
 ```
 
 [[P-207 Requisitos]] · [[P-207 Diseño base]] · [[P-207 Piezas]] · [[P-207 Ensayos]] · [[P-207 Hallazgos]] · [[P-207 No conformidades]] · [[P-207 Cambios de piezas]]
+
+## 8. En números
+
+```mermaid
+pie showData title En qué se va el coste de las piezas (€)
+    "Cuerpo" : 35.54
+    "Mecanismo" : 49.02
+    "Control" : 69.27
+    "Potencia" : 52.48
+    "Tornillos, etiqueta y caja" : 12.87
+```
+
+Las piezas suman 219,18 € por unidad, contando la cantidad de cada una. La lista está en [[P-207 Piezas]].
+
+```mermaid
+pie showData title Cómo van los ensayos
+    "Cumple" : 109
+    "No cumple" : 5
+```
+
+Son 114 ensayos. El detalle, en [[P-207 Ensayos]].

@@ -14,6 +14,7 @@ Una pregunta se contesta con lo que hay escrito. No abre una propuesta, ni una t
 | Un valor o cómo funciona algo | `Diseño base` y los diseños de cada departamento |
 | Qué tiene que cumplir | `Requisitos` |
 | Si cumple | `Ensayos` |
+| Cómo es, cómo se monta o cómo se conecta | `Diagramas`, y el texto que acompaña a cada imagen |
 | Una pieza, un precio o un plazo | `Piezas` y la ficha en `proveedores/` |
 | Por qué es así o quién lo decidió | «Historial» del documento y la propuesta que enlaza |
 | Qué falla o qué se discute | `Hallazgos` y `No conformidades` |

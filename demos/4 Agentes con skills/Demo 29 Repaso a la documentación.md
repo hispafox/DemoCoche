@@ -30,4 +30,4 @@ Es una tarea larga que no necesita a nadie delante. Mientras trabaja, se puede s
 > [!example] Pruébalo tú
 > Pídeselo de una familia con más proyectos.
 
-← [[Demo 28 De la reunión a las tareas]] · [[Demos]] · [[Demo 30 De qué nos quejamos]] →
+← [[Demo 28 De la reunión a las tareas]] · [[Demos]] · [[Demo 30 Qué se ve en una foto]] →

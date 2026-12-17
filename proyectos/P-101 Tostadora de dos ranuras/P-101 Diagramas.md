@@ -13,6 +13,8 @@ Proyecto: [[P-101 Tostadora de dos ranuras]]
 
 ![La tostadora por dentro, hecha con IA](img/P-101-por-dentro.jpg)
 
+![Despiece de la tostadora, hecho con IA](img/P-101-despiece.jpg)
+
 Imágenes inventadas, para hacerse una idea. No son fotos del producto.
 
 ## 2. Esquema eléctrico
@@ -98,3 +100,25 @@ flowchart TD
 ```
 
 Las referencias son las de [[P-101 Diseño base]], sección 9.
+
+## 9. En números
+
+```mermaid
+pie showData title En qué se va el coste de las piezas (€)
+    "Cuerpo" : 3.06
+    "Mecanismo" : 4.24
+    "Control" : 6.14
+    "Potencia" : 4.49
+    "Tornillos, etiqueta y caja" : 1.15
+```
+
+Las piezas suman 19,08 € por unidad, contando la cantidad de cada una. La lista está en [[P-101 Piezas]].
+
+```mermaid
+pie showData title Cómo van los ensayos
+    "Cumple" : 28
+    "No cumple" : 4
+    "Pendiente" : 55
+```
+
+Son 87 ensayos. El detalle, en [[P-101 Ensayos]].

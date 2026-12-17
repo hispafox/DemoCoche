@@ -13,6 +13,10 @@ Proyecto: [[P-210 Licuadora lenta]]
 
 Imagen inventada, para hacerse una idea. No es una foto del producto.
 
+![Despiece de licuadora lenta, hecho con IA](img/P-210-despiece.jpg)
+
+El despiece da una idea del orden de montaje. Las piezas que valen son las de [[P-210 Piezas]].
+
 ## 2. Esquema eléctrico
 
 ![Esquema eléctrico de principio](img/P-210-esquema.svg)
@@ -95,3 +99,25 @@ flowchart LR
 ```
 
 [[P-210 Requisitos]] · [[P-210 Diseño base]] · [[P-210 Piezas]] · [[P-210 Ensayos]] · [[P-210 Hallazgos]] · [[P-210 No conformidades]] · [[P-210 Cambios de piezas]]
+
+## 8. En números
+
+```mermaid
+pie showData title En qué se va el coste de las piezas (€)
+    "Cuerpo" : 9.69
+    "Mecanismo" : 11.34
+    "Control" : 22.47
+    "Potencia" : 13.52
+    "Tornillos, etiqueta y caja" : 3.42
+```
+
+Las piezas suman 60,44 € por unidad, contando la cantidad de cada una. La lista está en [[P-210 Piezas]].
+
+```mermaid
+pie showData title Cómo van los ensayos
+    "Cumple" : 29
+    "No cumple" : 6
+    "Pendiente" : 46
+```
+
+Son 81 ensayos. El detalle, en [[P-210 Ensayos]].

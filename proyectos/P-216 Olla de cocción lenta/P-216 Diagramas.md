@@ -13,6 +13,10 @@ Proyecto: [[P-216 Olla de cocción lenta]]
 
 Imagen inventada, para hacerse una idea. No es una foto del producto.
 
+![Despiece de olla de cocción lenta, hecho con IA](img/P-216-despiece.jpg)
+
+El despiece da una idea del orden de montaje. Las piezas que valen son las de [[P-216 Piezas]].
+
 ## 2. Esquema eléctrico
 
 ![Esquema eléctrico de principio](img/P-216-esquema.svg)
@@ -95,3 +99,24 @@ flowchart LR
 ```
 
 [[P-216 Requisitos]] · [[P-216 Diseño base]] · [[P-216 Piezas]] · [[P-216 Ensayos]] · [[P-216 Hallazgos]] · [[P-216 No conformidades]] · [[P-216 Cambios de piezas]]
+
+## 8. En números
+
+```mermaid
+pie showData title En qué se va el coste de las piezas (€)
+    "Cuerpo" : 5.42
+    "Mecanismo" : 7.29
+    "Control" : 10.51
+    "Potencia" : 8.16
+    "Tornillos, etiqueta y caja" : 1.83
+```
+
+Las piezas suman 33,21 € por unidad, contando la cantidad de cada una. La lista está en [[P-216 Piezas]].
+
+```mermaid
+pie showData title Cómo van los ensayos
+    "Cumple" : 84
+    "No cumple" : 3
+```
+
+Son 87 ensayos. El detalle, en [[P-216 Ensayos]].

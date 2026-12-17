@@ -13,6 +13,10 @@ Proyecto: [[P-219 Envasadora al vacío]]
 
 Imagen inventada, para hacerse una idea. No es una foto del producto.
 
+![Despiece de envasadora al vacío, hecho con IA](img/P-219-despiece.jpg)
+
+El despiece da una idea del orden de montaje. Las piezas que valen son las de [[P-219 Piezas]].
+
 ## 2. Esquema eléctrico
 
 ![Esquema eléctrico de principio](img/P-219-esquema.svg)
@@ -95,3 +99,25 @@ flowchart LR
 ```
 
 [[P-219 Requisitos]] · [[P-219 Diseño base]] · [[P-219 Piezas]] · [[P-219 Ensayos]] · [[P-219 Hallazgos]] · [[P-219 No conformidades]] · [[P-219 Cambios de piezas]]
+
+## 8. En números
+
+```mermaid
+pie showData title En qué se va el coste de las piezas (€)
+    "Cuerpo" : 5.09
+    "Mecanismo" : 7.39
+    "Control" : 9.49
+    "Potencia" : 7.07
+    "Tornillos, etiqueta y caja" : 1.88
+```
+
+Las piezas suman 30,92 € por unidad, contando la cantidad de cada una. La lista está en [[P-219 Piezas]].
+
+```mermaid
+pie showData title Cómo van los ensayos
+    "Cumple" : 16
+    "No cumple" : 2
+    "Pendiente" : 58
+```
+
+Son 76 ensayos. El detalle, en [[P-219 Ensayos]].

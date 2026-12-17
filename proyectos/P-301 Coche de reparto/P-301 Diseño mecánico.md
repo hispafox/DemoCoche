@@ -11,6 +11,8 @@ Proyecto: [[P-301 Coche de reparto]]
 
 ## 1. Medidas y masas
 
+![Alzado lateral, versión 1](img/P-301-plano-alzado-v1.svg)
+
 | Dato | Valor |
 |---|---|
 | Largo × ancho × alto | 2.600 × 1.200 × 1.750 mm |
@@ -19,6 +21,8 @@ Proyecto: [[P-301 Coche de reparto]]
 | Masa a plena carga | 500 kg |
 
 ## 2. Ruedas
+
+![Plano de planta, versión 1](img/P-301-plano-planta-v1.svg)
 
 | Dato | Valor |
 |---|---|
@@ -31,13 +35,15 @@ Las cuatro ruedas son iguales y se numeran así: 1, delantera izquierda; 2, dela
 
 ## 3. Chasis
 
+![El chasis, sin carrocería. Imagen hecha con IA](img/P-301-chasis.jpg)
+
 - Es de tubo de acero soldado, con cuatro puntos de anclaje para las ruedas.
 - La batería va en el centro, debajo del suelo de carga.
 - La caja de la placa de control va detrás del asiento, con sitio para una placa de 160 × 100 mm.
 
 ## 4. Puntos abiertos
 
-- El modelo 3D está sin cerrar. Cuando haya capturas, van en la carpeta `img` del proyecto.
+- El modelo 3D está sin cerrar. Las capturas van en la carpeta `img` del proyecto, y los planos que hay están en [[P-301 Diagramas]].
 - Falta calcular el chasis con la carga mal repartida.
 
 ## Historial

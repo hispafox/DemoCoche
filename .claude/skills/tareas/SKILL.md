@@ -16,8 +16,9 @@ Las tareas de cada proyecto están en `proyectos/<código> <nombre>/<código> Ta
 ## Apuntar
 
 1. Usa el número siguiente al último del fichero. Los números no se repiten ni se reutilizan.
-2. Rellena qué hay que hacer, quién y de dónde sale. Si falta quién, pregúntalo.
-3. Si el proyecto no tiene fichero de tareas, créalo desde `plantillas/Tareas.md` y enlázalo en la ficha del proyecto.
+2. Mira si ya hay una tarea que lo cubra. Si la hay, amplíala.
+3. Rellena qué hay que hacer, quién y de dónde sale. «Quién» es un departamento o Dirección. Si hay fecha, va en el texto. Si falta quién, pregúntalo.
+4. Si el proyecto no tiene fichero de tareas, créalo desde `plantillas/Tareas.md` y enlázalo en la ficha del proyecto.
 
 ## Cerrar
 

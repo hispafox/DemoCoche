@@ -13,6 +13,10 @@ Proyecto: [[P-212 Gofrera]]
 
 Imagen inventada, para hacerse una idea. No es una foto del producto.
 
+![Despiece de gofrera, hecho con IA](img/P-212-despiece.jpg)
+
+El despiece da una idea del orden de montaje. Las piezas que valen son las de [[P-212 Piezas]].
+
 ## 2. Esquema eléctrico
 
 ![Esquema eléctrico de principio](img/P-212-esquema.svg)
@@ -95,3 +99,25 @@ flowchart LR
 ```
 
 [[P-212 Requisitos]] · [[P-212 Diseño base]] · [[P-212 Piezas]] · [[P-212 Ensayos]] · [[P-212 Hallazgos]] · [[P-212 No conformidades]] · [[P-212 Cambios de piezas]]
+
+## 8. En números
+
+```mermaid
+pie showData title En qué se va el coste de las piezas (€)
+    "Cuerpo" : 3.35
+    "Mecanismo" : 3.77
+    "Control" : 6.57
+    "Potencia" : 4.37
+    "Tornillos, etiqueta y caja" : 1.09
+```
+
+Las piezas suman 19,15 € por unidad, contando la cantidad de cada una. La lista está en [[P-212 Piezas]].
+
+```mermaid
+pie showData title Cómo van los ensayos
+    "Cumple" : 49
+    "No cumple" : 3
+    "Pendiente" : 32
+```
+
+Son 84 ensayos. El detalle, en [[P-212 Ensayos]].

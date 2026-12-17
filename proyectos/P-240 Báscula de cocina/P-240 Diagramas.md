@@ -13,6 +13,10 @@ Proyecto: [[P-240 Báscula de cocina]]
 
 Imagen inventada, para hacerse una idea. No es una foto del producto.
 
+![Despiece de báscula de cocina, hecho con IA](img/P-240-despiece.jpg)
+
+El despiece da una idea del orden de montaje. Las piezas que valen son las de [[P-240 Piezas]].
+
 ## 2. Esquema eléctrico
 
 ![Esquema eléctrico de principio](img/P-240-esquema.svg)
@@ -95,3 +99,25 @@ flowchart LR
 ```
 
 [[P-240 Requisitos]] · [[P-240 Diseño base]] · [[P-240 Piezas]] · [[P-240 Ensayos]] · [[P-240 Hallazgos]] · [[P-240 No conformidades]] · [[P-240 Cambios de piezas]]
+
+## 8. En números
+
+```mermaid
+pie showData title En qué se va el coste de las piezas (€)
+    "Cuerpo" : 1.23
+    "Mecanismo" : 1.59
+    "Control" : 2.65
+    "Potencia" : 2.11
+    "Tornillos, etiqueta y caja" : 0.54
+```
+
+Las piezas suman 8,12 € por unidad, contando la cantidad de cada una. La lista está en [[P-240 Piezas]].
+
+```mermaid
+pie showData title Cómo van los ensayos
+    "Cumple" : 44
+    "No cumple" : 4
+    "Pendiente" : 36
+```
+
+Son 84 ensayos. El detalle, en [[P-240 Ensayos]].

@@ -13,6 +13,10 @@ Proyecto: [[P-229 Centro de planchado]]
 
 Imagen inventada, para hacerse una idea. No es una foto del producto.
 
+![Despiece de centro de planchado, hecho con IA](img/P-229-despiece.jpg)
+
+El despiece da una idea del orden de montaje. Las piezas que valen son las de [[P-229 Piezas]].
+
 ## 2. Esquema eléctrico
 
 ![Esquema eléctrico de principio](img/P-229-esquema.svg)
@@ -95,3 +99,25 @@ flowchart LR
 ```
 
 [[P-229 Requisitos]] · [[P-229 Diseño base]] · [[P-229 Piezas]] · [[P-229 Ensayos]] · [[P-229 Hallazgos]] · [[P-229 No conformidades]] · [[P-229 Cambios de piezas]]
+
+## 8. En números
+
+```mermaid
+pie showData title En qué se va el coste de las piezas (€)
+    "Cuerpo" : 11.95
+    "Mecanismo" : 14.35
+    "Control" : 21.10
+    "Potencia" : 12.43
+    "Tornillos, etiqueta y caja" : 3.40
+```
+
+Las piezas suman 63,23 € por unidad, contando la cantidad de cada una. La lista está en [[P-229 Piezas]].
+
+```mermaid
+pie showData title Cómo van los ensayos
+    "Cumple" : 79
+    "No cumple" : 4
+    "Pendiente" : 9
+```
+
+Son 92 ensayos. El detalle, en [[P-229 Ensayos]].

@@ -13,6 +13,10 @@ Proyecto: [[P-227 Fregona a vapor]]
 
 Imagen inventada, para hacerse una idea. No es una foto del producto.
 
+![Despiece de fregona a vapor, hecho con IA](img/P-227-despiece.jpg)
+
+El despiece da una idea del orden de montaje. Las piezas que valen son las de [[P-227 Piezas]].
+
 ## 2. Esquema eléctrico
 
 ![Esquema eléctrico de principio](img/P-227-esquema.svg)
@@ -95,3 +99,25 @@ flowchart LR
 ```
 
 [[P-227 Requisitos]] · [[P-227 Diseño base]] · [[P-227 Piezas]] · [[P-227 Ensayos]] · [[P-227 Hallazgos]] · [[P-227 No conformidades]] · [[P-227 Cambios de piezas]]
+
+## 8. En números
+
+```mermaid
+pie showData title En qué se va el coste de las piezas (€)
+    "Cuerpo" : 6.95
+    "Mecanismo" : 10.42
+    "Control" : 13.46
+    "Potencia" : 9.11
+    "Tornillos, etiqueta y caja" : 2.22
+```
+
+Las piezas suman 42,16 € por unidad, contando la cantidad de cada una. La lista está en [[P-227 Piezas]].
+
+```mermaid
+pie showData title Cómo van los ensayos
+    "Cumple" : 43
+    "No cumple" : 8
+    "Pendiente" : 40
+```
+
+Son 91 ensayos. El detalle, en [[P-227 Ensayos]].

@@ -13,6 +13,10 @@ Proyecto: [[P-236 Deshumidificador de 12 litros]]
 
 Imagen inventada, para hacerse una idea. No es una foto del producto.
 
+![Despiece de deshumidificador de 12 litros, hecho con IA](img/P-236-despiece.jpg)
+
+El despiece da una idea del orden de montaje. Las piezas que valen son las de [[P-236 Piezas]].
+
 ## 2. Esquema eléctrico
 
 ![Esquema eléctrico de principio](img/P-236-esquema.svg)
@@ -95,3 +99,24 @@ flowchart LR
 ```
 
 [[P-236 Requisitos]] · [[P-236 Diseño base]] · [[P-236 Piezas]] · [[P-236 Ensayos]] · [[P-236 Hallazgos]] · [[P-236 No conformidades]] · [[P-236 Cambios de piezas]]
+
+## 8. En números
+
+```mermaid
+pie showData title En qué se va el coste de las piezas (€)
+    "Cuerpo" : 19.43
+    "Mecanismo" : 23.28
+    "Control" : 29.07
+    "Potencia" : 24.74
+    "Tornillos, etiqueta y caja" : 5.99
+```
+
+Las piezas suman 102,51 € por unidad, contando la cantidad de cada una. La lista está en [[P-236 Piezas]].
+
+```mermaid
+pie showData title Cómo van los ensayos
+    "Cumple" : 94
+    "No cumple" : 1
+```
+
+Son 95 ensayos. El detalle, en [[P-236 Ensayos]].

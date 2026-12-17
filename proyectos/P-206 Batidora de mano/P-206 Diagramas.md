@@ -13,6 +13,10 @@ Proyecto: [[P-206 Batidora de mano]]
 
 Imagen inventada, para hacerse una idea. No es una foto del producto.
 
+![Despiece de batidora de mano, hecho con IA](img/P-206-despiece.jpg)
+
+El despiece da una idea del orden de montaje. Las piezas que valen son las de [[P-206 Piezas]].
+
 ## 2. Esquema eléctrico
 
 ![Esquema eléctrico de principio](img/P-206-esquema.svg)
@@ -95,3 +99,25 @@ flowchart LR
 ```
 
 [[P-206 Requisitos]] · [[P-206 Diseño base]] · [[P-206 Piezas]] · [[P-206 Ensayos]] · [[P-206 Hallazgos]] · [[P-206 No conformidades]] · [[P-206 Cambios de piezas]]
+
+## 8. En números
+
+```mermaid
+pie showData title En qué se va el coste de las piezas (€)
+    "Cuerpo" : 2.71
+    "Mecanismo" : 3.67
+    "Control" : 6.19
+    "Potencia" : 3.65
+    "Tornillos, etiqueta y caja" : 0.87
+```
+
+Las piezas suman 17,09 € por unidad, contando la cantidad de cada una. La lista está en [[P-206 Piezas]].
+
+```mermaid
+pie showData title Cómo van los ensayos
+    "Cumple" : 46
+    "No cumple" : 3
+    "Pendiente" : 35
+```
+
+Son 84 ensayos. El detalle, en [[P-206 Ensayos]].

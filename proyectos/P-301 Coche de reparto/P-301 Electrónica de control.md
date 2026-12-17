@@ -30,12 +30,16 @@ flowchart LR
 
 ## 3. Placa de control
 
+![La placa, con sus cuatro salidas ocupadas](img/P-301-plano-placa-v1.svg)
+
 - Tiene cuatro salidas de motor, M1 a M4, y las cuatro están ocupadas.
 - Cada salida aguanta 15 A.
 - Mide 160 × 100 mm, lo justo para la caja que deja Mecánica.
 - Los motores, los frenos y el cuadro se hablan por un bus CAN.
 
 ## 4. Consumos
+
+![Esquema de potencia y señal, versión 2](img/P-301-esquema-v2.svg)
 
 | Qué consume | Potencia | Corriente a 48 V |
 |---|---|---|

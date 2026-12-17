@@ -13,6 +13,10 @@ Proyecto: [[P-238 Afeitadora recargable]]
 
 Imagen inventada, para hacerse una idea. No es una foto del producto.
 
+![Despiece de afeitadora recargable, hecho con IA](img/P-238-despiece.jpg)
+
+El despiece da una idea del orden de montaje. Las piezas que valen son las de [[P-238 Piezas]].
+
 ## 2. Esquema eléctrico
 
 ![Esquema eléctrico de principio](img/P-238-esquema.svg)
@@ -95,3 +99,25 @@ flowchart LR
 ```
 
 [[P-238 Requisitos]] · [[P-238 Diseño base]] · [[P-238 Piezas]] · [[P-238 Ensayos]] · [[P-238 Hallazgos]] · [[P-238 No conformidades]] · [[P-238 Cambios de piezas]]
+
+## 8. En números
+
+```mermaid
+pie showData title En qué se va el coste de las piezas (€)
+    "Cuerpo" : 3.22
+    "Mecanismo" : 4.38
+    "Control" : 7.81
+    "Potencia" : 4.93
+    "Tornillos, etiqueta y caja" : 1.06
+```
+
+Las piezas suman 21,40 € por unidad, contando la cantidad de cada una. La lista está en [[P-238 Piezas]].
+
+```mermaid
+pie showData title Cómo van los ensayos
+    "Cumple" : 62
+    "No cumple" : 7
+    "Pendiente" : 9
+```
+
+Son 78 ensayos. El detalle, en [[P-238 Ensayos]].

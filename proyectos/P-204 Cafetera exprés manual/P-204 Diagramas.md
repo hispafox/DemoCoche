@@ -13,6 +13,10 @@ Proyecto: [[P-204 Cafetera exprés manual]]
 
 Imagen inventada, para hacerse una idea. No es una foto del producto.
 
+![Despiece de cafetera exprés manual, hecho con IA](img/P-204-despiece.jpg)
+
+El despiece da una idea del orden de montaje. Las piezas que valen son las de [[P-204 Piezas]].
+
 ## 2. Esquema eléctrico
 
 ![Esquema eléctrico de principio](img/P-204-esquema.svg)
@@ -95,3 +99,24 @@ flowchart LR
 ```
 
 [[P-204 Requisitos]] · [[P-204 Diseño base]] · [[P-204 Piezas]] · [[P-204 Ensayos]] · [[P-204 Hallazgos]] · [[P-204 No conformidades]] · [[P-204 Cambios de piezas]]
+
+## 8. En números
+
+```mermaid
+pie showData title En qué se va el coste de las piezas (€)
+    "Cuerpo" : 11.42
+    "Mecanismo" : 16.34
+    "Control" : 25.70
+    "Potencia" : 13.79
+    "Tornillos, etiqueta y caja" : 3.65
+```
+
+Las piezas suman 70,90 € por unidad, contando la cantidad de cada una. La lista está en [[P-204 Piezas]].
+
+```mermaid
+pie showData title Cómo van los ensayos
+    "Cumple" : 89
+    "No cumple" : 5
+```
+
+Son 94 ensayos. El detalle, en [[P-204 Ensayos]].

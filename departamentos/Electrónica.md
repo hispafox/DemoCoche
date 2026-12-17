@@ -4,6 +4,8 @@ tipo: departamento
 
 # Electrónica
 
+![Electrónica. Imagen hecha con IA](img/electronica.jpg)
+
 ## De qué responde
 
 Alimentación, potencia, placas, cables, protecciones y componentes.
@@ -17,3 +19,11 @@ Alimentación, potencia, placas, cables, protecciones y componentes.
 ## A quién avisa
 
 A [[Software]] si cambia una entrada o una salida. A [[Calidad]] si hay que repetir un ensayo. A [[Compras]] si cambia un componente.
+
+## Su agente
+
+```
+Pregúntale a electronica qué le parece la quinta rueda del coche.
+```
+
+Cómo trabaja, en [[Agentes]].

@@ -13,6 +13,10 @@ Proyecto: [[P-237 Secador de pelo]]
 
 Imagen inventada, para hacerse una idea. No es una foto del producto.
 
+![Despiece de secador de pelo, hecho con IA](img/P-237-despiece.jpg)
+
+El despiece da una idea del orden de montaje. Las piezas que valen son las de [[P-237 Piezas]].
+
 ## 2. Esquema eléctrico
 
 ![Esquema eléctrico de principio](img/P-237-esquema.svg)
@@ -95,3 +99,24 @@ flowchart LR
 ```
 
 [[P-237 Requisitos]] · [[P-237 Diseño base]] · [[P-237 Piezas]] · [[P-237 Ensayos]] · [[P-237 Hallazgos]] · [[P-237 No conformidades]] · [[P-237 Cambios de piezas]]
+
+## 8. En números
+
+```mermaid
+pie showData title En qué se va el coste de las piezas (€)
+    "Cuerpo" : 1.36
+    "Mecanismo" : 2.37
+    "Control" : 3.48
+    "Potencia" : 2.30
+    "Tornillos, etiqueta y caja" : 0.66
+```
+
+Las piezas suman 10,17 € por unidad, contando la cantidad de cada una. La lista está en [[P-237 Piezas]].
+
+```mermaid
+pie showData title Cómo van los ensayos
+    "Cumple" : 82
+    "No cumple" : 2
+```
+
+Son 84 ensayos. El detalle, en [[P-237 Ensayos]].

@@ -4,6 +4,8 @@ tipo: departamento
 
 # Calidad
 
+![Calidad. Imagen hecha con IA](img/calidad.jpg)
+
 ## De qué responde
 
 Requisitos, ensayos, normas y seguridad.
@@ -17,3 +19,11 @@ Requisitos, ensayos, normas y seguridad.
 ## A quién avisa
 
 A quien propone el cambio, cuando choca con un requisito. La decisión la toma una persona, con su nombre y la fecha.
+
+## Su agente
+
+```
+Pregúntale a calidad qué le parece la quinta rueda del coche.
+```
+
+Cómo trabaja, en [[Agentes]].

@@ -13,6 +13,10 @@ Proyecto: [[P-202 Hervidor de agua de 1,7 litros]]
 
 Imagen inventada, para hacerse una idea. No es una foto del producto.
 
+![Despiece de hervidor de agua de 1,7 litros, hecho con IA](img/P-202-despiece.jpg)
+
+El despiece da una idea del orden de montaje. Las piezas que valen son las de [[P-202 Piezas]].
+
 ## 2. Esquema eléctrico
 
 ![Esquema eléctrico de principio](img/P-202-esquema.svg)
@@ -95,3 +99,24 @@ flowchart LR
 ```
 
 [[P-202 Requisitos]] · [[P-202 Diseño base]] · [[P-202 Piezas]] · [[P-202 Ensayos]] · [[P-202 Hallazgos]] · [[P-202 No conformidades]] · [[P-202 Cambios de piezas]]
+
+## 8. En números
+
+```mermaid
+pie showData title En qué se va el coste de las piezas (€)
+    "Cuerpo" : 2.46
+    "Mecanismo" : 3.32
+    "Control" : 5.85
+    "Potencia" : 3.48
+    "Tornillos, etiqueta y caja" : 0.77
+```
+
+Las piezas suman 15,88 € por unidad, contando la cantidad de cada una. La lista está en [[P-202 Piezas]].
+
+```mermaid
+pie showData title Cómo van los ensayos
+    "Cumple" : 103
+    "No cumple" : 4
+```
+
+Son 107 ensayos. El detalle, en [[P-202 Ensayos]].

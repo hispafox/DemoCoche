@@ -13,6 +13,10 @@ Proyecto: [[P-220 Deshidratador de alimentos]]
 
 Imagen inventada, para hacerse una idea. No es una foto del producto.
 
+![Despiece de deshidratador de alimentos, hecho con IA](img/P-220-despiece.jpg)
+
+El despiece da una idea del orden de montaje. Las piezas que valen son las de [[P-220 Piezas]].
+
 ## 2. Esquema eléctrico
 
 ![Esquema eléctrico de principio](img/P-220-esquema.svg)
@@ -95,3 +99,24 @@ flowchart LR
 ```
 
 [[P-220 Requisitos]] · [[P-220 Diseño base]] · [[P-220 Piezas]] · [[P-220 Ensayos]] · [[P-220 Hallazgos]] · [[P-220 No conformidades]] · [[P-220 Cambios de piezas]]
+
+## 8. En números
+
+```mermaid
+pie showData title En qué se va el coste de las piezas (€)
+    "Cuerpo" : 5.33
+    "Mecanismo" : 6.67
+    "Control" : 9.33
+    "Potencia" : 7.00
+    "Tornillos, etiqueta y caja" : 1.88
+```
+
+Las piezas suman 30,21 € por unidad, contando la cantidad de cada una. La lista está en [[P-220 Piezas]].
+
+```mermaid
+pie showData title Cómo van los ensayos
+    "Cumple" : 97
+    "No cumple" : 3
+```
+
+Son 100 ensayos. El detalle, en [[P-220 Ensayos]].

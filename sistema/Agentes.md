@@ -4,7 +4,9 @@ tipo: sistema
 
 # Agentes
 
-Un agente es un especialista con su encargo. Hay siete: cinco miran los cambios desde su departamento y dos trabajan para todos.
+![Chat, skills y agentes: qué es cada cosa](img/chat-skills-agentes.svg)
+
+Un agente es un especialista con su encargo. Hay ocho: cinco miran los cambios desde su departamento y tres trabajan para todos.
 
 | Agente | De qué se encarga | Skills en las que se apoya | Escribe |
 |---|---|---|---|
@@ -15,6 +17,7 @@ Un agente es un especialista con su encargo. Hay siete: cinco miran los cambios 
 | `compras` | Lo que le toca a [[Compras]]: las piezas, los proveedores y el coste | consultar | No |
 | `documentalista` | Contestar consultas que obligan a leer mucho, y mirar qué documentación falta | consultar y completar-proyecto | No |
 | `gestor` | El seguimiento: novedades, tareas, riesgos, informes y actas | novedades, tareas, riesgos, informe-semanal y acta-reunion | Tareas, riesgos, informes y actas |
+| `delineante` | Planos, esquemas, diagramas e imágenes | consultar, diagramas e imagenes | Diagramas e imágenes |
 
 Ninguno decide.
 
@@ -30,7 +33,7 @@ flowchart LR
     I --> D[Un informe]
 ```
 
-La skill dice **cómo** se hace una tarea. El agente es **quién** la hace: tiene un encargo, unos permisos y sus skills ya leídas. Por eso dos agentes pueden usar la misma skill, y `consultar` la usan seis.
+La skill dice **cómo** se hace una tarea. El agente es **quién** la hace: tiene un encargo, unos permisos y sus skills ya leídas. Por eso dos agentes pueden usar la misma skill, y `consultar` la usan siete.
 
 ## Una skill que reparte el trabajo
 

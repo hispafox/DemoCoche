@@ -13,6 +13,10 @@ Proyecto: [[P-223 Nevera para vinos de 12 botellas]]
 
 Imagen inventada, para hacerse una idea. No es una foto del producto.
 
+![Despiece de nevera para vinos de 12 botellas, hecho con IA](img/P-223-despiece.jpg)
+
+El despiece da una idea del orden de montaje. Las piezas que valen son las de [[P-223 Piezas]].
+
 ## 2. Esquema eléctrico
 
 ![Esquema eléctrico de principio](img/P-223-esquema.svg)
@@ -95,3 +99,25 @@ flowchart LR
 ```
 
 [[P-223 Requisitos]] · [[P-223 Diseño base]] · [[P-223 Piezas]] · [[P-223 Ensayos]] · [[P-223 Hallazgos]] · [[P-223 No conformidades]] · [[P-223 Cambios de piezas]]
+
+## 8. En números
+
+```mermaid
+pie showData title En qué se va el coste de las piezas (€)
+    "Cuerpo" : 15.24
+    "Mecanismo" : 22.88
+    "Control" : 35.39
+    "Potencia" : 20.56
+    "Tornillos, etiqueta y caja" : 5.35
+```
+
+Las piezas suman 99,42 € por unidad, contando la cantidad de cada una. La lista está en [[P-223 Piezas]].
+
+```mermaid
+pie showData title Cómo van los ensayos
+    "Cumple" : 24
+    "No cumple" : 2
+    "Pendiente" : 59
+```
+
+Son 85 ensayos. El detalle, en [[P-223 Ensayos]].

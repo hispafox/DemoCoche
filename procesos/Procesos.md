@@ -4,7 +4,7 @@ tipo: procesos
 
 # Procesos
 
-Siete maneras de trabajar, y cómo se pasa de una a otra.
+Ocho maneras de trabajar, y cómo se pasa de una a otra.
 
 ```mermaid
 flowchart TD
@@ -16,6 +16,7 @@ flowchart TD
     X --> S
     X --> W[Entregar un documento]
     S --> R
+    I[Trabajar con imágenes] --> X
 ```
 
 | Proceso | Para qué |
@@ -27,3 +28,4 @@ flowchart TD
 | [[Meter un documento]] | Que todo lo que llega acabe en el mismo sitio y con la misma forma. |
 | [[Entregar un documento]] | Que lo que sale fuera sea la última versión y tenga la forma de la casa. |
 | [[Empezar un proyecto]] | Que todos los proyectos nazcan con los mismos documentos. |
+| [[Trabajar con imágenes]] | Que una captura de Mecánica le sirva también a quien no tiene su programa de 3D. |

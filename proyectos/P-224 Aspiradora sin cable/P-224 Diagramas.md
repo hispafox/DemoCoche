@@ -13,6 +13,10 @@ Proyecto: [[P-224 Aspiradora sin cable]]
 
 Imagen inventada, para hacerse una idea. No es una foto del producto.
 
+![Despiece de aspiradora sin cable, hecho con IA](img/P-224-despiece.jpg)
+
+El despiece da una idea del orden de montaje. Las piezas que valen son las de [[P-224 Piezas]].
+
 ## 2. Esquema eléctrico
 
 ![Esquema eléctrico de principio](img/P-224-esquema.svg)
@@ -95,3 +99,24 @@ flowchart LR
 ```
 
 [[P-224 Requisitos]] · [[P-224 Diseño base]] · [[P-224 Piezas]] · [[P-224 Ensayos]] · [[P-224 Hallazgos]] · [[P-224 No conformidades]] · [[P-224 Cambios de piezas]]
+
+## 8. En números
+
+```mermaid
+pie showData title En qué se va el coste de las piezas (€)
+    "Cuerpo" : 14.51
+    "Mecanismo" : 17.36
+    "Control" : 27.33
+    "Potencia" : 19.69
+    "Tornillos, etiqueta y caja" : 4.24
+```
+
+Las piezas suman 83,13 € por unidad, contando la cantidad de cada una. La lista está en [[P-224 Piezas]].
+
+```mermaid
+pie showData title Cómo van los ensayos
+    "Cumple" : 100
+    "No cumple" : 4
+```
+
+Son 104 ensayos. El detalle, en [[P-224 Ensayos]].

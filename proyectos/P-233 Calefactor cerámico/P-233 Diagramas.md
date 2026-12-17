@@ -13,6 +13,10 @@ Proyecto: [[P-233 Calefactor cerámico]]
 
 Imagen inventada, para hacerse una idea. No es una foto del producto.
 
+![Despiece de calefactor cerámico, hecho con IA](img/P-233-despiece.jpg)
+
+El despiece da una idea del orden de montaje. Las piezas que valen son las de [[P-233 Piezas]].
+
 ## 2. Esquema eléctrico
 
 ![Esquema eléctrico de principio](img/P-233-esquema.svg)
@@ -95,3 +99,25 @@ flowchart LR
 ```
 
 [[P-233 Requisitos]] · [[P-233 Diseño base]] · [[P-233 Piezas]] · [[P-233 Ensayos]] · [[P-233 Hallazgos]] · [[P-233 No conformidades]] · [[P-233 Cambios de piezas]]
+
+## 8. En números
+
+```mermaid
+pie showData title En qué se va el coste de las piezas (€)
+    "Cuerpo" : 2.87
+    "Mecanismo" : 3.58
+    "Control" : 5.56
+    "Potencia" : 3.76
+    "Tornillos, etiqueta y caja" : 0.82
+```
+
+Las piezas suman 16,59 € por unidad, contando la cantidad de cada una. La lista está en [[P-233 Piezas]].
+
+```mermaid
+pie showData title Cómo van los ensayos
+    "Cumple" : 59
+    "No cumple" : 2
+    "Pendiente" : 27
+```
+
+Son 88 ensayos. El detalle, en [[P-233 Ensayos]].

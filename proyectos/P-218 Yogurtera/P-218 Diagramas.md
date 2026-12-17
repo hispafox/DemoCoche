@@ -13,6 +13,10 @@ Proyecto: [[P-218 Yogurtera]]
 
 Imagen inventada, para hacerse una idea. No es una foto del producto.
 
+![Despiece de yogurtera, hecho con IA](img/P-218-despiece.jpg)
+
+El despiece da una idea del orden de montaje. Las piezas que valen son las de [[P-218 Piezas]].
+
 ## 2. Esquema eléctrico
 
 ![Esquema eléctrico de principio](img/P-218-esquema.svg)
@@ -95,3 +99,25 @@ flowchart LR
 ```
 
 [[P-218 Requisitos]] · [[P-218 Diseño base]] · [[P-218 Piezas]] · [[P-218 Ensayos]] · [[P-218 Hallazgos]] · [[P-218 No conformidades]] · [[P-218 Cambios de piezas]]
+
+## 8. En números
+
+```mermaid
+pie showData title En qué se va el coste de las piezas (€)
+    "Cuerpo" : 2.58
+    "Mecanismo" : 3.23
+    "Control" : 5.45
+    "Potencia" : 3.99
+    "Tornillos, etiqueta y caja" : 0.82
+```
+
+Las piezas suman 16,07 € por unidad, contando la cantidad de cada una. La lista está en [[P-218 Piezas]].
+
+```mermaid
+pie showData title Cómo van los ensayos
+    "Cumple" : 72
+    "No cumple" : 15
+    "Pendiente" : 19
+```
+
+Son 106 ensayos. El detalle, en [[P-218 Ensayos]].

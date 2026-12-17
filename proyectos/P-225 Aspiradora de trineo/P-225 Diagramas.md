@@ -13,6 +13,10 @@ Proyecto: [[P-225 Aspiradora de trineo]]
 
 Imagen inventada, para hacerse una idea. No es una foto del producto.
 
+![Despiece de aspiradora de trineo, hecho con IA](img/P-225-despiece.jpg)
+
+El despiece da una idea del orden de montaje. Las piezas que valen son las de [[P-225 Piezas]].
+
 ## 2. Esquema eléctrico
 
 ![Esquema eléctrico de principio](img/P-225-esquema.svg)
@@ -95,3 +99,24 @@ flowchart LR
 ```
 
 [[P-225 Requisitos]] · [[P-225 Diseño base]] · [[P-225 Piezas]] · [[P-225 Ensayos]] · [[P-225 Hallazgos]] · [[P-225 No conformidades]] · [[P-225 Cambios de piezas]]
+
+## 8. En números
+
+```mermaid
+pie showData title En qué se va el coste de las piezas (€)
+    "Cuerpo" : 12.51
+    "Mecanismo" : 15.03
+    "Control" : 22.90
+    "Potencia" : 12.45
+    "Tornillos, etiqueta y caja" : 3.96
+```
+
+Las piezas suman 66,85 € por unidad, contando la cantidad de cada una. La lista está en [[P-225 Piezas]].
+
+```mermaid
+pie showData title Cómo van los ensayos
+    "Cumple" : 95
+    "No cumple" : 7
+```
+
+Son 102 ensayos. El detalle, en [[P-225 Ensayos]].

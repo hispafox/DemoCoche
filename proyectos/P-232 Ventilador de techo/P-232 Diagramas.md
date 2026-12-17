@@ -13,6 +13,10 @@ Proyecto: [[P-232 Ventilador de techo]]
 
 Imagen inventada, para hacerse una idea. No es una foto del producto.
 
+![Despiece de ventilador de techo, hecho con IA](img/P-232-despiece.jpg)
+
+El despiece da una idea del orden de montaje. Las piezas que valen son las de [[P-232 Piezas]].
+
 ## 2. Esquema eléctrico
 
 ![Esquema eléctrico de principio](img/P-232-esquema.svg)
@@ -95,3 +99,25 @@ flowchart LR
 ```
 
 [[P-232 Requisitos]] · [[P-232 Diseño base]] · [[P-232 Piezas]] · [[P-232 Ensayos]] · [[P-232 Hallazgos]] · [[P-232 No conformidades]] · [[P-232 Cambios de piezas]]
+
+## 8. En números
+
+```mermaid
+pie showData title En qué se va el coste de las piezas (€)
+    "Cuerpo" : 8.45
+    "Mecanismo" : 10.86
+    "Control" : 17.25
+    "Potencia" : 11.81
+    "Tornillos, etiqueta y caja" : 3.08
+```
+
+Las piezas suman 51,45 € por unidad, contando la cantidad de cada una. La lista está en [[P-232 Piezas]].
+
+```mermaid
+pie showData title Cómo van los ensayos
+    "Cumple" : 51
+    "No cumple" : 4
+    "Pendiente" : 27
+```
+
+Son 82 ensayos. El detalle, en [[P-232 Ensayos]].
