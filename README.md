@@ -23,6 +23,6 @@ Abre la carpeta en Obsidian y entra en `Inicio`. Para trabajar con Claude, abre 
 | `sistema/` | Cómo funciona, las skills, los agentes y cómo se usa |
 | `.claude/` | Quince skills y ocho agentes |
 
-El guion de las dos sesiones está en `Guion.md`.
+El guion de las dos sesiones está en `Guion.md`. Para montar un vault como este a partir de una carpeta vacía, sigue `Montarlo desde cero.md`.
 
 Los diseños son material de formación. Antes de fabricar nada, los revisa una persona cualificada. Las fotos están hechas con IA.

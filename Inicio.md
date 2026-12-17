@@ -27,6 +27,7 @@ Aquí está lo que el equipo sabe de sus proyectos: los documentos que valen, lo
 - [[P-301 Diagramas]]: planos, esquemas y fotos del coche.
 - [[Demos]]: 50 demos cortas, agrupadas por lo que hace falta para hacerlas.
 - [[Guion]]: las dos sesiones.
+- [[Montarlo desde cero]]: quince pasos para hacer un vault como este a partir de una carpeta vacía.
 
 ## Propuestas por decidir
 
