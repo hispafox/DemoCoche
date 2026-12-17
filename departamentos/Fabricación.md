@@ -4,6 +4,8 @@ tipo: departamento
 
 # Fabricación
 
+![Fabricación. Imagen hecha con IA](img/fabricacion.jpg)
+
 ## De qué responde
 
 Las órdenes de fabricación, los pasos y los tiempos de montaje, y el control final de cada unidad.
