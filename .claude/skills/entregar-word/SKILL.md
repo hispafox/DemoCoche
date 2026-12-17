@@ -12,11 +12,11 @@ description: Saca en Word un documento del vault, listo para entregar. Úsala cu
 3. Crea `entregables/<nombre>-v<versión>.docx`. Con `pandoc`, desde la carpeta del proyecto, para que encuentre las imágenes:
 
    ```
-   pandoc "<documento>.md" -f gfm+yaml_metadata_block -o "../../entregables/<nombre>-v<versión>.docx" --reference-doc="../../material/CLING-diseno-base.docx"
+   pandoc "<documento>.md" -f gfm+yaml_metadata_block+wikilinks_title_after_pipe --lua-filter="../../.claude/skills/entregar-word/enlaces.lua" -o "../../entregables/<nombre>-v<versión>.docx" --reference-doc="../../material/CLING-diseno-base.docx"
    ```
 
    `--reference-doc` copia el estilo de un Word de la casa. Sirve cualquier otro. Si no hay `pandoc`, crea el Word con lo que tengas.
-4. Los enlaces `[[así]]` se quedan en texto normal. Los diagramas de Mermaid no pasan al Word: cámbialos por una imagen o dilo.
+4. El filtro `enlaces.lua` deja en texto normal los enlaces `[[así]]`. Los diagramas de Mermaid no pasan al Word: cámbialos por una imagen o dilo.
 5. Abre el resultado y comprueba títulos, tablas e imágenes.
 
 ## Reglas
