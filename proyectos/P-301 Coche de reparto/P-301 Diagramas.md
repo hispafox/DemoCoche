@@ -65,7 +65,7 @@ El límite es de 140 kg por rueda (P-301-R03). El reparto igual es una cuenta: e
 
 ```mermaid
 stateDiagram-v2
-    [*] --> Comprobacion: girar la llave
+    [*] --> Comprobacion: encender desde el cuadro
     Comprobacion --> Listo: los cuatro motores contestan
     Comprobacion --> Parado: falta alguno
     Listo --> Marcha: pisar el pedal
@@ -73,9 +73,12 @@ stateDiagram-v2
     Patinaje --> Marcha: se iguala
     Marcha --> Listo: soltar el pedal
     Marcha --> Parado: un motor no contesta
-    Parado --> Comprobacion: volver a girar la llave
+    Marcha --> Parado: se pierde la señal del pedal
+    Parado --> Comprobacion: apagar y encender
     state "Comprobación" as Comprobacion
 ```
+
+Sale de [[P-301 Software de control]], secciones 1, 4 y 5.
 
 ## 10. Una rueda patina
 

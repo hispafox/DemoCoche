@@ -82,7 +82,7 @@ Soy de Electrónica. Mecánica propone una quinta rueda en el coche. ¿Qué me s
 
 Para cerrar esta parte, los cuatro números en un dibujo:
 
-![De cuatro a cinco ruedas: qué le pasa a cada uno](proyectos/P-301%20Coche%20de%20reparto/img/P-301-infografia-quinta-rueda.svg)
+![[P-301-infografia-quinta-rueda.svg]]
 
 Es la demo [[Demo 04 Preguntar desde tu departamento]].
 

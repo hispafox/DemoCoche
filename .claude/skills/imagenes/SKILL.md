@@ -10,7 +10,7 @@ Una captura que nadie describe solo la entiende quien la hizo. Aquí se guarda c
 ## Guardar
 
 1. Averigua de qué proyecto es, de qué departamento y de qué versión. Pregunta lo que falte.
-2. Guárdala en `proyectos/<proyecto>/img/` con este nombre: `<código>-<qué es>-v<versión>.png`. Sin espacios ni acentos: `P-301-chasis-v2.png`.
+2. Guárdala en `proyectos/<proyecto>/img/` con este nombre: `<código>-<qué es>-v<versión>`, con la misma extensión que traía. Sin espacios ni acentos: `P-301-chasis-v2.jpg`.
 3. Mírala y escribe su texto: qué es, desde dónde está vista, qué piezas se reconocen y qué medidas o rótulos se leen.
 4. Ponla en `<código> Diagramas.md`, en su apartado, con el texto debajo.
 

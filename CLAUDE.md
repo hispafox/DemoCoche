@@ -35,7 +35,7 @@ El detalle está en la skill `consultar`. Lo que no cambia nunca:
 
 ## Cómo se escribe
 
-- Los documentos de un proyecto cambian solo con una propuesta aprobada, con la skill `aplicar-cambio`. `Tareas` se puede tocar con la skill `tareas`.
+- Los documentos de un proyecto cambian solo con una propuesta aprobada, con la skill `aplicar-cambio`. `Tareas`, `Riesgos` y `Diagramas` se ponen al día con sus skills, porque recogen lo que ya está escrito en los demás.
 - Aprobar y rechazar es cosa de una persona. Claude recomienda.
 - Cada documento nuevo sale de su plantilla y lleva el código del proyecto delante: `P-301 Quinta rueda.md`.
 - Los documentos se enlazan con `[[nombre]]`.

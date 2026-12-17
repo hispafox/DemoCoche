@@ -20,6 +20,8 @@ Poner una quinta rueda en el centro, justo detrás de la batería, con su motor,
 
 ![El coche por debajo, con la quinta rueda](../img/P-301-por-debajo-5-ruedas.jpg)
 
+Las fotos están hechas con IA. La otra, con cuatro ruedas, está en [[P-301 Diagramas]].
+
 ## Por qué
 
 A plena carga, el suelo de la zona central cede. Con un apoyo más, aguanta.
