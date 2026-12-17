@@ -192,7 +192,7 @@ def proveedores(ps):
         texto = apartado(texto, "Todas las piezas", "| Referencia | Pieza | Plazo (días) | En almacén | Crítica |\n|---|---|---|---|---|\n" + "".join(
             f"| {x['Referencia']} | {x['Pieza']} | {x['Plazo (días)']} | {x['En almacén']} | {x['Crítica']} |\n" for _, x in suyas) if suyas else VACIOS[1])
         if texto != antes:
-            f.write_text(texto, encoding="utf-8")
+            f.write_text(texto, encoding="utf-8", newline="\n")
             cambiadas.append(nombre)
     return cambiadas
 
@@ -217,8 +217,10 @@ def familias(ps):
             if c not in [p["cod"] for p in suyos]:
                 avisos.append(f"{c}: está en la tabla de «{nombre}», y su ficha dice otra familia")
         texto = re.sub(r"(?m)^proyectos:.*$", f"proyectos: {len(suyos)}", texto, count=1)
+        if not suyos:
+            avisos.append(f"{nombre}: es una familia sin ningún proyecto")
         if texto != leer(f):
-            f.write_text(texto, encoding="utf-8")
+            f.write_text(texto, encoding="utf-8", newline="\n")
 
 
 def departamentos():
@@ -366,7 +368,7 @@ Proyecto: [[{p['carpeta']}]] · A {dia(hoy)}
     if p["reuniones"]:
         s += "\n## La última reunión\n\n" + f"[[{p['reuniones'][-1]['nombre']}]]: {p['reuniones'][-1]['tema'][0].lower() + p['reuniones'][-1]['tema'][1:]}.\n"
     s += "\n---\n\nEsta página la hace la skill [[Skill panel|panel]] con los documentos del proyecto. No se cambia a mano.\n"
-    (VAULT / "proyectos" / p["carpeta"] / f"{cod} Estado.md").write_text(s, encoding="utf-8")
+    (VAULT / "proyectos" / p["carpeta"] / f"{cod} Estado.md").write_text(s, encoding="utf-8", newline="\n")
 
 
 def gestion(ps, n, hoy):
@@ -451,14 +453,14 @@ Pon al día el panel.
 
 Lo hace la skill [[Skill panel|panel]], leyendo los documentos. Esta página no se cambia a mano.
 """
-    (VAULT / "Gestión.md").write_text(s, encoding="utf-8")
+    (VAULT / "Gestión.md").write_text(s, encoding="utf-8", newline="\n")
     orden = lambda t: (0 if t["estado"] == "En curso" else 2 if t["estado"].startswith("Espera") else 1)
     s = f"---\ntipo: gestion\nfecha: {hoy}\n---\n\n# Tareas de todos\n\n{len(vivas)} tareas sin hacer de {len(ps)} proyectos, a {dia(hoy)}. Primero, las que están en curso. Se apuntan y se cierran en el documento de cada proyecto, y esta lista la rehace la skill [[Skill panel|panel]].\n"
     for d in sorted({t["quien"] for t in vivas}, key=lambda d: DEPARTAMENTOS.index(d) if d in DEPARTAMENTOS else 99):
         filas = sorted(((p, t) for p in ps for t in p["tareas"] if t["quien"] == d and t["estado"] != "Hecha"), key=lambda x: orden(x[1]))
         s += f"\n## {d}\n\n{len(filas)} {'tarea' if len(filas) == 1 else 'tareas'}.\n\n| Proyecto | N.º | Qué hay que hacer | De dónde sale | Estado |\n|---|---|---|---|---|\n"
         s += "".join(f"| [[{p['cod']} Tareas\\|{p['cod']} {p['nombre']}]] | {t['n']} | {t['que']} | {t['sale']} | {t['estado']} |\n" for p, t in filas)
-    (VAULT / "Tareas de todos.md").write_text(s, encoding="utf-8")
+    (VAULT / "Tareas de todos.md").write_text(s, encoding="utf-8", newline="\n")
 
 
 def main():
@@ -479,7 +481,7 @@ def main():
              "cuentas": n, "proyectos": ps, **sistema()}
     texto = json.dumps(datos, ensure_ascii=False, separators=(",", ":")).replace("<", "\\u003c")
     pagina = leer(AQUI / "plantilla.html").replace("/*ESTILO*/", leer(AQUI / "panel.css")).replace("/*PROGRAMA*/", leer(AQUI / "panel.js"))
-    salida.write_text(pagina.replace("/*DATOS*/", texto), encoding="utf-8")
+    salida.write_text(pagina.replace("/*DATOS*/", texto), encoding="utf-8", newline="\n")
     gestion(ps, n, hoy)
     for p in ps:
         estado(p, hoy)

@@ -64,7 +64,7 @@ Este es el texto de `.claude/skills/panel/SKILL.md`, que Obsidian no enseña por
    Si `python` no responde, prueba con `py` o con `python3`. No necesita instalar nada más. Usa la fecha de hoy; para ver otro día, añade `--fecha AAAA-MM-DD`.
 2. Lee lo que escribe: los proyectos, las entregas, las tareas y las órdenes que ha contado, y los avisos.
 3. Cuenta qué ha cambiado desde la última vez. El programa lo dice comparando con el panel anterior.
-4. Si hay avisos, enséñalos: son documentos que no ha podido leer, entregas que faltan en un plan, proveedores sin ficha, proyectos fuera de su familia o departamentos sin agente.
+4. Si hay avisos, enséñalos: son documentos que no ha podido leer, entregas que faltan en un plan, proveedores sin ficha, proyectos fuera de su familia, familias vacías o departamentos sin agente.
 5. Di que se abre con doble clic en `Panel.html`, y que si ya estaba abierto basta con recargarlo.
 
 ### Si no hay Python

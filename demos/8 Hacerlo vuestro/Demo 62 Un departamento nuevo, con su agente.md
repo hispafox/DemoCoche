@@ -14,21 +14,21 @@ Un departamento más, con su sitio en las revisiones.
 ## Se pide
 
 ```
-Crea el departamento de Logística y su agente, igual que los otros seis. Responde del embalaje, el almacén y el transporte.
+Crea el departamento de Logística. Responde del embalaje, el almacén y el transporte.
 ```
 
 ```
-Pregúntale qué le parece la batería de 120 Ah del coche.
+Pregúntale al agente de logística qué le parece la batería de 120 Ah del coche.
 ```
 
 ## Tiene que salir
 
-- El documento en `departamentos/` y el agente en `.claude/agents/`.
-- Una opinión desde el transporte y el almacén, y los datos que le faltan.
+- La ficha en `departamentos/` y el agente en `.claude/agents/`. Lo que mira lo propone Claude, y lo dice.
+- El agente contesta que le falta un dato: el peso y el bulto de la batería nueva. Los documentos del coche no hablan de embalaje, de almacén ni de transporte.
 
 ## Para contar
 
-Un agente es un documento de una página: de qué responde, qué mira y cómo contesta.
+La segunda petición se hace en una conversación nueva, porque los agentes se cargan al empezar. Un agente es un documento de una página: de qué responde, qué mira y cómo contesta.
 
 > [!example] Pruébalo tú
 > Crea el agente de tu departamento de verdad, sin datos reales.
