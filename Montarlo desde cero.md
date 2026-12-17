@@ -300,7 +300,7 @@ Cada línea es una skill. Haz solo las que vayas a usar esta semana:
 | `acta-reunion` | Convertir unas notas en decisiones, tareas, cambios que se piden y dudas. El acta va en `reuniones`, dentro del proyecto, y las tareas, a su lista cuando la das por buena |
 | `importar-documento` | Lo mismo del paso 4, para cualquier Word, PDF o Excel que llegue |
 | `entregar-word` | Sacar un documento en Word, con sus tablas y sus imágenes, en la carpeta `entregables` |
-| `riesgos` | Buscar en el plan, las piezas y los ensayos qué puede salir mal |
+| `riesgos` | Buscar en el plan, las piezas y los ensayos qué puede salir mal, y apuntarlo en `<código> Riesgos` con su probabilidad y su impacto, si le dices que sí |
 | `informe-semanal` | Lo que hay que decidir, lo que se retrasa y, en una línea, lo que va bien |
 | `completar-proyecto` | Decir qué documentación le falta a un proyecto |
 
