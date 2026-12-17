@@ -80,6 +80,10 @@ Soy de Electrónica. Mecánica propone una quinta rueda en el coche. ¿Qué me s
 | Calidad | El coche pasa de 320 a 334 kg en vacío, y el cliente puso el límite en 330 kg. Hay que repetir la frenada, que ya iba justa, y la autonomía |
 | Compras | Un motor y una rueda más. Las piezas con precio suman 4.992,30 € sin los motores, que están sin oferta, y el tope es de 6.500 € |
 
+Para cerrar esta parte, los cuatro números en un dibujo:
+
+![De cuatro a cinco ruedas: qué le pasa a cada uno](proyectos/P-301%20Coche%20de%20reparto/img/P-301-infografia-quinta-rueda.svg)
+
 Es la demo [[Demo 04 Preguntar desde tu departamento]].
 
 Mecánica solo quería que el suelo no cediera. El choque con el cliente aparece al preguntar.
