@@ -13,6 +13,9 @@ criticas_sin_existencias: 0
 | Plazo (días) | |
 | Pedido mínimo | |
 | Forma de pago | |
+| Portes | |
+| Garantía | |
+| Hasta cuándo vale la oferta | |
 | De dónde salen los datos | |
 
 ## A qué proyectos sirve
