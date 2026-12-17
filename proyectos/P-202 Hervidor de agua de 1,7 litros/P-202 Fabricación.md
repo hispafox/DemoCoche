@@ -97,7 +97,7 @@ Se hace en todas las unidades, antes de la caja.
 
 ## 6. Lo que ya ha fallado
 
-9 no conformidades vistas en recepción o en montaje, que han costado 4.463,63 €. La causa que más sale es «pieza recibida fuera de tolerancia», 2 veces.
+9 no conformidades vistas en recepción o en montaje, que han costado 4.463,63 €. Las causas que más salen son «pieza recibida fuera de tolerancia» y «equipo de medida sin calibrar», 2 veces cada una.
 
 | No conformidad | Pieza | Dónde se vio | Causa | Unidades | Estado |
 |---|---|---|---|---|---|

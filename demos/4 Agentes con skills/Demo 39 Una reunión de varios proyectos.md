@@ -20,8 +20,8 @@ Pídele al gestor el acta de demos/ficheros/Transcripción seguimiento semanal.t
 ## Tiene que salir
 
 - Lo de la cafetera de cápsulas y lo de la batidora de vaso, separado.
-- Cuatro tareas: de Calidad, de Compras, de Electrónica y de Software.
-- La carcasa sin tornillos queda como cambio que Mecánica tiene que proponer.
+- Cinco tareas: de Calidad, de Compras, de Electrónica, de Software y de Mecánica, que tiene que escribir su propuesta.
+- La carcasa sin tornillos, como cambio que se pide. Nadie la ha aprobado.
 - El cambio de proveedor de relés, sin tratar.
 
 ## Para contar

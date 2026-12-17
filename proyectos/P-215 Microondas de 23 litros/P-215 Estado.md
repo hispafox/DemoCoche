@@ -12,7 +12,7 @@ tareas_sin_hacer: 7
 
 Proyecto: [[P-215 Microondas de 23 litros]] · A 17-12-2026
 
-Está en **Producción** y lleva 3 de 7 entregas. Ninguna va tarde. La fase de la ficha va por delante de lo que dicen los documentos.
+Está en **Producción** y lleva 3 de 7 entregas. Ninguna va tarde. A los documentos les falta algo para estar en Producción.
 
 ## Cómo va
 
@@ -49,7 +49,11 @@ Está en **Producción** y lleva 3 de 7 entregas. Ninguna va tarde. La fase de l
 
 - Orden OF-215-01, primera serie: sin poder empezar.
 
-Las tareas, una a una, en [[P-215 Tareas]].
+Las tareas, una a una, en [[P-215 Tareas]]. Para estar en Producción, como dice su ficha, le falta:
+
+- Sin entregar: prototipo montado, informe de ensayos y expediente técnico.
+- Muestras que no cumplen: 3.
+- Hallazgos que bloquean: 1.
 
 ## Lo que puede salir mal
 

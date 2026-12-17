@@ -12,7 +12,7 @@ tareas_sin_hacer: 10
 
 Proyecto: [[P-218 Yogurtera]] · A 17-12-2026
 
-Está en **Validación** y lleva 2 de 7 entregas. Una va tarde. La fase de la ficha va por delante de lo que dicen los documentos.
+Está en **Validación** y lleva 2 de 7 entregas. Una va tarde. A los documentos les falta algo para estar en Validación.
 
 ## Cómo va
 
@@ -46,7 +46,11 @@ Está en **Validación** y lleva 2 de 7 entregas. Una va tarde. La fase de la fi
 | Expediente técnico | 04-02-2027 | Software | Pendiente |
 | Primera serie | 01-05-2027 | Software | Pendiente |
 
-Las tareas, una a una, en [[P-218 Tareas]]. Para pasar a Producción le falta:
+Las tareas, una a una, en [[P-218 Tareas]]. Para estar en Validación, como dice su ficha, le falta:
+
+- Sin entregar: requisitos aprobados y prototipo montado.
+
+Para pasar a Producción le falta:
 
 - Sin entregar: requisitos aprobados, prototipo montado, informe de ensayos y expediente técnico.
 - Ensayos pendientes: 19.

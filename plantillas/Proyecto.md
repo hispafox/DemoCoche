@@ -1,7 +1,7 @@
 ---
 tipo: proyecto
 proyecto:
-fase: Diseño
+fase: Idea
 inicio:
 entrega:
 coste_objetivo:

@@ -59,7 +59,7 @@ Este es el texto de `.claude/skills/aplicar-cambio/SKILL.md`, que Obsidian no en
 
 Hace falta una decisión con nombre. Si quien habla aprueba o rechaza en este momento, vale. Bastan un nombre y un departamento. Si no está claro quién decide, pregúntalo y para.
 
-Mira también si la propuesta tiene el apartado `## Revisión`. Si no lo tiene, avisa de que nadie la ha revisado y ofrece la skill `revisar-propuestas`. Si la persona quiere seguir, sigue, y deja escrito en la decisión que se aprobó sin revisar.
+Mira también si la propuesta tiene el apartado `## Revisión`, tanto si la aprueban como si la rechazan. Si no lo tiene, avisa de que nadie la ha revisado y ofrece la skill `revisar-propuestas`. Si la persona quiere seguir, sigue, y deja escrito en la decisión que se aprobó sin revisar.
 
 ### Si se rechaza
 

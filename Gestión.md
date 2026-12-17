@@ -15,7 +15,7 @@ Todos los proyectos juntos, a 17-12-2026. Para verlo con gráficos y filtros, ab
 | Tareas sin hacer | 418 |
 | Propuestas por decidir | 8 |
 | Órdenes sin terminar | 17 |
-| Proyectos con la fase por delante del plan | 40 |
+| Proyectos en una fase que no cuadra | 40 |
 
 ## Dónde está cada cosa
 
@@ -48,7 +48,7 @@ Qué hace falta para entrar en cada una, en [[Pasar de fase]].
 
 ![[Proyectos.base#Por fase]]
 
-### Fases que no cuadran con el plan
+### Fases que no cuadran
 
 En 40 de 47 proyectos, la ficha dice una fase y a los documentos les falta algo para estar en ella. O se adelantó la fase, o nadie ha marcado las entregas.
 

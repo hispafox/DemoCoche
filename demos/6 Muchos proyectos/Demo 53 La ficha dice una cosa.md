@@ -14,13 +14,14 @@ Quince proyectos dicen que están en Producción. A todos les falta algo para es
 ## Se pide
 
 ```
-¿Qué proyectos están en una fase que no les corresponde? Dame los cinco peores y por qué.
+¿Qué proyectos están en una fase que no les corresponde? Dame los cinco con más entregas sin hacer y por qué.
 ```
 
 ## Tiene que salir
 
 - La cuenta: 40 de 47.
-- Entre los peores, la cafetera de cápsulas: en Producción, sin una sola entrega hecha y con 12 ensayos que no cumplen.
+- La primera, la cafetera de cápsulas: en Producción, sin una sola entrega hecha y con 12 ensayos que no cumplen.
+- Detrás, con cinco entregas pendientes antes de la primera serie: el hervidor, el exprimidor, la aspiradora sin cable y la plancha de vapor.
 - Dos explicaciones posibles: la fase se adelantó o nadie marcó las entregas.
 
 ## Para contar

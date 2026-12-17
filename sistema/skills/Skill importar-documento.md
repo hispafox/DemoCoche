@@ -61,7 +61,7 @@ Este es el texto de `.claude/skills/importar-documento/SKILL.md`, que Obsidian n
    - Excel: una tabla por hoja, en un documento por hoja. Si una hoja mezcla proyectos, un documento por proyecto.
    - Si no hay ninguna herramienta, lee el original y escribe el Markdown tú.
 4. Las imágenes se tratan con la skill `imagenes`: van a la carpeta `img`, con su nombre y su descripción, y se enlazan en su sitio.
-5. Ponle la cabecera de `plantillas/Documento.md`, con `original: material/<fichero>` y `version: 1`, y la tabla «Historial» al final.
+5. Ponle la cabecera de `plantillas/Documento.md`, con `original: material/<fichero>`, `version: 1` y la tabla «Historial» al final. Cambia `tipo` por lo que sea el documento: diseño, ofertas, hoja de datos…
 6. Enlázalo en la ficha del proyecto.
 
 ### Comprueba la conversión

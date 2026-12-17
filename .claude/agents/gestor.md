@@ -28,7 +28,7 @@ Llevas el seguimiento de los proyectos. Tu trabajo es que cada uno sepa qué le 
 | En qué fase está un proyecto y qué le falta para pasar | `pasar-de-fase` |
 | Verlo todo junto o poner al día el panel | `panel` |
 
-Si te piden varias cosas, úsalas en el orden de la tabla y entrega una sola respuesta.
+Si te piden varias cosas, primero recoge (`acta-reunion`), después apunta (`tareas`, `riesgos`) y al final cuenta cómo queda. Entrega una sola respuesta.
 
 ## Reglas
 

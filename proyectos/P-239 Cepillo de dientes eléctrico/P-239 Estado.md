@@ -12,7 +12,7 @@ tareas_sin_hacer: 10
 
 Proyecto: [[P-239 Cepillo de dientes eléctrico]] · A 17-12-2026
 
-Está en **Prototipo** y lleva 2 de 7 entregas. Ninguna va tarde. La fase de la ficha va por delante de lo que dicen los documentos.
+Está en **Prototipo** y lleva 2 de 7 entregas. Ninguna va tarde. A los documentos les falta algo para estar en Prototipo.
 
 ## Cómo va
 
@@ -45,7 +45,11 @@ Está en **Prototipo** y lleva 2 de 7 entregas. Ninguna va tarde. La fase de la 
 | Expediente técnico | 09-03-2027 | Mecánica | Pendiente |
 | Primera serie | 29-04-2027 | Software | Pendiente |
 
-Las tareas, una a una, en [[P-239 Tareas]]. Para pasar a Validación le falta:
+Las tareas, una a una, en [[P-239 Tareas]]. Para estar en Prototipo, como dice su ficha, le falta:
+
+- Sin entregar: planos para prototipo.
+
+Para pasar a Validación le falta:
 
 - Sin entregar: planos para prototipo y prototipo montado.
 

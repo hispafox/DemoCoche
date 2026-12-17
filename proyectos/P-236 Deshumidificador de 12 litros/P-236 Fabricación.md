@@ -97,7 +97,7 @@ Se hace en todas las unidades, antes de la caja.
 
 ## 6. Lo que ya ha fallado
 
-1 no conformidades vistas en recepción o en montaje, que han costado 851,30 €. La causa que más sale es «proveedor cambió el material», 1 vez.
+Una no conformidad vista en recepción o en montaje, que ha costado 851,30 €.
 
 | No conformidad | Pieza | Dónde se vio | Causa | Unidades | Estado |
 |---|---|---|---|---|---|

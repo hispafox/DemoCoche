@@ -12,7 +12,7 @@ tareas_sin_hacer: 10
 
 Proyecto: [[P-221 Panificadora]] · A 17-12-2026
 
-Está en **Diseño** y lleva 2 de 7 entregas. Ninguna va tarde. La fase de la ficha va por delante de lo que dicen los documentos.
+Está en **Diseño** y lleva 2 de 7 entregas. Ninguna va tarde. A los documentos les falta algo para estar en Diseño.
 
 ## Cómo va
 
@@ -46,7 +46,11 @@ Está en **Diseño** y lleva 2 de 7 entregas. Ninguna va tarde. La fase de la fi
 | Expediente técnico | 09-02-2027 | Software | Pendiente |
 | Primera serie | 17-04-2027 | Compras | Pendiente |
 
-Las tareas, una a una, en [[P-221 Tareas]]. Para pasar a Prototipo le falta:
+Las tareas, una a una, en [[P-221 Tareas]]. Para estar en Diseño, como dice su ficha, le falta:
+
+- Hallazgos que bloquean: 2.
+
+Para pasar a Prototipo le falta:
 
 - Sin entregar: planos para prototipo.
 - Hallazgos que bloquean: 2.

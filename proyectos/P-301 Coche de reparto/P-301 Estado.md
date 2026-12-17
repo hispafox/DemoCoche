@@ -12,7 +12,7 @@ tareas_sin_hacer: 8
 
 Proyecto: [[P-301 Coche de reparto]] · A 17-12-2026
 
-Está en **Prototipo** y lleva 3 de 9 entregas. Ninguna va tarde. La fase de la ficha va por delante de lo que dicen los documentos.
+Está en **Prototipo** y lleva 3 de 9 entregas. Ninguna va tarde. A los documentos les falta algo para estar en Prototipo.
 
 ## Cómo va
 
@@ -55,7 +55,11 @@ Está en **Prototipo** y lleva 3 de 9 entregas. Ninguna va tarde. La fase de la 
 - Orden OF-301-02, segundo prototipo: sin poder empezar.
 - Orden OF-301-03, primera serie: planificada.
 
-Las tareas, una a una, en [[P-301 Tareas]]. Para pasar a Validación le falta:
+Las tareas, una a una, en [[P-301 Tareas]]. Para estar en Prototipo, como dice su ficha, le falta:
+
+- Hallazgos que bloquean: 1.
+
+Para pasar a Validación le falta:
 
 - Piezas críticas sin proveedor: 1.
 - Hallazgos que bloquean: 1.
