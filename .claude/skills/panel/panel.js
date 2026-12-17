@@ -250,7 +250,7 @@ function abrir(p) {
   const docs = ['Diseño base', 'Diagramas', 'Requisitos', 'Ensayos', 'Piezas', 'Plan', 'Tareas', 'Riesgos'].concat(p.fab ? ['Fabricación'] : []);
   d.replaceChildren(h('div', {class: 'dent'},
     h('div', {class: 'cab'}, p.foto && h('img', {src: encodeURI(p.foto), alt: `${p.nombre}. Imagen hecha con IA`}),
-      h('div', {}, h('h2', {}, `${p.cod} ${p.nombre}`), h('p', {class: 'sub'}, `${p.familia}. Fase: ${p.fase}. Entrega: ${dia(p.entrega)}. Coste objetivo: ${es(p.coste)} €`), p.no_cuadra.length > 0 && marca('ojo', `Le falta algo para estar en ${p.fase}`)),
+      h('div', {}, h('h2', {}, `${p.cod} ${p.nombre}`), h('p', {class: 'sub'}, `${p.familia}. Fase: ${p.fase}. Entrega: ${dia(p.entrega) || 'sin fecha'}. Coste objetivo: ${p.coste ? es(p.coste) + ' €' : 'sin definir'}`), p.no_cuadra.length > 0 && marca('ojo', `Le falta algo para estar en ${p.fase}`)),
       h('button', {class: 'cerrar', onclick: () => d.close()}, 'Cerrar')),
     h('h3', {}, 'Abrir en Obsidian'), h('p', {class: 'docs'}, doc(p.carpeta, 'Ficha'), doc(`${p.cod} Estado`, 'Estado'), docs.map(n => doc(`${p.cod} ${n}`, n))),
     h('h3', {}, 'Lo siguiente'), h('ol', {}, p.sigue.map(x => h('li', {}, entera(x)))),

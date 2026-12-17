@@ -73,7 +73,7 @@ Crea tres plantillas en la carpeta plantillas, con sus propiedades de Obsidian e
 
 - Proyecto. Propiedades: tipo, proyecto, fase, inicio, entrega y coste_objetivo. Texto: qué es, sus documentos y quién depende de quién.
 - Documento. Propiedades: tipo, proyecto, departamento, version y original. La primera versión es la 1. Al final, los puntos abiertos y una tabla «Historial» con versión, fecha, qué cambia y propuesta.
-- Propuesta de cambio. Propiedades: tipo, proyecto, propone, fecha, estado, decide y fecha_decision. Texto: qué proponemos, por qué, lo que ya hemos mirado, lo que no hemos mirado, Revisión y Decisión. El fichero se llama como el cambio, con el código delante. El estado es uno de estos: propuesta, revisada, aprobada, rechazada o aplicada.
+- Propuesta de cambio. Propiedades: tipo, proyecto, propone, fecha, estado, decide y fecha_decision. Texto: qué proponemos, por qué, lo que ya hemos mirado, lo que no hemos mirado, Revisión y Decisión. El fichero se llama como el cambio, con el código del proyecto delante. El estado es uno de estos: propuesta, revisada, aprobada, rechazada o aplicada.
 
 Déjalas vacías, sin ejemplos.
 ```
@@ -90,7 +90,7 @@ Si el Word ya trae un apartado de la plantilla, no lo repitas. Las propiedades q
 
 **Comprueba:**
 
-- El diseño tiene once apartados, las fuentes y ocho tablas. El diagrama de bloques y el esquema se ven en Obsidian.
+- Sin contar la tabla «Historial», que la pone la plantilla, el diseño tiene once apartados, las fuentes y ocho tablas. El diagrama de bloques y el esquema se ven en Obsidian.
 - El escandallo tiene cuatro apartados y dos tablas.
 - Si Claude cuenta diez tablas en el Word del diseño, es por las dos del escandallo repetido.
 - Elige tres datos, por ejemplo una potencia, un precio y una norma, y búscalos en el Word. Este paso no te lo saltes: todo lo que viene después se apoya en él.
@@ -228,19 +228,21 @@ Empieza un proyecto: un coche eléctrico de reparto. Cuatro ruedas con un motor 
 Los que ya tienes en un Excel se pasan todos a la vez. Copia `CLING-cartera-40-productos.xlsx` en `material` y pide:
 
 ```
-En material hay un Excel con 40 productos. Crea un proyecto por producto, con su ficha y un documento por hoja: requisitos, ensayos, componentes, hallazgos, cambios, no conformidades y entregas. Añade una ficha por proveedor, enlazada con los proyectos a los que sirve.
+En material hay un Excel con 40 productos. Crea un proyecto por producto, con su ficha y un documento por hoja: requisitos, ensayos, piezas, hallazgos, cambios de piezas y no conformidades. La hoja Entregas es el plan: guárdala como <código> Plan, con entrega, fecha, responsable y estado. Donde el Excel dice «Diseño mecánico», pon Mecánica.
+
+Añade en la carpeta proveedores una ficha por proveedor, enlazada con los proyectos a los que sirve. Si alguno no sirve a ninguno, dilo.
 
 Hazlo con un programa, no a mano. Al terminar, compara las filas de cada hoja con las de los documentos.
 ```
 
-**Comprueba:** hay 40 carpetas nuevas, y las filas coinciden hoja por hoja.
+**Comprueba:** hay 40 carpetas nuevas, cada una con su `Plan`, y las filas coinciden hoja por hoja.
 
 ## Paso 11 · La gestión: plan, fases y estado
 
 Hasta aquí hay documentos y tareas. Falta saber en qué punto está cada proyecto.
 
 ```
-Crea la plantilla Plan, con una tabla de entregas: entrega, fecha, responsable y estado. Las entregas son: requisitos aprobados, revisión de diseño, planos para prototipo, prototipo montado, informe de ensayos, expediente técnico y primera serie.
+Crea la plantilla Plan, con una tabla de entregas: entrega, fecha, responsable y estado. Las entregas son: requisitos aprobados, revisión de diseño, planos para prototipo, prototipo montado, informe de ensayos, expediente técnico y primera serie. El estado es Pendiente, Entregado o Retrasado.
 
 Haz el plan de la tostadora con fechas inventadas. Las dos primeras entregas, hechas el mes pasado, y las demás, de hoy en adelante. Reparte los responsables entre los departamentos.
 ```
@@ -248,7 +250,7 @@ Haz el plan de la tostadora con fechas inventadas. Las dos primeras entregas, he
 ```
 Crea dos skills:
 
-- pasar-de-fase: las fases son Idea, Diseño, Prototipo, Validación y Producción, y están en la propiedad fase de la ficha. Para Diseño hacen falta los requisitos aprobados; para Prototipo, la revisión y los planos; para Validación, el prototipo montado, y para Producción, los ensayos y el expediente. Comprueba qué falta y lo dice. Solo cambia la fase si lo decide una persona con su nombre.
+- pasar-de-fase: las fases son Idea, Diseño, Prototipo, Validación y Producción, y están en la propiedad fase de la ficha. Para Diseño hacen falta los requisitos aprobados; para Prototipo, la revisión y los planos; para Validación, el prototipo montado, y para Producción, los ensayos y el expediente. Comprueba qué falta en el plan y lo dice. Solo cambia la fase si lo decide una persona con su nombre.
 - estado-proyecto: cuenta en menos de quince líneas lo hecho, lo que falta, lo que hay que decidir y lo siguiente que toca, con su departamento y su fecha.
 ```
 
@@ -265,7 +267,7 @@ En una conversación nueva:
 ```
 Añade el departamento de Fabricación, con su documento y su agente, igual que los demás. Responde de las órdenes, los pasos y los tiempos de montaje, y el control final.
 
-Crea la skill preparar-fabricacion. Cuando pregunten si se pueden fabricar unas unidades, multiplica las piezas, resta lo que hay en el almacén y contesta en la primera frase: sí, no, o no se puede saber porque falta un dato. Después, lo que falta, lo que cuesta y lo que más tarda, si esos datos están. Cuando pidan abrir una orden, hace el documento de fabricación: la orden, las piezas que faltan, los pasos de montaje y el control final. Un tiempo que nadie ha medido se llama estimado.
+Crea la skill preparar-fabricacion. Cuando pregunten si se pueden fabricar unas unidades, multiplica las piezas, resta lo que hay en el almacén, según el documento de piezas del proyecto, y contesta en la primera frase: sí, no, o no se puede saber porque falta un dato. Después, lo que falta, lo que cuesta y lo que más tarda, si esos datos están. Cuando pidan abrir una orden, hace el documento <código> Fabricación: la orden, las piezas que faltan, los pasos de montaje y el control final. Un tiempo que nadie ha medido se llama estimado.
 ```
 
 ```
@@ -280,12 +282,12 @@ Crea la skill preparar-fabricacion. Cuando pregunten si se pueden fabricar unas 
 Crea dos skills:
 
 - imagenes: guarda una imagen en la carpeta img del proyecto, con un nombre que se entienda, y la describe al lado. Dice qué es, de qué versión y qué se ve. También compara dos imágenes. Si está hecha con IA, lo dice.
-- diagramas: dibuja con Mermaid los bloques, los estados y el montaje de un proyecto, y hace en SVG los planos con medidas. Todos los datos salen de los documentos, y debajo de cada dibujo va el documento y la versión.
+- diagramas: dibuja con Mermaid los bloques, los estados y el montaje de un proyecto, y hace en SVG los planos y los esquemas. Las medidas y el orden de montaje se dibujan solo si están escritos; si no, dice qué falta. Todos los datos salen de los documentos, y debajo de cada dibujo va el documento y la versión.
 
 Después haz los diagramas de la tostadora.
 ```
 
-**Comprueba:** los diagramas se ven en Obsidian, y los números coinciden con el diseño.
+**Comprueba:** los diagramas se ven en Obsidian, y los números coinciden con el diseño. El de la tostadora no trae medidas de la carcasa, así que Claude tiene que decirlo.
 
 Claude dibuja, pero no hace fotos. Las de este vault salieron de un modelo de imágenes de pago, más o menos a céntimo y medio de dólar cada una. Son opcionales.
 
@@ -295,7 +297,7 @@ Cada línea es una skill. Haz solo las que vayas a usar esta semana:
 
 | Skill | Qué le pides |
 |---|---|
-| `acta-reunion` | Convertir unas notas en decisiones, tareas, cambios que se piden y dudas |
+| `acta-reunion` | Convertir unas notas en decisiones, tareas, cambios que se piden y dudas. El acta va en `reuniones`, dentro del proyecto, y las tareas, a su lista cuando la das por buena |
 | `importar-documento` | Lo mismo del paso 4, para cualquier Word, PDF o Excel que llegue |
 | `entregar-word` | Sacar un documento en Word, con sus tablas y sus imágenes, en la carpeta `entregables` |
 | `riesgos` | Buscar en el plan, las piezas y los ensayos qué puede salir mal |
@@ -308,12 +310,12 @@ La petición es siempre igual. Por ejemplo:
 Crea la skill entregar-word. Saca en Word un documento del vault con pandoc, con sus tablas y sus imágenes, y lo deja en entregables con el código, el nombre y la versión. Los enlaces entre documentos salen como texto normal. Al terminar, comprueba que están todos los apartados.
 ```
 
-Para probar las actas hay notas en sucio en `demos/ficheros`. La de la visita al cliente es la mejor, porque nadie decide nada y parece que sí.
+Para probar las actas hay notas en sucio en `demos/ficheros`. Para la tostadora está la de su reunión: hay una sola decisión, y la idea del pan grande queda en duda. En la de la visita al cliente del coche nadie decide nada, aunque lo parezca.
 
 Cuando tengas varias de seguimiento, júntalas en un agente:
 
 ```
-Crea el agente gestor. Tiene cargadas novedades, tareas, estado-proyecto, pasar-de-fase y las de seguimiento que haya. Lleva el seguimiento y no toma decisiones.
+Crea el agente gestor. Tiene cargadas novedades, tareas, estado-proyecto y pasar-de-fase, y también acta-reunion, riesgos e informe-semanal si existen. Lleva el seguimiento y no toma decisiones.
 ```
 
 ## Paso 15 · El panel
@@ -326,6 +328,8 @@ Crea la skill panel. Lleva un programa en Python, sin instalar nada, que lee las
 - una lista de proyectos con lo hecho, lo que falta y lo siguiente;
 - filtros por fase y por departamento, que cambien todo a la vez.
 
+Una entrega va tarde si su fecha ha pasado y no está Entregada, aunque nadie la haya marcado. Si a un proyecto le falta el plan o la lista de tareas, se dice: no cuenta como hecho.
+
 Todo en un solo fichero, sin cargar nada de internet, y con la fecha en que se hizo. Las cuentas se guardan también dentro de Panel.html, para poder comparar. Cuando pida actualizar el panel, se ejecuta el programa y me dices qué ha cambiado desde la vez anterior.
 ```
 
@@ -333,7 +337,7 @@ Todo en un solo fichero, sin cargar nada de internet, y con la fecha en que se h
 Pon al día el panel.
 ```
 
-**Comprueba:** cierra una tarea, vuelve a pedirlo y recarga la página. La cuenta baja en uno. Elige también una cuenta y hazla a mano: si no coincide, el programa lee mal alguna tabla.
+**Comprueba:** cierra una tarea, vuelve a pedirlo y recarga la página. La cuenta baja en uno. Elige también una cuenta y hazla a mano: si no coincide, el programa lee mal alguna tabla. Con los 40 productos del Excel, las entregas con la fecha pasada no pueden ser cero: a 17-12-2026 son 28, sin contar la tostadora.
 
 Con un proyecto solo, el panel funciona y enseña poco. Luce cuando has hecho el paso 10.
 
@@ -346,7 +350,7 @@ El de este vault está en `.claude/skills/panel`. Si tus documentos tienen las m
 ```
 Crea Inicio.md, la portada del vault: para qué sirve, tres ejemplos de lo que se puede pedir y los enlaces a los proyectos y a los departamentos.
 
-Crea dos bases de Obsidian: Proyectos.base, con todas las fichas y su fase, su entrega y su coste, y Propuestas.base, con las propuestas sin decidir. Incrústalas en Inicio.
+Crea dos bases de Obsidian: Proyectos.base, con todas las fichas y su fase, su entrega y su coste, y Propuestas.base, con las propuestas sin decidir. Que no salgan las plantillas. Incrústalas en Inicio.
 ```
 
 El color del grafo se pone a mano. Abre la vista de grafo, entra en «Grupos» y añade una línea por carpeta, como `path:departamentos` o `path:"proyectos/P-101"`.
@@ -358,7 +362,7 @@ El color del grafo se pone a mano. Abre la vista de grafo, entra en «Grupos» y
 Se escribe al final, cuando ya se sabe cómo se trabaja de verdad.
 
 ```
-Documenta el vault para alguien que llega hoy. En la carpeta procesos, un documento por cada manera de trabajar: consultar un dato, cambiar un producto, empezar un proyecto, meter un documento y entregarlo. Cada uno con quién lo hace, los pasos, la skill que usa y cómo se pide.
+Documenta el vault para alguien que llega hoy. En la carpeta procesos, un documento por cada manera de trabajar: consultar un dato, cambiar un producto, empezar un proyecto, traer un documento y entregarlo. Salta las que todavía no tengan skill. Cada uno con quién lo hace, los pasos, la skill que usa y cómo se pide.
 
 En la carpeta sistema, una ficha por skill y otra por agente: cuándo entra, qué lee, qué escribe, los pasos en un dibujo, cómo se pide y con qué se prueba. Y un documento con el flujo entero: qué skill llama a cuál, qué agente lleva cada una, quién escribe en cada sitio y dónde decide una persona.
 
