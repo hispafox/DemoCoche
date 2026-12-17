@@ -1,6 +1,6 @@
 filters:
   and:
-    - 'tipo == "propuesta"'
+    - tipo == "propuesta"
     - '!file.inFolder("plantillas")'
 properties:
   note.proyecto:
@@ -18,21 +18,21 @@ views:
     name: Por decidir
     filters:
       and:
-        - 'estado != "aprobada"'
-        - 'estado != "rechazada"'
-        - 'estado != "aplicada"'
+        - estado != "aprobada"
+        - estado != "rechazada"
+        - estado != "aplicada"
     order:
       - file.name
-      - note.proyecto
-      - note.propone
-      - note.fecha
-      - note.estado
+      - proyecto
+      - propone
+      - fecha
+      - estado
   - type: table
     name: Todas
     order:
       - file.name
-      - note.proyecto
-      - note.propone
-      - note.fecha
-      - note.estado
-      - note.decide
+      - proyecto
+      - propone
+      - fecha
+      - estado
+      - decide

@@ -1,6 +1,6 @@
 filters:
   and:
-    - 'tipo == "proyecto"'
+    - tipo == "proyecto"
     - '!file.inFolder("plantillas")'
 properties:
   note.fase:
@@ -14,6 +14,6 @@ views:
     name: Proyectos
     order:
       - file.name
-      - note.fase
-      - note.entrega
-      - note.coste_objetivo
+      - fase
+      - entrega
+      - coste_objetivo

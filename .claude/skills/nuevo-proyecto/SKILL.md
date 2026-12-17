@@ -1,0 +1,21 @@
+---
+name: nuevo-proyecto
+description: Crea en el vault un proyecto nuevo, con su ficha, sus documentos y sus tareas. Úsala cuando quieran empezar un proyecto o un producto nuevo, o meter en el vault uno que ya existe.
+---
+
+# Proyecto nuevo
+
+## Pasos
+
+1. Pregunta de una vez lo que falte: qué es, para quién, qué departamentos entran, cuándo se entrega y cuánto puede costar.
+2. Propón el código: el siguiente libre. Los P-1xx son pequeños electrodomésticos y los P-2xx, vehículos.
+3. Crea `proyectos/<código> <nombre>/`, con su ficha desde `plantillas/Proyecto.md`.
+4. Si traen documentos, pásalos con la skill `importar-documento`. Si no, crea uno por departamento desde `plantillas/Documento.md`, con las secciones que le pegan y lo que se sabe hasta ahora.
+5. Crea `<código> Requisitos.md`. Cada requisito lleva su número, se puede comprobar y dice de dónde sale.
+6. Crea `<código> Tareas.md`, con lo que ha quedado por definir.
+7. Añade a la ficha el diagrama de quién depende de quién.
+
+## Reglas
+
+- Lo que no se sabe se escribe como «a definir por» y el departamento. No se rellena.
+- Enseña la ficha antes de crear el resto.
