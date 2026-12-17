@@ -15,6 +15,12 @@ original: material/CLING-datos-ejemplo.xlsx
 
 Familia: [[Cocinar]]
 
+## Cómo va
+
+![[P-105 Estado#Cómo va]]
+
+Lo que está hecho, lo que falta y lo siguiente, en [[P-105 Estado]].
+
 ## Documentos
 
 - [[P-105 Diseño base]]

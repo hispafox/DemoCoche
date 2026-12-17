@@ -16,6 +16,7 @@ description: Crea en el vault un proyecto nuevo, con su ficha, sus documentos y 
 7. Enlaza el proyecto en su familia, en `familias/`, y añade a la ficha el diagrama de quién depende de quién.
 8. Crea `<código> Diagramas.md` con la skill `diagramas`: al menos los bloques, los estados y el montaje.
 9. Comprueba el resultado con la skill `completar-proyecto`.
+10. Pon al día el panel con la skill `panel`.
 
 ## Reglas
 

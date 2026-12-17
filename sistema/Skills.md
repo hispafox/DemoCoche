@@ -6,194 +6,218 @@ tipo: sistema
 
 Una skill guarda los pasos de una tarea para que salga igual la pida quien la pida. Claude lee siempre su descripción y, cuando la pregunta encaja, sigue los pasos. No hace falta acordarse del nombre: se pregunta como se habla.
 
-Están en `.claude/skills/`, una carpeta por skill. Obsidian no enseña las carpetas que empiezan por punto, así que para verlas abre la carpeta con VS Code o con el explorador.
+Hay 19. Cada una tiene su ficha, con lo que lee, lo que escribe, cómo se pide y con qué se prueba. Los ficheros de verdad están en `.claude/skills/`, una carpeta por skill, y Obsidian no enseña las carpetas que empiezan por punto.
 
-| Si quieres… | Skill | Escribe en el vault |
+## Preguntar y ponerse al día
+
+| Skill | Qué hace | Qué escribe |
 |---|---|---|
-| Saber un dato, un porqué o quién lo decidió | [[#consultar]] | No |
-| Ponerte al día | [[#novedades]] | No |
-| Ver, apuntar o cerrar tareas | [[#tareas]] | La lista de tareas |
-| Pedir un cambio | [[#proponer-cambio]] | Una propuesta nueva |
-| Saber qué hacer con las propuestas | [[#revisar-propuestas]] | El apartado «Revisión» |
-| Pasar a los documentos algo ya decidido | [[#aplicar-cambio]] | Los documentos, las tareas y la propuesta |
-| Saber cómo va todo | [[#informe-semanal]] | Un informe en `informes/` |
-| Ver qué puede salir mal | [[#riesgos]] | La lista de riesgos, con tu visto bueno |
-| Pasar una reunión a limpio | [[#acta-reunion]] | Un acta, tareas y propuestas |
-| Meter un Word, un PDF o un Excel | [[#importar-documento]] | El original y su Markdown |
-| Sacar un Word | [[#entregar-word]] | Un fichero en `entregables/` |
-| Saber qué documentación falta | [[#completar-proyecto]] | Lo que digas que se complete |
-| Empezar un proyecto | [[#nuevo-proyecto]] | La carpeta entera |
-| Guardar, entender o comparar imágenes | [[#imagenes]] | La imagen y su descripción |
-| Ver algo dibujado | [[#diagramas]] | El diagrama |
+| [[Skill consultar\|consultar]] | Contesta un dato con su documento y su sección. | Nada |
+| [[Skill estado-proyecto\|estado-proyecto]] | Cuenta cómo está un proyecto: lo hecho, lo que falta y lo siguiente. | Nada |
+| [[Skill novedades\|novedades]] | Dice qué ha cambiado y qué le toca a quien pregunta. | Nada |
 
-## Cómo se encadenan
+## Cambiar algo
 
-```mermaid
-flowchart LR
-    CO[consultar] -. quiero cambiarlo .-> PR[proponer-cambio]
-    AC[acta-reunion] --> PR
-    AC --> TA[tareas]
-    PR --> RE[revisar-propuestas]
-    RE --> AP[aplicar-cambio]
-    AP --> TA
-    AP --> EN[entregar-word]
-    AP --> NO[novedades]
-    AP --> DI[diagramas]
-    IM --> IG[imagenes]
-    TA --> IN[informe-semanal]
-    RI[riesgos] --> IN
-    NU[nuevo-proyecto] --> CP[completar-proyecto]
-    IM[importar-documento] --> CO
-```
+| Skill | Qué hace | Qué escribe |
+|---|---|---|
+| [[Skill proponer-cambio\|proponer-cambio]] | Escribe una idea aparte, sin tocar el documento que vale. | Una propuesta en `cambios/` |
+| [[Skill revisar-propuestas\|revisar-propuestas]] | Pregunta a los departamentos, comprueba los choques y recomienda. | El apartado «Revisión» de cada propuesta |
+| [[Skill aplicar-cambio\|aplicar-cambio]] | Pasa a los documentos lo que ya ha decidido una persona. | Los documentos, su versión y su historial, las tareas y la propuesta |
 
-Cada flecha es un paso de alguno de los [[Procesos]].
+## Llevar los proyectos
 
-# Consultar y ponerse al día
+| Skill | Qué hace | Qué escribe |
+|---|---|---|
+| [[Skill tareas\|tareas]] | Enseña, apunta y cierra tareas. | La lista de tareas del proyecto |
+| [[Skill riesgos\|riesgos]] | Busca qué puede salir mal y lo apunta si le dices que sí. | La lista de riesgos |
+| [[Skill informe-semanal\|informe-semanal]] | Una página para decidir: lo que espera, lo que va tarde y lo que vence. | Un informe en `informes/` |
+| [[Skill acta-reunion\|acta-reunion]] | Separa decisiones, tareas, cambios que se piden y dudas. | El acta, en `reuniones/` del proyecto |
+| [[Skill pasar-de-fase\|pasar-de-fase]] | Comprueba si un proyecto puede pasar a la fase siguiente. | La fase, si una persona lo decide |
+| [[Skill preparar-fabricacion\|preparar-fabricacion]] | Dice si se puede fabricar una tirada, y prepara su orden. | El documento de fabricación, si lo pides |
+| [[Skill panel\|panel]] | Rehace el panel, Gestión, las tareas de todos y los Estados. | `Panel.html`, `Gestión`, `Tareas de todos` y los `Estado` |
 
-## consultar
+## Los documentos
 
-Dice dónde se busca cada cosa y cómo se contesta: la respuesta, de dónde sale y lo que conviene saber. Así, la misma pregunta tiene la misma respuesta, la haga quien la haga.
+| Skill | Qué hace | Qué escribe |
+|---|---|---|
+| [[Skill importar-documento\|importar-documento]] | Guarda el original, lo pasa a Markdown y comprueba que no falta nada. | El original en `material/` y su Markdown |
+| [[Skill entregar-word\|entregar-word]] | Saca un documento en Word, con el estilo de la casa. | Un Word en `entregables/` |
+| [[Skill completar-proyecto\|completar-proyecto]] | Dice qué documentación falta y quién la puede dar. | Lo que digas que se complete |
+| [[Skill nuevo-proyecto\|nuevo-proyecto]] | Crea la carpeta de un proyecto con todos sus documentos. | La carpeta entera |
 
-```
-¿Qué fusible lleva el coche?
-```
+## Imágenes y diagramas
 
-```
-¿Por qué la velocidad máxima es de 25 km/h?
-```
+| Skill | Qué hace | Qué escribe |
+|---|---|---|
+| [[Skill imagenes\|imagenes]] | Guarda, describe y compara imágenes. | La imagen en `img/` y su texto en `Diagramas` |
+| [[Skill diagramas\|diagramas]] | Dibuja lo que está escrito, y lo pone al día cuando cambia. | `Diagramas` y los SVG de `img/` |
 
-## novedades
+## Las que vienen de fuera
 
-Cuenta lo que ya vale, lo que está propuesto y las tareas de quien pregunta.
+`docx`, `pdf` y `xlsx` saben abrir y crear ficheros de Word, PDF y Excel. No las hemos hecho nosotros: llevan su licencia, Apache 2.0, dentro de la carpeta. [[Skill importar-documento|importar-documento]] y [[Skill entregar-word|entregar-word]] dicen cómo se trabaja aquí, y esas tres son la herramienta.
 
-```
-Soy de Electrónica. ¿Qué ha cambiado en el coche y qué me toca?
-```
+## Cómo se pasan el trabajo
 
-## tareas
+Está dibujado en [[Flujo de skills y agentes]]. Los datos para probarlas, en [[Datos para probar]].
 
-Cuando una se cierra, mira si otra la estaba esperando.
-
-```
-¿Qué tiene pendiente Compras en el coche?
-```
-
-```
-La T-02 de la tostadora ya está hecha.
-```
-
-# Cambiar algo
-
-## proponer-cambio
-
-Escribe la idea en la carpeta `cambios` del proyecto. Los documentos se quedan como están.
-
-```
-Quiero proponer que el coche lleve una luz de marcha atrás. Soy de Calidad.
-```
-
-## revisar-propuestas
-
-Pregunta a los departamentos a los que les afecta, comprueba los choques y recomienda. Aquí trabajan los [[Agentes]].
-
-```
-Revisa las propuestas del coche.
-```
-
-## aplicar-cambio
-
-Necesita una decisión con nombre. Enseña todo lo que va a cambiar antes de tocarlo, sube la versión del documento y apunta las tareas.
-
-```
-Soy Marta Ruiz, de Dirección. Apruebo la quinta rueda del coche. El cliente acepta 340 kg en vacío. Aplícala.
-```
-
-# Llevar los proyectos
-
-## informe-semanal
-
-Primero lo que hay que decidir, después lo que se retrasa, y lo que va bien en una línea.
-
-```
-Prepárame el informe semanal de la familia Limpieza.
-```
-
-## riesgos
-
-Los busca en las piezas, el plan, los ensayos y las propuestas.
-
-```
-¿Qué nos puede parar el segundo prototipo del coche?
-```
-
-## acta-reunion
-
-Separa lo que se decidió, lo que hay que hacer, lo que se pide y lo que quedó en duda.
-
-```
-Haz el acta con estas notas de la reunión del coche.
-```
-
-# Los documentos
-
-## importar-documento
-
-Guarda el original en `material/`, lo pasa a Markdown y comprueba que no se ha perdido nada.
-
-```
-Mete este Word en el proyecto del coche. Es de Mecánica.
-```
-
-## entregar-word
-
-Sale con el estilo de la casa y con la versión en el nombre.
-
-```
-Sácame en Word el diseño base de la tostadora.
-```
-
-## completar-proyecto
-
-Compara el proyecto con lo que tienen todos y dice quién puede dar lo que falta.
-
-```
-¿Está completa la documentación del coche?
-```
-
-## nuevo-proyecto
-
-Crea la ficha, los documentos de cada departamento, el plan, las tareas y los riesgos.
-
-```
-Empezamos un proyecto nuevo: un remolque para el coche de reparto.
-```
-
-# Imágenes y diagramas
-
-## imagenes
-
-Guarda una captura con su descripción, contesta sobre lo que se ve y compara dos versiones.
-
-```
-Guarda esta captura en el coche. Es del chasis, versión 2, de Mecánica.
-```
-
-```
-Compara las dos fotos del coche por debajo y dime qué ha cambiado.
-```
-
-## diagramas
-
-Dibuja a partir de los documentos: bloques, esquemas, estados, secuencias, montaje, planos y gráficos. Y los pone al día cuando algo cambia.
-
-```
-Hazme un diagrama de cómo frena el coche cuando un motor deja de contestar.
-```
-
-# Cambiar una skill
+## Cambiar una skill
 
 Si una skill no hace lo que esperas, corrige la skill. Arreglarlo en la conversación vale para una vez.
 
 ```
 Cuando uses novedades, pon las tareas lo primero. Cámbialo en la skill.
+```
+
+## Una por una
+
+### consultar
+
+Contesta un dato con su documento y su sección. [[Skill consultar|Su ficha]].
+
+```
+¿Qué fusible general lleva el coche?
+```
+
+### estado-proyecto
+
+Cuenta cómo está un proyecto: lo hecho, lo que falta y lo siguiente. [[Skill estado-proyecto|Su ficha]].
+
+```
+¿Cómo va el coche?
+```
+
+### novedades
+
+Dice qué ha cambiado y qué le toca a quien pregunta. [[Skill novedades|Su ficha]].
+
+```
+Soy de Electrónica. ¿Qué ha cambiado en el coche y qué me toca?
+```
+
+### proponer-cambio
+
+Escribe una idea aparte, sin tocar el documento que vale. [[Skill proponer-cambio|Su ficha]].
+
+```
+Quiero proponer que el coche lleve una luz de marcha atrás. Soy de Calidad.
+```
+
+### revisar-propuestas
+
+Pregunta a los departamentos, comprueba los choques y recomienda. [[Skill revisar-propuestas|Su ficha]].
+
+```
+Revisa las propuestas de la tostadora de dos ranuras.
+```
+
+### aplicar-cambio
+
+Pasa a los documentos lo que ya ha decidido una persona. [[Skill aplicar-cambio|Su ficha]].
+
+```
+Soy Marta Ruiz, de Dirección. Apruebo el regulador de 12 V de la cafetera de cápsulas. Aplícalo.
+```
+
+### tareas
+
+Enseña, apunta y cierra tareas. [[Skill tareas|Su ficha]].
+
+```
+¿Qué tiene pendiente Compras en el coche?
+```
+
+### riesgos
+
+Busca qué puede salir mal y lo apunta si le dices que sí. [[Skill riesgos|Su ficha]].
+
+```
+¿Qué nos puede parar el segundo prototipo del coche?
+```
+
+### informe-semanal
+
+Una página para decidir: lo que espera, lo que va tarde y lo que vence. [[Skill informe-semanal|Su ficha]].
+
+```
+Prepárame el informe semanal de la familia Café y bebidas.
+```
+
+### acta-reunion
+
+Separa decisiones, tareas, cambios que se piden y dudas. [[Skill acta-reunion|Su ficha]].
+
+```
+Haz el acta con las notas de demos/ficheros/Notas reunión de la tostadora.txt.
+```
+
+### pasar-de-fase
+
+Comprueba si un proyecto puede pasar a la fase siguiente. [[Skill pasar-de-fase|Su ficha]].
+
+```
+¿Qué le falta al coche para pasar a Validación?
+```
+
+### preparar-fabricacion
+
+Dice si se puede fabricar una tirada, y prepara su orden. [[Skill preparar-fabricacion|Su ficha]].
+
+```
+¿Podemos fabricar 50 cafeteras de cápsulas?
+```
+
+### panel
+
+Rehace el panel, Gestión, las tareas de todos y los Estados. [[Skill panel|Su ficha]].
+
+```
+Pon al día el panel.
+```
+
+### importar-documento
+
+Guarda el original, lo pasa a Markdown y comprueba que no falta nada. [[Skill importar-documento|Su ficha]].
+
+```
+Mete en el proyecto del coche el Excel demos/ficheros/Ofertas de motores del coche.xlsx. Es de Compras.
+```
+
+### entregar-word
+
+Saca un documento en Word, con el estilo de la casa. [[Skill entregar-word|Su ficha]].
+
+```
+Sácame en Word el diseño base de la tostadora de dos ranuras.
+```
+
+### completar-proyecto
+
+Dice qué documentación falta y quién la puede dar. [[Skill completar-proyecto|Su ficha]].
+
+```
+¿Está completa la documentación del coche?
+```
+
+### nuevo-proyecto
+
+Crea la carpeta de un proyecto con todos sus documentos. [[Skill nuevo-proyecto|Su ficha]].
+
+```
+Empieza un proyecto con el encargo de demos/ficheros/Encargo del remolque.txt.
+```
+
+### imagenes
+
+Guarda, describe y compara imágenes. [[Skill imagenes|Su ficha]].
+
+```
+Guarda en el coche la captura demos/ficheros/Captura del chasis.jpg. Es del chasis, versión 2, de Mecánica.
+```
+
+### diagramas
+
+Dibuja lo que está escrito, y lo pone al día cuando cambia. [[Skill diagramas|Su ficha]].
+
+```
+Hazme un diagrama de lo que hace el coche cuando un motor deja de contestar.
 ```

@@ -17,11 +17,12 @@ Abre la carpeta en Obsidian y entra en `Inicio`. Para trabajar con Claude, abre 
 | `proyectos/` | 46 electrodomésticos y un coche de reparto, todos con los mismos documentos, en Markdown |
 | `material/` | Los Word y los Excel originales |
 | `proveedores/`, `familias/` y `departamentos/` | Lo que une a unos proyectos con otros |
-| `procesos/` | Ocho maneras de trabajar, paso a paso |
-| `demos/` | 50 demos: solo chat, skills, agentes, agentes con skills, imágenes y flujos completos |
+| `procesos/` | Diez maneras de trabajar, paso a paso |
+| `demos/` | 65 demos: solo chat, skills, agentes, agentes con skills, imágenes y flujos completos |
 | `plantillas/` | La forma de cada documento nuevo |
-| `sistema/` | Cómo funciona, las skills, los agentes y cómo se usa |
-| `.claude/` | Quince skills y ocho agentes |
+| `sistema/` | Cómo funciona, una ficha por skill y por agente, y el flujo completo |
+| `Gestión.md` y `Panel.html` | Todos los proyectos juntos: fases, entregas, tareas, cambios y fabricación |
+| `.claude/` | Diecinueve skills y nueve agentes, y tres skills de fuera (`docx`, `pdf` y `xlsx`), con su licencia Apache 2.0 |
 
 El guion de las dos sesiones está en `Guion.md`. Para montar un vault como este a partir de una carpeta vacía, sigue `Montarlo desde cero.md`.
 

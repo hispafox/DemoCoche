@@ -1,12 +1,21 @@
 # Reglas del vault
 
-Vault de Obsidian con los proyectos de un equipo de ingeniería. Trabajan en él Mecánica, Electrónica, Software, Calidad y Compras. Todo es inventado.
+Vault de Obsidian con los proyectos de un equipo de ingeniería. Trabajan en él Mecánica, Electrónica, Software, Calidad, Compras y Fabricación. Todo es inventado.
 
 ## Dónde está cada cosa
 
 - `proyectos/<código> <nombre>/`: los documentos que valen, en Markdown. La ficha del proyecto se llama igual que la carpeta.
 - `proyectos/…/cambios/`: las propuestas. Ninguna vale hasta que la aprueba una persona.
 - `proyectos/…/<código> Tareas.md`: lo pendiente, con su departamento.
+- `proyectos/…/<código> Fabricación.md`: las órdenes, los pasos de montaje y el control final. Lo tienen el coche y los que están en Producción.
+- `proyectos/…/<código> Estado.md`: lo hecho, lo que falta y lo siguiente.
+- `proyectos/…/reuniones/`: las actas.
+- `Gestión.md`, `Tareas de todos.md` y `Panel.html`: todos los proyectos juntos.
+
+El `Estado` de cada proyecto y esas tres páginas los hace la skill `panel` con los demás documentos. No se cambian a mano, y si no coinciden con un documento, vale el documento.
+
+Otras carpetas:
+
 - `proveedores/`: una ficha por proveedor, con los proyectos a los que sirve.
 - `familias/`: los proyectos que se parecen y qué comparten.
 - `departamentos/`: de qué responde cada departamento.
@@ -35,8 +44,9 @@ El detalle está en la skill `consultar`. Lo que no cambia nunca:
 
 ## Cómo se escribe
 
-- Los documentos de un proyecto cambian solo con una propuesta aprobada, con la skill `aplicar-cambio`. `Tareas`, `Riesgos` y `Diagramas` se ponen al día con sus skills, porque recogen lo que ya está escrito en los demás.
-- Aprobar y rechazar es cosa de una persona. Claude recomienda.
+- Los documentos de un proyecto cambian solo con una propuesta aprobada, con la skill `aplicar-cambio`. `Tareas`, `Riesgos`, `Diagramas` y `Fabricación` se ponen al día con sus skills, porque recogen lo que ya está escrito en los demás.
+- Aprobar, rechazar, cambiar de fase y poner en marcha una orden es cosa de una persona. Claude comprueba y recomienda.
+- Para traer o sacar un Word, un PDF o un Excel mandan `importar-documento` y `entregar-word`. Las skills `docx`, `pdf` y `xlsx` son la herramienta con la que se abren.
 - Cada documento nuevo sale de su plantilla y lleva el código del proyecto delante: `P-301 Quinta rueda.md`.
 - Los documentos se enlazan con `[[nombre]]`.
 - Una imagen va siempre con su texto: qué es, de qué versión y qué se ve. Las hechas con IA se dicen, y no valen como prueba de nada.

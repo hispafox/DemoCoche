@@ -17,6 +17,12 @@ Un vehículo eléctrico pequeño para repartir dentro de un recinto. Tiene cuatr
 
 Familia: [[Vehículos]]
 
+## Cómo va
+
+![[P-301 Estado#Cómo va]]
+
+Lo que está hecho, lo que falta y lo siguiente, en [[P-301 Estado]].
+
 ## Documentos
 
 - [[P-301 Diseño base]]
@@ -31,8 +37,15 @@ Familia: [[Vehículos]]
 - [[P-301 No conformidades]]
 - [[P-301 Cambios de piezas]]
 - [[P-301 Plan]]
+- [[P-301 Fabricación]]
 - [[P-301 Tareas]]
 - [[P-301 Riesgos]]
+
+## Reuniones
+
+- [[P-301 Reunión 2026-11-02]]
+- [[P-301 Reunión 2026-12-04]]
+- [[P-301 Reunión 2026-12-11]]
 
 ## Quién depende de quién
 

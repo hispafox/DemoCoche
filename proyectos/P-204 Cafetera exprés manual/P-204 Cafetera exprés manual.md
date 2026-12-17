@@ -16,6 +16,12 @@ original: material/CLING-cartera-40-productos.xlsx
 
 Familia: [[Café y bebidas]]
 
+## Cómo va
+
+![[P-204 Estado#Cómo va]]
+
+Lo que está hecho, lo que falta y lo siguiente, en [[P-204 Estado]].
+
 ## Documentos
 
 - [[P-204 Diseño base]]
@@ -27,5 +33,6 @@ Familia: [[Café y bebidas]]
 - [[P-204 No conformidades]]
 - [[P-204 Cambios de piezas]]
 - [[P-204 Plan]]
+- [[P-204 Fabricación]]
 - [[P-204 Tareas]]
 - [[P-204 Riesgos]]

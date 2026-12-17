@@ -16,6 +16,12 @@ original: material/CLING-cartera-40-productos.xlsx
 
 Familia: [[Cuidado personal]]
 
+## Cómo va
+
+![[P-237 Estado#Cómo va]]
+
+Lo que está hecho, lo que falta y lo siguiente, en [[P-237 Estado]].
+
 ## Documentos
 
 - [[P-237 Diseño base]]
@@ -27,5 +33,6 @@ Familia: [[Cuidado personal]]
 - [[P-237 No conformidades]]
 - [[P-237 Cambios de piezas]]
 - [[P-237 Plan]]
+- [[P-237 Fabricación]]
 - [[P-237 Tareas]]
 - [[P-237 Riesgos]]

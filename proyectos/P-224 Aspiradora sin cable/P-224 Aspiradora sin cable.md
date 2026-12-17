@@ -16,6 +16,12 @@ original: material/CLING-cartera-40-productos.xlsx
 
 Familia: [[Limpieza]]
 
+## Cómo va
+
+![[P-224 Estado#Cómo va]]
+
+Lo que está hecho, lo que falta y lo siguiente, en [[P-224 Estado]].
+
 ## Documentos
 
 - [[P-224 Diseño base]]
@@ -27,5 +33,6 @@ Familia: [[Limpieza]]
 - [[P-224 No conformidades]]
 - [[P-224 Cambios de piezas]]
 - [[P-224 Plan]]
+- [[P-224 Fabricación]]
 - [[P-224 Tareas]]
 - [[P-224 Riesgos]]

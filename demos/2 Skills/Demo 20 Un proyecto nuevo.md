@@ -31,4 +31,4 @@ Mira la vista de grafo antes y después.
 > [!example] Pruébalo tú
 > Hazlo con un producto de tu sector, inventado.
 
-← [[Demo 19 Qué documentación falta]] · [[Demos]] · [[Demo 21 Preguntar a Calidad]] →
+← [[Demo 19 Qué documentación falta]] · [[Demos]] · [[Demo 21 Cómo va un proyecto]] →

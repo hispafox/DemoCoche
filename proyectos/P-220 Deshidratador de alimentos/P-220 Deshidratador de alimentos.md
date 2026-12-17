@@ -16,6 +16,12 @@ original: material/CLING-cartera-40-productos.xlsx
 
 Familia: [[Conservar]]
 
+## Cómo va
+
+![[P-220 Estado#Cómo va]]
+
+Lo que está hecho, lo que falta y lo siguiente, en [[P-220 Estado]].
+
 ## Documentos
 
 - [[P-220 Diseño base]]
@@ -27,5 +33,6 @@ Familia: [[Conservar]]
 - [[P-220 No conformidades]]
 - [[P-220 Cambios de piezas]]
 - [[P-220 Plan]]
+- [[P-220 Fabricación]]
 - [[P-220 Tareas]]
 - [[P-220 Riesgos]]

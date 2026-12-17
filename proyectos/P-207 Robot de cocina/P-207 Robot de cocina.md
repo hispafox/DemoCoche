@@ -16,6 +16,12 @@ original: material/CLING-cartera-40-productos.xlsx
 
 Familia: [[Triturar y mezclar]]
 
+## Cómo va
+
+![[P-207 Estado#Cómo va]]
+
+Lo que está hecho, lo que falta y lo siguiente, en [[P-207 Estado]].
+
 ## Documentos
 
 - [[P-207 Diseño base]]
@@ -27,5 +33,6 @@ Familia: [[Triturar y mezclar]]
 - [[P-207 No conformidades]]
 - [[P-207 Cambios de piezas]]
 - [[P-207 Plan]]
+- [[P-207 Fabricación]]
 - [[P-207 Tareas]]
 - [[P-207 Riesgos]]

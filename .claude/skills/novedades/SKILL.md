@@ -1,6 +1,6 @@
 ---
 name: novedades
-description: Cuenta qué ha cambiado en un proyecto y qué le toca a cada departamento. Úsala cuando pregunten qué hay de nuevo, qué ha cambiado, cómo va un proyecto, qué me he perdido o qué me afecta de un cambio.
+description: Cuenta qué ha cambiado en un proyecto y qué le toca a cada departamento. Úsala cuando pregunten qué hay de nuevo, qué ha cambiado, qué me he perdido o qué me afecta de un cambio.
 ---
 
 # Novedades

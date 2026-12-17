@@ -16,6 +16,12 @@ original: material/CLING-cartera-40-productos.xlsx
 
 Familia: [[Tostar y asar]]
 
+## Cómo va
+
+![[P-212 Estado#Cómo va]]
+
+Lo que está hecho, lo que falta y lo siguiente, en [[P-212 Estado]].
+
 ## Documentos
 
 - [[P-212 Diseño base]]

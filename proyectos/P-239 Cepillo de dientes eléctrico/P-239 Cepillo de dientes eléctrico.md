@@ -16,6 +16,12 @@ original: material/CLING-cartera-40-productos.xlsx
 
 Familia: [[Cuidado personal]]
 
+## Cómo va
+
+![[P-239 Estado#Cómo va]]
+
+Lo que está hecho, lo que falta y lo siguiente, en [[P-239 Estado]].
+
 ## Documentos
 
 - [[P-239 Diseño base]]

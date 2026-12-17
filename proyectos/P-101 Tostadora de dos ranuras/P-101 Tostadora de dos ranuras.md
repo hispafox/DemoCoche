@@ -15,6 +15,12 @@ original: material/CLING-datos-ejemplo.xlsx
 
 Familia: [[Tostar y asar]]
 
+## Cómo va
+
+![[P-101 Estado#Cómo va]]
+
+Lo que está hecho, lo que falta y lo siguiente, en [[P-101 Estado]].
+
 ## Documentos
 
 - [[P-101 Diseño base]]
@@ -29,3 +35,7 @@ Familia: [[Tostar y asar]]
 - [[P-101 Plan]]
 - [[P-101 Tareas]]
 - [[P-101 Riesgos]]
+
+## Reuniones
+
+- [[P-101 Reunión 2026-11-18]]

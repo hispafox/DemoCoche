@@ -1,0 +1,22 @@
+filters:
+  and:
+    - tipo == "acta"
+    - '!file.inFolder("plantillas")'
+properties:
+  note.proyecto:
+    displayName: Proyecto
+  note.fecha:
+    displayName: Fecha
+  note.tema:
+    displayName: Tema
+views:
+  - type: table
+    name: Reuniones
+    order:
+      - file.name
+      - proyecto
+      - fecha
+      - tema
+    sort:
+      - property: note.fecha
+        direction: DESC

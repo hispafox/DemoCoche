@@ -16,6 +16,12 @@ original: material/CLING-cartera-40-productos.xlsx
 
 Familia: [[Cocinar]]
 
+## Cómo va
+
+![[P-216 Estado#Cómo va]]
+
+Lo que está hecho, lo que falta y lo siguiente, en [[P-216 Estado]].
+
 ## Documentos
 
 - [[P-216 Diseño base]]
@@ -27,5 +33,6 @@ Familia: [[Cocinar]]
 - [[P-216 No conformidades]]
 - [[P-216 Cambios de piezas]]
 - [[P-216 Plan]]
+- [[P-216 Fabricación]]
 - [[P-216 Tareas]]
 - [[P-216 Riesgos]]

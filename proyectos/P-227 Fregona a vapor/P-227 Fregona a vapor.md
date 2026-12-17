@@ -16,6 +16,12 @@ original: material/CLING-cartera-40-productos.xlsx
 
 Familia: [[Limpieza]]
 
+## Cómo va
+
+![[P-227 Estado#Cómo va]]
+
+Lo que está hecho, lo que falta y lo siguiente, en [[P-227 Estado]].
+
 ## Documentos
 
 - [[P-227 Diseño base]]

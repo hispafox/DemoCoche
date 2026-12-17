@@ -1,0 +1,23 @@
+Seguimiento semanal - jueves 17/12/2026 - transcripción automática, sin corregir - inventada para el curso
+
+[00:12] Marta: venga, empezamos por lo que va tarde. Cafetera de cápsulas.
+[00:18] Rosa: los requisitos siguen sin aprobar. Iban para septiembre.
+[00:24] Marta: pero si en la ficha pone producción.
+[00:27] Rosa: ya. Pues los requisitos no están.
+[00:33] Marta: eso hay que mirarlo. Rosa, ¿me dices el lunes qué les falta?
+[00:38] Rosa: el lunes lo tienes.
+[00:51] Pablo: de la cafetera hay un regulador que tarda cuarenta y cinco días. Si no se pide ya, en febrero no se monta nada.
+[01:02] Marta: pues pídelo.
+[01:04] Pablo: ¿para cincuenta?
+[01:06] Marta: para cincuenta.
+[01:15] Teo: ojo, que los planos vencen mañana y no los tengo cerrados. Necesito hasta el martes.
+[01:22] Marta: el martes, pero ni un día más.
+[01:40] Marta: siguiente, la batidora de vaso. El prototipo es para hoy.
+[01:45] Elsa: no está. Falta el programa de bloqueo.
+[01:49] Marta: ¿cuándo?
+[01:51] Elsa: no lo sé. Te digo algo esta tarde.
+[02:10] Nuria: yo quería comentar una cosa de la cafetera, que la carcasa de abajo se podría hacer sin tornillos, con pestañas.
+[02:19] Teo: eso estaría bien.
+[02:21] Marta: proponlo por escrito y lo miramos.
+[02:30] Pablo: ¿y lo de cambiar de proveedor de relés?
+[02:33] Marta: eso otro día. Cerramos aquí.

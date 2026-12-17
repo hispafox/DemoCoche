@@ -16,6 +16,12 @@ original: material/CLING-cartera-40-productos.xlsx
 
 Familia: [[Triturar y mezclar]]
 
+## Cómo va
+
+![[P-209 Estado#Cómo va]]
+
+Lo que está hecho, lo que falta y lo siguiente, en [[P-209 Estado]].
+
 ## Documentos
 
 - [[P-209 Diseño base]]
@@ -27,5 +33,6 @@ Familia: [[Triturar y mezclar]]
 - [[P-209 No conformidades]]
 - [[P-209 Cambios de piezas]]
 - [[P-209 Plan]]
+- [[P-209 Fabricación]]
 - [[P-209 Tareas]]
 - [[P-209 Riesgos]]

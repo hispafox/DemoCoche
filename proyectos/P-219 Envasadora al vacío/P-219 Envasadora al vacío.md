@@ -16,6 +16,12 @@ original: material/CLING-cartera-40-productos.xlsx
 
 Familia: [[Conservar]]
 
+## Cómo va
+
+![[P-219 Estado#Cómo va]]
+
+Lo que está hecho, lo que falta y lo siguiente, en [[P-219 Estado]].
+
 ## Documentos
 
 - [[P-219 Diseño base]]

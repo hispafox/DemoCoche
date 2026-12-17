@@ -16,6 +16,12 @@ original: material/CLING-cartera-40-productos.xlsx
 
 Familia: [[Café y bebidas]]
 
+## Cómo va
+
+![[P-202 Estado#Cómo va]]
+
+Lo que está hecho, lo que falta y lo siguiente, en [[P-202 Estado]].
+
 ## Documentos
 
 - [[P-202 Diseño base]]
@@ -27,5 +33,6 @@ Familia: [[Café y bebidas]]
 - [[P-202 No conformidades]]
 - [[P-202 Cambios de piezas]]
 - [[P-202 Plan]]
+- [[P-202 Fabricación]]
 - [[P-202 Tareas]]
 - [[P-202 Riesgos]]

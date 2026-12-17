@@ -4,7 +4,7 @@ tipo: procesos
 
 # Procesos
 
-Ocho maneras de trabajar, y cómo se pasa de una a otra.
+Diez maneras de trabajar, y cómo se pasa de una a otra.
 
 ```mermaid
 flowchart TD
@@ -17,6 +17,9 @@ flowchart TD
     X --> W[Entregar un documento]
     S --> R
     I[Trabajar con imágenes] --> X
+    S --> P[Pasar de fase]
+    P --> F[Fabricar]
+    F --> S
 ```
 
 | Proceso | Para qué |
@@ -28,4 +31,6 @@ flowchart TD
 | [[Meter un documento]] | Que todo lo que llega acabe en el mismo sitio y con la misma forma. |
 | [[Entregar un documento]] | Que lo que sale fuera sea la última versión y tenga la forma de la casa. |
 | [[Empezar un proyecto]] | Que todos los proyectos nazcan con los mismos documentos. |
+| [[Pasar de fase]] | Que la fase de un proyecto diga la verdad, y que nadie empiece un prototipo sin planos. |
+| [[Fabricar]] | Que una orden no empiece hasta que haya piezas, planos y decisiones. |
 | [[Trabajar con imágenes]] | Que una captura de Mecánica le sirva también a quien no tiene su programa de 3D. |

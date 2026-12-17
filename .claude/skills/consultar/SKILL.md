@@ -16,6 +16,7 @@ Una pregunta se contesta con lo que hay escrito. No abre una propuesta, ni una t
 | Si cumple | `Ensayos` |
 | Cómo es, cómo se monta o cómo se conecta | `Diagramas`, y el texto que acompaña a cada imagen |
 | Una pieza, un precio o un plazo | `Piezas` y la ficha en `proveedores/` |
+| Si se puede fabricar, cómo se monta o en qué orden va | `Fabricación` |
 | Por qué es así o quién lo decidió | «Historial» del documento y la propuesta que enlaza |
 | Qué falla o qué se discute | `Hallazgos` y `No conformidades` |
 | Algo común a varios proyectos | `familias/`, `proveedores/` y `departamentos/` |

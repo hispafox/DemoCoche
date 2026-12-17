@@ -10,7 +10,7 @@ Junta lo que opina cada departamento y deja la decisión preparada.
 ## Pasos
 
 1. Reúne las propuestas con `estado: propuesta`. Si piden una, solo esa.
-2. De cada una, decide a qué departamentos les afecta. Calidad entra siempre.
+2. De cada una, decide a qué departamentos les afecta. Calidad entra siempre, y Fabricación, si cambia una pieza o el montaje.
 3. Pregunta a esos departamentos:
    - Si puedes lanzar agentes, lanza a la vez los de `.claude/agents/`. A cada uno dale la ruta de la propuesta y la carpeta del proyecto, y nada de lo que opinan los demás.
    - Si no puedes, ponte en el sitio de cada departamento, uno detrás de otro, con su documento de `departamentos/`.

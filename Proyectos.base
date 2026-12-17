@@ -21,3 +21,14 @@ views:
       - fase
       - entrega
       - coste_objetivo
+  - type: table
+    name: Por fase
+    groupBy:
+      property: note.fase
+      direction: ASC
+    order:
+      - file.name
+      - familia
+      - responsable
+      - entrega
+      - coste_objetivo

@@ -21,7 +21,7 @@ Pon en la propuesta `estado: rechazada`, `decide` y `fecha_decision`, y escribe 
 2. Haz la lista de todo lo que cambia: documento, sección, valor de antes y valor de después. Incluye los datos que dependen de otros, como un consumo total. Enséñala y espera el visto bueno.
 3. Cambia solo lo de la lista. Suma uno a `version` y añade una fila a «Historial», con el enlace a la propuesta. En `Requisitos`, cambia la fila y pasa su versión a la letra siguiente. La ficha del proyecto no lleva versión: se cambia el texto.
 4. Apunta las tareas que salgan con la skill `tareas`, cada una con su departamento. Si una que ya estaba cubre parte, amplía esa.
-5. Mira si el cambio se ve en algún plano o diagrama. Si es así, ponlo al día con la skill `diagramas`.
+5. Mira si el cambio se ve en algún plano o diagrama. Si es así, ponlo al día con la skill `diagramas`. Si cambia una pieza o el montaje, mira también `Fabricación`.
 6. Vuelve a leer los documentos que has tocado y busca el valor antiguo. Si sigue en algún sitio, dilo.
 7. Pon `estado: aplicada` en la propuesta.
 

@@ -7,7 +7,7 @@ description: Comprueba que un proyecto tiene toda su documentación y prepara la
 
 ## Lo que tiene que tener
 
-Ficha, `Diseño base`, `Diagramas`, `Requisitos`, `Ensayos`, `Piezas`, `Hallazgos`, `No conformidades`, `Cambios de piezas`, `Plan`, `Tareas` y `Riesgos`. Las carpetas `cambios` y `reuniones` aparecen con el primer documento.
+Ficha, `Diseño base`, `Diagramas`, `Requisitos`, `Ensayos`, `Piezas`, `Hallazgos`, `No conformidades`, `Cambios de piezas`, `Plan`, `Tareas` y `Riesgos`. Los que están en Producción, o tienen un prototipo en marcha, llevan además `Fabricación`. Las carpetas `cambios` y `reuniones` aparecen con el primer documento.
 
 ## Pasos
 

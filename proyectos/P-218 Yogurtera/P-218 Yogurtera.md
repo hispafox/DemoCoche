@@ -16,6 +16,12 @@ original: material/CLING-cartera-40-productos.xlsx
 
 Familia: [[Cocinar]]
 
+## Cómo va
+
+![[P-218 Estado#Cómo va]]
+
+Lo que está hecho, lo que falta y lo siguiente, en [[P-218 Estado]].
+
 ## Documentos
 
 - [[P-218 Diseño base]]

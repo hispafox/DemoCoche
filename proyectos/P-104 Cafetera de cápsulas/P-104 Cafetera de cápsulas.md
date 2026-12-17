@@ -15,6 +15,12 @@ original: material/CLING-datos-ejemplo.xlsx
 
 Familia: [[Café y bebidas]]
 
+## Cómo va
+
+![[P-104 Estado#Cómo va]]
+
+Lo que está hecho, lo que falta y lo siguiente, en [[P-104 Estado]].
+
 ## Documentos
 
 - [[P-104 Diseño base]]
@@ -26,5 +32,6 @@ Familia: [[Café y bebidas]]
 - [[P-104 No conformidades]]
 - [[P-104 Cambios de piezas]]
 - [[P-104 Plan]]
+- [[P-104 Fabricación]]
 - [[P-104 Tareas]]
 - [[P-104 Riesgos]]

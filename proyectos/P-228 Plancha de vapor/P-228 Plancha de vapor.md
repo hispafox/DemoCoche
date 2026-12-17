@@ -16,6 +16,12 @@ original: material/CLING-cartera-40-productos.xlsx
 
 Familia: [[Ropa]]
 
+## Cómo va
+
+![[P-228 Estado#Cómo va]]
+
+Lo que está hecho, lo que falta y lo siguiente, en [[P-228 Estado]].
+
 ## Documentos
 
 - [[P-228 Diseño base]]
@@ -27,5 +33,6 @@ Familia: [[Ropa]]
 - [[P-228 No conformidades]]
 - [[P-228 Cambios de piezas]]
 - [[P-228 Plan]]
+- [[P-228 Fabricación]]
 - [[P-228 Tareas]]
 - [[P-228 Riesgos]]

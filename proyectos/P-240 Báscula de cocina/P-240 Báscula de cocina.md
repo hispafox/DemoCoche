@@ -16,6 +16,12 @@ original: material/CLING-cartera-40-productos.xlsx
 
 Familia: [[Medir]]
 
+## Cómo va
+
+![[P-240 Estado#Cómo va]]
+
+Lo que está hecho, lo que falta y lo siguiente, en [[P-240 Estado]].
+
 ## Documentos
 
 - [[P-240 Diseño base]]

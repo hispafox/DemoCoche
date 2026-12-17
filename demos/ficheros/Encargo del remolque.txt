@@ -1,0 +1,14 @@
+encargo del remolque - correo reenviado por marta, 17/12/2026 - inventado para el curso
+
+El cliente del coche de reparto quiere un remolque pequeño para enganchar detrás. Dice que con el coche solo no le da en diciembre.
+
+- carga: 120 kg, en cajas de 60 x 40
+- que no pase de 45 kg vacío, porque lo mueven a mano
+- dos ruedas, sin motor
+- luces de posición y de freno, que se enchufen al coche
+- que se enganche y se suelte sin herramientas
+- lo quieren para el 30 de junio de 2027
+- presupuesto: "lo menos posible", no da cifra
+
+Entran Mecánica, Electrónica, Calidad y Fabricación. Si hace falta algo de Software, que lo diga Elsa.
+Ojo: no se ha hablado de si el coche frena bien con 165 kg detrás.

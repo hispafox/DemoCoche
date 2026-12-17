@@ -16,6 +16,12 @@ original: material/CLING-cartera-40-productos.xlsx
 
 Familia: [[Triturar y mezclar]]
 
+## Cómo va
+
+![[P-205 Estado#Cómo va]]
+
+Lo que está hecho, lo que falta y lo siguiente, en [[P-205 Estado]].
+
 ## Documentos
 
 - [[P-205 Diseño base]]

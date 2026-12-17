@@ -6,18 +6,19 @@ tipo: sistema
 
 ![Chat, skills y agentes: qué es cada cosa](img/chat-skills-agentes.svg)
 
-Un agente es un especialista con su encargo. Hay ocho: cinco miran los cambios desde su departamento y tres trabajan para todos.
+Un agente es un especialista con su encargo. Hay nueve: seis miran los cambios desde su departamento y tres trabajan para todos. Cada uno tiene su ficha.
 
-| Agente | De qué se encarga | Skills en las que se apoya | Escribe |
+| Agente | De qué se encarga | Skills que lleva cargadas | Escribe |
 |---|---|---|---|
-| `mecanica` | Lo que le toca a [[Mecánica]]: la masa y si cabe | consultar | No |
-| `electronica` | Lo que le toca a [[Electrónica]]: la corriente y las protecciones | consultar | No |
-| `software` | Lo que le toca a [[Software]]: los números fijos del programa | consultar | No |
-| `calidad` | Lo que le toca a [[Calidad]]: los requisitos del cliente y los de seguridad | consultar y riesgos | No |
-| `compras` | Lo que le toca a [[Compras]]: las piezas, los proveedores y el coste | consultar | No |
-| `documentalista` | Contestar consultas que obligan a leer mucho, y mirar qué documentación falta | consultar y completar-proyecto | No |
-| `gestor` | El seguimiento: novedades, tareas, riesgos, informes y actas | novedades, tareas, riesgos, informe-semanal y acta-reunion | Tareas, riesgos, informes y actas |
-| `delineante` | Planos, esquemas, diagramas e imágenes | consultar, diagramas e imagenes | Diagramas e imágenes |
+| [[Agente mecanica\|mecanica]] | La masa, las medidas y si cabe. | consultar | No |
+| [[Agente electronica\|electronica]] | La corriente, la tensión y las protecciones. | consultar | No |
+| [[Agente software\|software]] | Los números fijos del programa y los avisos. | consultar | No |
+| [[Agente calidad\|calidad]] | Los requisitos del cliente, los de seguridad y los ensayos. | consultar y riesgos | No |
+| [[Agente compras\|compras]] | Las piezas, los proveedores, los plazos y el coste. | consultar | No |
+| [[Agente fabricacion\|fabricacion]] | Las órdenes, el montaje y el control final. | consultar y preparar-fabricacion | No |
+| [[Agente documentalista\|documentalista]] | Contestar lo que obliga a abrir muchos documentos, y decir qué falta. | consultar y completar-proyecto | No |
+| [[Agente gestor\|gestor]] | El seguimiento: qué hay de nuevo, qué falta, qué va tarde y qué puede salir mal. | novedades, tareas, riesgos, informe-semanal, acta-reunion, estado-proyecto, pasar-de-fase y panel | Sí, donde dicen sus reglas |
+| [[Agente delineante\|delineante]] | Planos, esquemas, diagramas e imágenes. | consultar, diagramas y imagenes | Sí, donde dicen sus reglas |
 
 Ninguno decide.
 
@@ -33,7 +34,7 @@ flowchart LR
     I --> D[Un informe]
 ```
 
-La skill dice **cómo** se hace una tarea. El agente es **quién** la hace: tiene un encargo, unos permisos y sus skills ya leídas. Por eso dos agentes pueden usar la misma skill, y `consultar` la usan siete.
+La skill dice **cómo** se hace una tarea. El agente es **quién** la hace: tiene un encargo, unos permisos y sus skills ya leídas. Por eso dos agentes pueden usar la misma skill, y `consultar` la usan ocho.
 
 ## Una skill que reparte el trabajo
 
@@ -83,5 +84,9 @@ En Claude Code, al abrir esta carpeta. En el chat normal no hay agentes: las ski
 ## Añadir un agente
 
 ```
-Crea el departamento de Logística y su agente, igual que los otros cinco. Responde del embalaje, el almacén y el transporte.
+Crea el departamento de Logística y su agente, igual que los otros seis. Responde del embalaje, el almacén y el transporte.
 ```
+
+## El recorrido completo
+
+Quién llama a quién, qué escribe cada uno y dónde decide una persona: [[Flujo de skills y agentes]]. Con qué probar cada agente: [[Datos para probar]].

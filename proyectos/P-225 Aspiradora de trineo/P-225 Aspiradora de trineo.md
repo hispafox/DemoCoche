@@ -16,6 +16,12 @@ original: material/CLING-cartera-40-productos.xlsx
 
 Familia: [[Limpieza]]
 
+## Cómo va
+
+![[P-225 Estado#Cómo va]]
+
+Lo que está hecho, lo que falta y lo siguiente, en [[P-225 Estado]].
+
 ## Documentos
 
 - [[P-225 Diseño base]]
@@ -27,5 +33,6 @@ Familia: [[Limpieza]]
 - [[P-225 No conformidades]]
 - [[P-225 Cambios de piezas]]
 - [[P-225 Plan]]
+- [[P-225 Fabricación]]
 - [[P-225 Tareas]]
 - [[P-225 Riesgos]]

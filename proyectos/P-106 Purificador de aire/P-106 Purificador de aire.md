@@ -15,6 +15,12 @@ original: material/CLING-datos-ejemplo.xlsx
 
 Familia: [[Aire y clima]]
 
+## Cómo va
+
+![[P-106 Estado#Cómo va]]
+
+Lo que está hecho, lo que falta y lo siguiente, en [[P-106 Estado]].
+
 ## Documentos
 
 - [[P-106 Diseño base]]

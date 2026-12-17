@@ -16,6 +16,12 @@ original: material/CLING-cartera-40-productos.xlsx
 
 Familia: [[Aire y clima]]
 
+## Cómo va
+
+![[P-235 Estado#Cómo va]]
+
+Lo que está hecho, lo que falta y lo siguiente, en [[P-235 Estado]].
+
 ## Documentos
 
 - [[P-235 Diseño base]]

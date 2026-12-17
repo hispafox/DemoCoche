@@ -15,6 +15,12 @@ original: material/CLING-datos-ejemplo.xlsx
 
 Familia: [[Triturar y mezclar]]
 
+## Cómo va
+
+![[P-103 Estado#Cómo va]]
+
+Lo que está hecho, lo que falta y lo siguiente, en [[P-103 Estado]].
+
 ## Documentos
 
 - [[P-103 Diseño base]]

@@ -1,0 +1,34 @@
+filters:
+  and:
+    - tipo == "fabricacion"
+    - '!file.inFolder("plantillas")'
+properties:
+  note.orden:
+    displayName: Orden
+  note.que_es:
+    displayName: Qué es
+  note.unidades:
+    displayName: Unidades
+  note.empieza:
+    displayName: Empieza
+  note.acaba:
+    displayName: Acaba
+  note.estado:
+    displayName: Estado
+  note.piezas_que_faltan:
+    displayName: Piezas que faltan
+views:
+  - type: table
+    name: Órdenes
+    order:
+      - file.name
+      - orden
+      - que_es
+      - unidades
+      - empieza
+      - acaba
+      - piezas_que_faltan
+      - estado
+    sort:
+      - property: note.empieza
+        direction: ASC

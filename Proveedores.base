@@ -1,6 +1,6 @@
 filters:
   and:
-    - 'tipo == "proveedor"'
+    - tipo == "proveedor"
 properties:
   note.proyectos:
     displayName: Proyectos
@@ -13,6 +13,6 @@ views:
     name: Proveedores
     order:
       - file.name
-      - note.proyectos
-      - note.piezas
-      - note.criticas_sin_existencias
+      - proyectos
+      - piezas
+      - criticas_sin_existencias

@@ -16,6 +16,12 @@ original: material/CLING-cartera-40-productos.xlsx
 
 Familia: [[Aire y clima]]
 
+## Cómo va
+
+![[P-236 Estado#Cómo va]]
+
+Lo que está hecho, lo que falta y lo siguiente, en [[P-236 Estado]].
+
 ## Documentos
 
 - [[P-236 Diseño base]]
@@ -27,5 +33,6 @@ Familia: [[Aire y clima]]
 - [[P-236 No conformidades]]
 - [[P-236 Cambios de piezas]]
 - [[P-236 Plan]]
+- [[P-236 Fabricación]]
 - [[P-236 Tareas]]
 - [[P-236 Riesgos]]
